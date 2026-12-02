@@ -255,8 +255,8 @@ const slugify = (value: string) =>
     .replace(/\s+/g, "-");
 
 const readDocumentPath = (preferredPath?: string) =>
-  preferredPath ??
   new URL(window.location.href).searchParams.get("doc") ??
+  preferredPath ??
   readingProgress.readLastDocument() ??
   defaultDocumentPath;
 
@@ -305,8 +305,29 @@ async function saveManyToLocalServer(
 }
 
 class DocumentCatalog {
+  private readonly paths = new Set(documents.map((document) => document.path));
+  private readonly menuDocuments = documents.filter(
+    (document) => !this.paths.has(document.path.replace(/\.md$/, ".zh.md")),
+  );
+  private readonly sectionNames: Record<string, string> = {
+    Root: "综合资料",
+    "dev-meeting-english": "软件开发会议英语",
+    "01-foundations": "基础语法",
+    "02-intermediate": "中级语法",
+    "03-advanced": "高级语法",
+    "adult-software-english-course": "成人软件英语",
+    "english-grammar": "英语语法",
+    "new-concept-adult-english": "成人英语精讲",
+    "new-concept-adult-english-348": "成人英语学习路线",
+    "zero-to-work-english": "零基础职场英语",
+  };
+
+  public sectionName(section: string) {
+    return this.sectionNames[section] ?? section;
+  }
+
   public readonly sections = Array.from(
-    new Set(documents.map((document) => document.section)),
+    new Set(this.menuDocuments.map((document) => document.section)),
   );
 
   public find(path: string) {
@@ -315,9 +336,9 @@ class DocumentCatalog {
 
   public filter(query: string) {
     const normalizedQuery = query.trim().toLowerCase();
-    if (!normalizedQuery) return documents;
-    return documents.filter((document) =>
-      `${document.title} ${document.section} ${document.content}`
+    if (!normalizedQuery) return this.menuDocuments;
+    return this.menuDocuments.filter((document) =>
+      `${document.title} ${document.section} ${this.sectionName(document.section)} ${document.content}`
         .toLowerCase()
         .includes(normalizedQuery),
     );
@@ -416,7 +437,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
 
   useEffect(() => {
     const onPopState = () => {
-      const nextPath = readDocumentPath();
+      const nextPath = readDocumentPath(initialDocumentPath);
       if (nextPath === activePath) return;
       if (isDirty && !window.confirm("This document has a local draft. Leave it and continue?")) {
         const url = new URL(window.location.href);
@@ -429,7 +450,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     };
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
-  }, [activePath, isDirty]);
+  }, [activePath, isDirty, initialDocumentPath]);
 
   useEffect(() => {
     if (!dirtyPaths.length) return;
@@ -920,11 +941,11 @@ export function App({ initialDocumentPath }: AppProps = {}) {
 
       <aside className={`navigation ${navigationOpen ? "is-open" : ""}`}>
         <div className="navigation-header">
-          <span className="navigation-label">Documentation</span>
+          <span className="navigation-label">课程目录</span>
           <button
             className="icon-button close-button"
             onClick={() => setNavigationOpen(false)}
-            aria-label="Close navigation"
+            aria-label="关闭目录"
           >
             <X size={19} />
           </button>
@@ -935,11 +956,11 @@ export function App({ initialDocumentPath }: AppProps = {}) {
             ref={searchInputRef}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search analysis"
+            placeholder="搜索课程"
           />
           <kbd>/</kbd>
         </label>
-        <nav ref={documentTreeRef} className="document-tree" aria-label="Documentation navigation">
+        <nav ref={documentTreeRef} className="document-tree" aria-label="课程目录">
           {catalog.sections.map((section) => {
             const sectionDocuments = filteredDocuments.filter(
               (document) => document.section === section,
@@ -950,9 +971,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
                 <summary>
                   <ChevronDown size={15} />
                   <span>
-                    {section === "Overview"
-                      ? section
-                      : section.replace(/^\d+\.\s*/, "")}
+                    {catalog.sectionName(section)}
                   </span>
                 </summary>
                 {sectionDocuments.map((document) => (
@@ -973,7 +992,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
             );
           })}
           {!filteredDocuments.length && (
-            <p className="empty-state">No documents match “{query}”.</p>
+            <p className="empty-state">未找到与“{query}”匹配的课程。</p>
           )}
         </nav>
       </aside>
@@ -1256,9 +1275,7 @@ function MarkdownContent({
             a: ({ href, children }) => {
               const target = documentLinks.resolve(href, documentPath);
               if (target) {
-                const documentBase = /\/adult-english\/?$/.test(window.location.pathname)
-                  ? window.location.pathname
-                  : import.meta.env.BASE_URL;
+                const documentBase = window.location.pathname;
                 const documentUrl = `${documentBase}?doc=${encodeURIComponent(target.path)}${target.hash ? `#${target.hash}` : ""}`;
                 return (
                   <a

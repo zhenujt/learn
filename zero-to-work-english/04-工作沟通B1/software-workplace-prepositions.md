@@ -449,6 +449,27 @@ We reused the existing component instead of creating a new one.
 
 `Due to` introduces a cause. `According to` introduces a source or basis. `Instead of` is followed by a noun, pronoun, or `-ing` form.
 
+### 16.4 as: The Role Someone or Something Has
+
+```text
+I'll use your code as a starting point and improve the logic.
+我会在你的代码基础上改进逻辑。
+```
+
+Ask two questions: **What will I use?** Your code. **What role will it play?** A starting point. The phrase `and improve the logic` says what comes next: I’ll build on your code rather than start from scratch.
+
+The pattern is **`use A as B`**. The preposition `as` stays the same; the article depends on B. Say `a starting point` because `point` is a singular count noun here, but `use the logs as evidence` because `evidence` is uncountable.
+
+| What you have (A) | Its role (B) | What to say |
+| --- | --- | --- |
+| A template | A reference | `use this template as a reference` |
+| The current version | A backup | `use this version as a backup` |
+| The change just discussed | A temporary fix | `use it as a temporary fix` |
+
+`As` can also introduce a person's role: `I joined the review as an observer.` I actually was an observer; I wasn’t just acting like one.
+
+Compare `We use this template as a checklist` with `We use this template for code reviews`. The first tells you what the template serves **as**; the second tells you what activity it is **for**.
+
 ## 17. Do Not Treat Every Small Word in a Phrasal Verb as a Regular Preposition
 
 Some verbs combine with words such as `in`, `up`, `back`, or `down` to create a new meaning. Translating each word separately is usually unhelpful.

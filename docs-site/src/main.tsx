@@ -14,34 +14,24 @@ const siteBasePath = import.meta.env.VITE_SITE_BASE_PATH ?? "/";
 const prepositionDocumentPath = "zero-to-work-english/04-工作沟通B1/software-workplace-prepositions.zh.md";
 
 function resolvePage(pathname: string): ReactElement {
-  if (pathname === siteBasePath || /\/list\/?$/.test(pathname)) return <HomePage />;
-  if (/\/adult-english\/?$/.test(pathname)) {
-    const requestedPath = new URL(window.location.href).searchParams.get("doc");
-    const courseIndex = "adult-software-english-course/README.zh.md";
-    const documentPath = documents.some((document) => document.path === requestedPath)
-      ? requestedPath!
-      : courseIndex;
-    return <App initialDocumentPath={documentPath} />;
-  }
+  const requestedPath = new URL(window.location.href).searchParams.get("doc");
+  if ((pathname === siteBasePath && requestedPath === null) || /\/list\/?$/.test(pathname)) return <HomePage />;
   if (/\/plan\/?$/.test(pathname)) return <PlanPage />;
   if (/\/sentences\/?$/.test(pathname)) return <SentencesPage />;
   if (/\/words\/?$/.test(pathname)) return <WordsPage />;
   if (/\/number\/?$/.test(pathname)) return <NumberPage />;
-  if (/\/workplace-speaking\/?$/.test(pathname)) {
-    return <App initialDocumentPath="workplace-spoken-english.zh.md" />;
-  }
-  if (/\/demo-platform\/?$/.test(pathname)) {
-    return <App initialDocumentPath="demo-platform.md" />;
-  }
-  const meetingRoute = pathname.match(
-    /\/(meeting-complete-vocabulary|meeting-english-phrases|meeting-frequent-words)\/?$/,
-  );
-  if (meetingRoute) {
-    const requestedPath = new URL(window.location.href).searchParams.get("doc");
-    const documentPath = meetingRoute[1] === "meeting-english-phrases" && requestedPath === "meeting-english-phrases.md"
-      ? requestedPath
-      : `${meetingRoute[1]}.zh.md`;
-    if (!documents.some((document) => document.path === documentPath)) {
+  const defaults = new Map([
+    ["adult-english", "adult-software-english-course/README.zh.md"],
+    ["workplace-speaking", "workplace-spoken-english.zh.md"],
+    ["demo-platform", "demo-platform.md"],
+    ["meeting-complete-vocabulary", "meeting-complete-vocabulary.zh.md"],
+    ["meeting-english-phrases", "meeting-english-phrases.zh.md"],
+    ["meeting-frequent-words", "meeting-frequent-words.zh.md"],
+    ["preposition", prepositionDocumentPath],
+  ]);
+  const defaultPath = defaults.get(pathname.split("/").filter(Boolean).pop() ?? "");
+  const documentPath = requestedPath ?? defaultPath;
+  if (documentPath !== undefined && !documents.some((document) => document.path === documentPath)) {
       return (
         <div className="home-shell">
           <main className="home-main">
@@ -51,11 +41,8 @@ function resolvePage(pathname: string): ReactElement {
           </main>
         </div>
       );
-    }
-    return <App key={documentPath} initialDocumentPath={documentPath} />;
   }
-  const isPrepositionRoute = /\/preposition\/?$/.test(pathname);
-  return <App initialDocumentPath={isPrepositionRoute ? prepositionDocumentPath : undefined} />;
+  return <App initialDocumentPath={defaultPath} />;
 }
 
 createRoot(document.getElementById("root")!).render(

@@ -125,7 +125,7 @@ button {
 .home-route-list a {
   min-height: 112px;
   display: grid;
-  grid-template-columns: 42px 44px minmax(260px, 1fr) minmax(180px, auto) 24px;
+  grid-template-columns: 42px 44px minmax(260px, 1fr) 24px;
   align-items: center;
   gap: 20px;
   padding: 20px 8px;

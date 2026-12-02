@@ -483,6 +483,27 @@ We reused the existing component instead of creating a new one.
 
 `due to` 后接原因；`according to` 后接信息来源或依据；`instead of` 后接名词、代词或 `-ing` 形式。
 
+### 16.4 as：作为、当作
+
+```text
+I'll use your code as a starting point and improve the logic.
+我会在你的代码基础上改进逻辑。
+```
+
+把前半句拆成两问：**用什么？** `your code`（你的代码）。**把它当作什么？** `a starting point`（一个起点）。后面的 `and improve the logic` 说明接下来要做什么。连起来就是“以你的代码为起点，在这个基础上改进逻辑”，不是从头重写。
+
+**句型是 `use A as B`：把 A 当作 B 来用。** 固定的是 `as`，不是 `as a`。`starting point` 是单数可数名词，这里说 `a starting point`；如果 B 是不可数名词，就不用 `a`，比如 `use the logs as evidence`（把日志当作证据）。
+
+| 手上有什么（A） | 把它当作什么（B） | 开发中可以这样说 |
+| --- | --- | --- |
+| 模板 | 参考 | `use this template as a reference`：拿这个模板作参考 |
+| 当前版本 | 备份 | `use this version as a backup`：把这个版本当作备份 |
+| 刚讨论的改动 | 临时修复方案 | `use it as a temporary fix`：先用它临时解决问题 |
+
+`as` 也可以说明人的身份：`I joined the review as an observer.`（我以旁听者的身份参加了评审。）这里说的是实际角色，不是“像旁听者一样”。
+
+分不清 `as` 和 `for` 时，可以用同一个模板作对比：`We use this template as a checklist.` 是“把模板**当作检查清单**”；`We use this template for code reviews.` 是“用模板**做代码评审**”。前者说它充当什么，后者说拿它做什么。
+
 ## 17. 不要把短语动词中的小词都当成普通介词
 
 有些动词和 `in`、`up`、`back`、`down` 等小词结合后，会形成一个整体含义。此时逐字翻译通常没有帮助。
