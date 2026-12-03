@@ -11,7 +11,7 @@ This is now the **single main course** in this repository. It merges grammar and
 - Learners who first want to **understand subtitles**, then **give short updates**, ask questions, and respond.
 - People without an English-speaking environment who learn through real meetings, documents, and tools.
 
-Listening is not the main focus because subtitles exist. Subtitles, however, are **transcribed speech**: loose sentences, restarts, non-native grammar, and recognition errors. The real challenge is **parsing spoken sentences quickly**, which requires solid grammar.
+Start with subtitles to identify what a colleague is asking and give a one-sentence reply. Then put the subtitles away and listen for different ways of asking the same thing. Use grammar to find the main clause, not as a prerequisite for speaking. The [16-week plan](00-study-plan.md) shows when to use subtitles, how to handle follow-ups, and how to tell listening comprehension from reading comprehension.
 
 ## Outcomes
 

@@ -41,7 +41,7 @@ Three principles:
 | --- | --- | --- |
 | 10 min | **One grammar point** | Read one or two sections of this week's lesson and read the examples aloud |
 | 15 min | **Subtitle reading** | Take 5–8 lines from your latest meeting and apply the [four-step method](01-how-to-read-subtitles.md): topic → main clause → status → action |
-| 10 min | **Output** | Write a 3-sentence stand-up update using today's grammar; read it aloud three times; optionally ask an AI tutor to fix only the 1–2 most important problems |
+| 10 min | **Listen and reply** | Use today's work as the context for three questions. Follow the subtitle sequence below, answer aloud, then combine your replies into a stand-up update. |
 | 5 min | **Review** | Save the 3 most useful sentences on the website's Sentences page; review yesterday's and last week's sentences |
 
 **On busy days:** do only "5 subtitle lines + a 3-sentence update" (15 minutes). Do not break the chain.
@@ -52,7 +52,24 @@ Three principles:
 2. Do one [subtitle drill](practice/01-subtitle-reading-drills.md) (15 min).
 3. Write a 5–8 sentence weekly report in English (15 min).
 
-**Listening (twice a week, 5 minutes):** play 30 seconds of a meeting recording **without subtitles**, write the words you catch, then compare with the subtitles.
+### How to Use the Ten Minutes
+
+Start with these three questions. Read them once to distinguish **status, timing, and requests for help**. Ask a partner or a text-to-speech tool to read only the questions in a different order. Answer for your actual task; you do not need to memorize the examples.
+
+| Question | A short answer |
+| --- | --- |
+| `Did you fix the login issue?` | `Not yet. I'm still working on it.` |
+| `When can you test it?` | `This afternoon.` |
+| `Do you need any help?` | `Yes. Could you check the logs?` |
+
+| Weeks | When to use subtitles | What to practice |
+| --- | --- | --- |
+| 1–4 | Read for meaning, then cover the text and listen. | Give the piece of information requested. A time alone can answer a *when* question. |
+| 5–8 | Listen and answer before checking the text. | Try a new wording such as `Is the login issue fixed?` Use the [clarification lesson](meetings/04-questions-and-clarifying.md) rather than guessing. |
+| 9–12 | Check the text after the whole exchange. | Use defect or review scenarios from sets 7 and 8 of the [listening lab](../adult-software-english-course/04-listening-lab.md). Have your partner follow up, for example with `What do you need from me?` |
+| 13–16 | Keep subtitles off for unfamiliar questions; use them for review. | Try a different speaker or an unfamiliar meeting clip. After replying, check whether you missed a date, an owner, or a negative. |
+
+**Once a week, use one of these ten-minute sessions for five unfamiliar questions.** Record one outcome per question: answered directly / answered after one clarification / answered only after reading / not yet answered. If the text immediately unlocks the answer, practice recognizing the sounds. If you understand the question but cannot reply in English, practice a short answer instead. This checks conversation skills separately from the grammar tests below.
 
 ## 3. The 16-Week Route
 
