@@ -1,0 +1,53 @@
+name: Supabase health check
+
+on:
+  schedule:
+    - cron: "13 0 * * *"
+    - cron: "27 4 * * *"
+    - cron: "43 8 * * *"
+    - cron: "51 12 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Pick one monitoring window for the day
+        id: window
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          slots=("13 0 * * *" "27 4 * * *" "43 8 * * *" "51 12 * * *")
+          # All four runs must draw the same slot for the same day.
+          digest=$(printf '%s:%s' "$GITHUB_REPOSITORY" "$(date -u +%F)" | sha256sum)
+          slot=$((16#${digest:0:6} % ${#slots[@]}))
+          if [[ -z "$SCHEDULE" || "$SCHEDULE" == "${slots[slot]}" ]]; then
+            echo 'probe=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check database through the public API
+        if: steps.window.outputs.probe == 'true'
+        env:
+          SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${SUPABASE_URL:?Set VITE_SUPABASE_URL in repository secrets}"
+          : "${SUPABASE_KEY:?Set VITE_SUPABASE_ANON_KEY to the public client key}"
+          challenge=$(shuf -i 1-2147483647 -n 1)
+          result=$(curl --silent --show-error --fail --proto '=https' \
+            --connect-timeout 5 --max-time 12 --retry 2 --retry-delay 3 \
+            --header "apikey: $SUPABASE_KEY" \
+            --header "Content-Type: application/json" \
+            --data "{\"challenge\":$challenge}" \
+            "${SUPABASE_URL%/}/rest/v1/rpc/learn_health_check")
+          if [[ "$result" != "$challenge" ]]; then
+            echo "::error::Database health check returned the wrong challenge."
+            exit 1
+          fi
+          echo "Database health check passed."

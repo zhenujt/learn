@@ -33,6 +33,14 @@
 
 打开文档链接或切换文档时，左侧导航会展开当前文档所在分组，并在滚动范围允许时将高亮条目移到左栏中间，不会改变正文的阅读位置。手机上打开导航菜单即可看到当前条目。
 
+## Supabase 健康检查
+
+1. 在运行中的 Supabase 项目的 SQL Editor 里执行 [health-check.sql](docs-site/supabase/health-check.sql)（安装过旧版也需执行一次）。新函数原样返回请求中的随机整数，不读写用户数据。
+2. 在 GitHub 仓库的 Actions secrets 中确认 `VITE_SUPABASE_URL` 和 `VITE_SUPABASE_ANON_KEY` 对应该项目；仅使用公开客户端密钥，不使用管理员密钥。
+3. [工作流](.github/workflows/supabase-health.yml)进入默认分支后，手动运行 **Supabase health check** 可立即验证。自动模式按日期伪随机选取一个北京时间窗口（08:13、12:27、16:43、20:51），其余三次触发不请求数据库。GitHub 可能延迟或跳过调度。请求失败或校验码不匹配均报错；已暂停的项目需先在控制台恢复。
+
+健康检查不能保证免费项目免于暂停。公开 GitHub 仓库连续 60 天没有仓库活动，定时工作流也可能被禁用。
+
 ## 文档音频
 
 文档网站会在每篇 Markdown 标题下显示音频区域。生成后的音频依次朗读每组已有中英例句：中文一遍，然后使用慢速 `en-US-MichelleNeural` 朗读英文三遍。

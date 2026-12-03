@@ -33,6 +33,14 @@ For archived courses, material unique to those courses, and the lessons that rep
 
 When you open a document link or switch documents, the left navigation expands the current section and centers the highlighted entry when there is enough room to scroll. The document content does not move. On mobile, open the navigation drawer to see the current entry.
 
+## Supabase health check
+
+1. Run [health-check.sql](docs-site/supabase/health-check.sql) in the running project's Supabase SQL Editor, even if you installed the previous version. The function echoes a random integer without reading or writing user data.
+2. Verify that the GitHub Actions repository secrets `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` point to that project. Use the public client key, not an admin key.
+3. Once the [workflow](.github/workflows/supabase-health.yml) is on the default branch, run **Supabase health check** manually for an immediate check. The date selects one pseudo-random UTC window (00:13, 04:27, 08:43, or 12:51); the other three triggers do not contact the database. GitHub may delay or skip scheduled runs. A request failure or challenge mismatch fails the check. Restore a paused project in the dashboard first.
+
+Health checks do not guarantee that a free project stays active. GitHub may also disable scheduled workflows in public repositories after 60 days without repository activity.
+
 ## Document audio
 
 The docs site shows an audio panel below every Markdown title. Generated recordings read each available Chinese prompt once, followed by the matching English example three times with the slow `en-US-MichelleNeural` voice.
