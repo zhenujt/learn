@@ -25,6 +25,7 @@ import { rehypePronunciation } from "./shared/rehype-pronunciation";
 import { pronunciation } from "./shared/pronunciation";
 import documents from "virtual:analysis-documents";
 import { DocumentLinkResolver } from "./shared/document-link";
+import { StudyPlanLink } from "./shared/StudyPlanLink";
 import { GitHubDocumentClient, SaveError } from "./shared/github-client";
 import { RichMarkdownEditor } from "./RichMarkdownEditor";
 import { SaveReviewDialog, type DocumentDiff } from "./SaveReviewDialog";
@@ -853,6 +854,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
             Learn <strong>English</strong>
           </span>
         </a>
+        <StudyPlanLink />
         <div className="topbar-actions">
           {isEditing ? (
             <>

@@ -4,6 +4,21 @@
 
 ## 1. The Idea
 
+**Start here on your first day.** Read [How to Read Meeting Subtitles](01-how-to-read-subtitles.md), then start [G01: Sentence Skeleton](grammar/01-sentence-skeleton.md). Use the first to identify the point of an update and the second to find who does what. You do not need to finish a grammar book first or follow a second course in parallel.
+
+### Week One: What to Open and When to Stop
+
+| When | Reading | Task and stopping point |
+| --- | --- | --- |
+| Day 1 | [Subtitle method](01-how-to-read-subtitles.md) → [G01](grammar/01-sentence-skeleton.md) | Take five lines from a recent meeting. Name the topic in Chinese and mark the subject and action in each sentence. Leave unclear words blank. |
+| Day 2 | Continue [G01](grammar/01-sentence-skeleton.md) | In `I'll use your code as a starting point and improve the logic`, find the subject (`I`) and both actions (`use`, `improve`). Replace `your code` with something you used this week and say the sentence aloud. |
+| Day 3 | [G02: Nouns, Articles, and Quantifiers](grammar/02-nouns-articles-quantifiers.md) | Compare `a starting point` with `two starting points`. Pick two nouns from yesterday's subtitles, decide whether each refers to one or more things, and read the complete sentences. |
+| Day 4 | Revisit the [four-step subtitle method](01-how-to-read-subtitles.md) | Take five new lines. Before looking up words, note the topic, owner, status, and next action. Mark missing information as “not stated.” |
+| Day 5 | Check your writing against [G01](grammar/01-sentence-skeleton.md) | Write three sentences about your own task: yesterday's work, today's plan, and whose help you need. Check each subject and verb, then give the update without reading. |
+| Weekend | [Subtitle reading: Drill 1](practice/01-subtitle-reading-drills.md) | Attempt it before checking the answer. Reread Monday’s five lines. If a sentence still trips you up, find its subject and verb again before starting week two. |
+
+**After week one:** In weeks 1–4, read short sentences and write stand-up updates. In weeks 5–8, give a one-minute progress and blocker update. In weeks 9–12, unpack longer sentences and ask a clarifying question. In weeks 13–16, follow a whole meeting and record owners and actions. Use the weekly lesson and test links below. Consult vocabulary and preposition references when you need them rather than studying them as separate courses.
+
 You work in China without an English-speaking environment, but you have **real English meetings every week, with subtitles**. That is the best material available:
 
 - The content is your own work, so you can use it immediately.

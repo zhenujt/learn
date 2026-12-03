@@ -975,6 +975,15 @@ button {
 .brand strong {
   font-weight: 700;
 }
+.study-plan-link {
+  margin-inline: 8px;
+  padding-block: 8px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-underline-offset: 3px;
+}
 .brand-mark {
   display: grid;
   place-items: center;

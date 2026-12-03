@@ -9,6 +9,7 @@ import {
   Target,
 } from "lucide-react";
 import { LoginButton } from "./shared/LoginButton";
+import { StudyPlanLink } from "./shared/StudyPlanLink";
 
 interface SiteRoute {
   path: string;
@@ -110,7 +111,7 @@ export function HomePage() {
     <div className="home-shell">
       <header className="home-header">
         <div className="home-brand"><BookOpen size={19} /> 英语学习</div>
-        <div className="home-header-actions"><span>学习入口</span><LoginButton /></div>
+        <div className="home-header-actions"><StudyPlanLink /><LoginButton /></div>
       </header>
       <main className="home-main">
         <div className="home-intro">
