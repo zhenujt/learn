@@ -145,11 +145,13 @@ I've been fixing bugs all day.
 我一整天都在修 Bug。
 ```
 
-> 状态动词（`know`、`need`、`understand`）不用这个时态：说 `I've known it for a while.`，不说 `I've been knowing`。
+> 状态动词（表示"知道、需要、明白、喜欢"这类**状态**、而不是动作的动词，如 `know`、`need`、`understand`）不用这个时态：说 `I've known it for a while.`，不说 `I've been knowing`。
 
 ## 4. 过去完成时：had + 过去分词 ⚪
 
 > 会议中几乎用不到，了解即可，可以跳过。
+
+**先认识"过去分词"：** 就是动词的"第三种形式"，也就是 `I've fixed it` 里的 `fixed`。规则动词和过去式一样加 `-ed`（`fix → fixed → fixed`）；不规则动词要单独记（`write → wrote → written`、`do → did → done`），见 [G08](08-past-simple-and-present-perfect.zh.md)。
 
 **公式：** `had + 过去分词`。意思是"**过去的过去**"：两件过去的事，先发生的那件用过去完成时。
 
@@ -213,7 +215,16 @@ We were going to release it on Friday, but QA found a blocker.
 我们本来打算周五发布，但 QA 发现了一个阻塞问题。
 ```
 
+相近的说法 `was / were about to + 原形` 表示"**正要**做某事"：
+
+```text
+We were about to discuss it.
+我们正要讨论这个。
+```
+
 ## 7. 16 种时态总表
+
+> **📖 仅供查阅，不用背。** 这张表是给你"看到一个陌生时态时对照一下"用的。你只需要会说标 🔴 的几种（G07–G09 已经学过），🟢 认得即可，⚪ 可以完全跳过。
 
 英语时态 = **4 种时间 × 4 种状态**。下表以 `he / work` 为例，并标出会议频率：
 
@@ -358,19 +369,19 @@ Sorry, I was saying that the API isn't ready yet.
 
 **C. 改错**
 
-1. I am waiting for the access since last week.
+1. I am waiting for access since last week.
 2. I was wonder if we can skip this.
 3. I have been knowing this issue for a long time.
 
 <details>
 <summary>答案</summary>
 
-**A.** 1 过去进行时 🟢　2 现在完成进行时 🟢　3 过去完成时 ⚪　4 将来完成时 ⚪　5 现在进行时 🔴　6 过去将来时（was going to，本来打算）⚪
+**A.** 1 过去进行时 🟢　2 现在完成进行时 🟢　3 过去完成时 ⚪　4 将来完成时 ⚪　5 现在进行时 🔴　6 过去将来时（was going to，本来打算）：整个时态 ⚪，但 `was going to` 这个说法 🟢，值得认得
 
 **B.** 1 has been running　2 was wondering　3 were testing　4 have been looking into
 
 **C.**
-1. I've been waiting for the access since last week.
+1. I've been waiting for access since last week.
 2. I was wondering if we could skip this.
 3. I've known about this issue for a long time.
 

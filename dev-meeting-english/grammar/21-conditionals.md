@@ -18,7 +18,7 @@ If there are no questions, let's move to the native part.
 If that's the case, we don't need to pick up those tasks for now.
 ```
 
-`if` is one of the most frequent linking words in meetings (≈ 86 per 10k). The good news: **almost all of them use only the two simplest patterns.** The subjunctive and third conditional that textbooks spend pages on did not appear once in 25 meetings.
+`if` is the third most frequent linking word in meetings (≈ 86 per 10k). The good news: **almost all of them use only the two simplest patterns.** The subjunctive (forms for situations that are contrary to fact, such as "if only I had …") and the third conditional that textbooks spend pages on did not appear once in 25 meetings.
 
 **After this lesson, you can:**
 
@@ -45,6 +45,17 @@ Can you check if the build fails on main?
 About one in three meeting `if`s means "whether". So when you see `if`, **first check whether `check / see / sure / wonder` comes before it**.
 
 ## 2. The Four Conditionals at a Glance
+
+Start with the simplest one:
+
+```text
+If it rains, I'll stay home.
+```
+
+- `If it rains` is the **condition** (the if clause): "in what situation".
+- `I'll stay home` is the **result** (the main clause): "what happens then". It is a complete sentence on its own.
+
+A conditional is "**if condition + result**". Textbooks sort them into four types by the tenses of the two halves and call them the "zero / first / second / third conditional". The names are just numbers; you don't need to memorize them. In meetings, master the first two types first.
 
 | Type | Use | if clause | Main clause | Meeting frequency |
 | --- | --- | --- | --- | --- |
@@ -111,6 +122,8 @@ We can skip the private registry if we publish it to npm.
 | `if any` | if there are any | after a noun |
 | `What if …?` | how about …? | making a suggestion |
 | `even if` | regardless of whether | the result stays the same |
+| `If I understand correctly, …` | if my understanding is right | restating someone's point to check it |
+| `if you don't mind` | if it's OK with you | making a request more polite |
 
 ```text
 If you have any questions, feel free to reach out.
@@ -130,6 +143,10 @@ Please add your comments, if any.
 What if we split this story into two?
 
 Even if we finish the code today, QA still needs two days.
+
+If I understand correctly, we only need to change the web part.
+
+If you don't mind, I'll share my screen.
 ```
 
 > `If no questions` is a short form of `If there are no questions` and is fine in speech. But on its own, "if not" is `If not`, not `If no`.
@@ -223,7 +240,7 @@ Let's keep the old branch in case we need to roll back.
 Here is the link, in case anyone asks for it.
 ```
 
-`in case` = **do it now as a precaution**; `if` = **do it only when it happens**:
+`in case` = **do it now as a precaution**; `if` = **do it only when it happens**. **Don't add `if`** after `in case` (❌ `in case if`):
 
 ```text
 I'll bring my laptop in case the demo fails.
@@ -265,7 +282,7 @@ You can read it in your free time and get back to us if you have any questions.
 
 1. **Decide the job of `if` first:** after `check / see / sure / wonder / know` → "whether"; at the start or after the main clause → condition.
 2. **Find the comma:** the main clause comes after `If …,`. With no comma, find the second "subject + verb".
-3. **Don't panic at `would / could`:** in meetings they are usually polite forms, not complex subjunctives.
+3. **Don't panic at `would / could`:** in meetings they are usually polite forms (section 6.2), not complex subjunctives.
 4. **Non-native and speech-recognition variants:**
 
 | Heard in subtitles | Standard form |

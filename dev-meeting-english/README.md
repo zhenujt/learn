@@ -52,6 +52,7 @@ Subtitles from 25 real meetings (about 80,000 words; stand-ups, scrum sync-ups, 
 
 - [P01 Subtitle Reading Drills](practice/01-subtitle-reading-drills.md)
 - [P02 Checkpoint Tests](practice/02-checkpoint-tests.md)
+- [P03 Listening Lab: Ten Short Information Tasks](practice/03-listening-lab.md) (two-voice audio, weeks 2–12)
 
 ### Vocabulary Review
 
@@ -77,7 +78,7 @@ Old materials were **not deleted**; they are no longer updated. Each old documen
 | --- | --- | --- |
 | `01-foundations`, `02-intermediate`, `03-advanced` | Merged, archived | [Grammar G01–G24](grammar/README.md) |
 | `english-grammar/英语语法全解.md` | Merged, archived; still usable as a reference | [Grammar G01–G24](grammar/README.md) |
-| `adult-software-english-course` | Merged, archived | Grammar parts → [Grammar Index](grammar/README.md); units 13–19 → [Meeting Situations](meetings/README.md) |
+| `adult-software-english-course` | Merged, archived; its listening lab moved into this course | Grammar parts → [Grammar Index](grammar/README.md); units 13–19 → [Meeting Situations](meetings/README.md); listening → [P03](practice/03-listening-lab.md) |
 | `new-concept-adult-english`, `new-concept-adult-english-348` | Archived; general everyday English | Use only to add everyday English later |
 | `zero-to-work-english/00-学习方法` | Merged | [Study Plan](00-study-plan.md) |
 | `zero-to-work-english/02-生存英语A1`, `03-日常沟通A2` | Archived | Everyday topics, outside this course's focus |

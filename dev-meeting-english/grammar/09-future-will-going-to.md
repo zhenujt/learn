@@ -53,6 +53,14 @@ Chinese can use one word (`会`, `要`, or `打算`) for all of these. English h
 
 `will` is **always followed by the base verb**: no `to`, no `-s`, no `-ed`. `won't` rhymes with "don't". Do not confuse it with `want`.
 
+When someone asks `Will …?`, give a short answer with `will / won't` (rules in [G05](05-questions-and-negatives.md)):
+
+```text
+Will it be ready by Friday?
+
+Yes, it will. / No, it won't. / It should be.
+```
+
 ### 2.2 Use 1: Instant Decisions and Taking Tasks ⭐ Most Common
 
 When someone raises an issue and you decide on the spot to handle it, use `will`:
@@ -134,6 +142,8 @@ Are we going to support SSR?
 
 I'm not going to change the API.
 ```
+
+Short answers use `be`: `— Are we going to support SSR? — Yes, we are. / No, we're not.`
 
 ### 3.2 Use 1: Plans Already Decided
 
@@ -219,8 +229,8 @@ The first is an instant decision; the second was planned before the meeting.
 | --- | --- | --- |
 | `will` / `be going to` | very sure | `I'll finish it today.` |
 | `I'm planning to` / `We plan to` | planned | `I'm planning to finish it today.` |
-| `I'm hoping to` / `We expect to` | hoped / expected | `We're hoping to finish it today.` |
-| `It should be …` | likely, with some room | `It should be done today.` |
+| `It should be …` / `We expect to` | expected, with some room | `It should be done today.` |
+| `I'm hoping to` | hoped, less sure | `We're hoping to finish it today.` |
 | `It might …` / `maybe` | uncertain | `It might slip to tomorrow.` |
 
 ```text
@@ -293,6 +303,11 @@ Will you be joining the demo?
 
 ## 9. Present Tense After once / when / if 🔴
 
+Look at one sentence first: `Once the PR is merged, I'll deploy it to staging.` It has two halves:
+
+- `Once the PR is merged` gives the condition or time. It is the **clause** (a dependent part) and cannot stand alone.
+- `I'll deploy it to staging` says what will happen. It is the **main clause** and can stand alone.
+
 **Rule:** in clauses with `if`, `when`, `once`, `after`, `before`, `until`, and `as soon as`, **use the present tense for future events**. Only the main clause uses `will`.
 
 **Pattern:** `Once / When / If + present tense, subject + will + base verb.`
@@ -313,6 +328,8 @@ The last example shows that the clause can also use the present perfect.
 
 ❌ `When I will finish it, I will tell you.`
 ✅ `When I finish it, I'll tell you.`
+
+For the full explanation of this rule (including `until` and `before`), see [G20 Adverbial Clauses, section 3](20-adverbial-clauses.md); for `if` conditionals, see [G21](21-conditionals.md).
 
 ## 10. Real Meeting Examples (Adapted)
 

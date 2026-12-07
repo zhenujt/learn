@@ -34,7 +34,7 @@ So, to summarize, Alex will update the ticket, and Priya will check the license 
 In your real meetings, the meeting wrap-up follows the same order almost every time:
 
 1. The host asks: `Any other topics?` / `Anyone have any other questions?`
-2. After a short silence: `It seems no, so that's all for today.`
+2. After a short silence: `It seems there are no other topics, so that's all for today.`
 3. Someone says: `We can end the call here.` / `We can drop the call then.`
 4. Everyone thanks and says goodbye: `Thank you, everyone. Have a good day. Bye-bye.`
 
@@ -116,6 +116,8 @@ Let's continue the discussion in the channel.
 I'll align with the design team offline and update everyone.
 ```
 
+`offline` here means "talk separately after the meeting", not "disconnect". For how the host uses it to keep time, see [M03 Hosting, Screen Sharing, and Moving On](03-hosting-and-screen-sharing.md), section 3.8.
+
 ### 3.5 What You Will Do After the Meeting (Promises)
 
 ```text
@@ -135,7 +137,7 @@ I'll share the document in the engineering channel today.
 ```text
 Any other topics?
 
-It seems no, so that's all for today.
+It seems there are no other topics, so that's all for today.
 
 Okay, we can end the call here.
 
@@ -199,7 +201,7 @@ Grace: Perfect. Any other topics?
 
 Priya: Nothing from my side.
 
-Grace: Okay, it seems no, so that's all for today. Thank you, everyone.
+Grace: Okay, it seems there are no other topics, so that's all for today. Thank you, everyone.
 
 Ken: Thanks, guys. Have a good day. Bye.
 
@@ -220,6 +222,32 @@ Notice the three things Alex does well: **volunteers** (`I can take the research
 | `Any other topics?` | The meeting is about to end | Speak now, or stay quiet |
 | `We can end the call here.` / `We can drop the call.` | The meeting is over | Thank and say goodbye |
 | `I'll get back to you.` | They will reply later | Note it; follow up if they don't |
+
+### 5.1 Hear a Question, Answer in One Sentence
+
+Near the end of a meeting, the questions people ask you usually sound like this. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare.
+
+```text
+Grace: Alex, can you take this?
+
+Alex: Sure, I'll take it.
+
+Grace: When can you share the result?
+
+Alex: I can share it by Thursday.
+
+Grace: So Alex will update the ticket today. Is that correct?
+
+Alex: Yes, that's correct.
+
+Ken: Can you send me the link after the meeting?
+
+Alex: Sure, I'll send it in the chat.
+
+Grace: Any other topics?
+
+Alex: Nothing from my side. Thanks.
+```
 
 ## 6. Reading the Subtitles
 

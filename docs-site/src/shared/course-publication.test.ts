@@ -1,12 +1,12 @@
 import { describe, expect, it } from "vitest";
 import { CoursePublication } from "./course-publication";
 
-const prefix = "adult-software-english-course/";
+const prefix = "dev-meeting-english/";
 const bilingualPaths = [
   `${prefix}README.md`,
   `${prefix}README.zh.md`,
-  `${prefix}units/01-hello.md`,
-  `${prefix}units/01-hello.zh.md`,
+  `${prefix}grammar/01-sentence-skeleton.md`,
+  `${prefix}grammar/01-sentence-skeleton.zh.md`,
 ];
 
 describe("CoursePublication", () => {
@@ -22,7 +22,7 @@ describe("CoursePublication", () => {
 
   it("rejects a missing Chinese lesson even when the Chinese index exists", () => {
     expect(() => CoursePublication.validate(bilingualPaths.slice(0, -1)))
-      .toThrow("units/01-hello.zh.md");
+      .toThrow("grammar/01-sentence-skeleton.zh.md");
   });
 
   it("rejects a missing course", () => {

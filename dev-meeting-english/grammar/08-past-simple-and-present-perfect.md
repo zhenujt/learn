@@ -16,7 +16,7 @@ Yesterday I fixed the login bug.
 I've already raised a PR, but it hasn't been merged yet.
 ```
 
-The first sentence uses the **past simple** (`fixed`) because it has a clear past time, `yesterday`. The second uses the **present perfect** (`have raised`) because it describes "the result up to now". These two tenses are the core of progress reports, and they are what Chinese engineers mix up most.
+The first sentence uses the **past simple** (`fixed`) because it has a clear past time, `yesterday`. The second uses the **present perfect** (`have raised`) because it describes "the result up to now". (The second half, `hasn't been merged`, means "nobody has merged it yet"; see 3.5.) These two tenses are the core of progress reports, and they are what Chinese engineers mix up most.
 
 **After this lesson, you can:**
 
@@ -34,10 +34,12 @@ The first sentence uses the **past simple** (`fixed`) because it has a clear pas
 
 | | Past simple | Present perfect |
 | --- | --- | --- |
-| Form | `did` | `have / has + past participle` |
+| Form | past form (`fixed`, `sent`) | `have / has + past participle` |
 | Focus | past time, the story | present result, current state |
 | Specific past time? | ✅ `yesterday`, `last week` | ❌ not allowed |
 | Example | `I merged it yesterday.` | `I've merged it.` (it is merged now) |
+
+> **Two terms:** the **past form** is the verb form for "past", used on its own (`I fixed it.`, `I sent it.`). The **past participle** is the verb's "third form", used after `have / has` (`I've fixed it.`, `I've seen it.`). For regular verbs the two are the same (`-ed`); irregular verbs often differ (`saw / seen`). See section 6.
 
 Ask yourself: **am I talking about "back then", or about "the state now"?**
 
@@ -95,9 +97,21 @@ I thought it was merged.
 | add `-ed` | `fix → fixed`, `deploy → deployed`, `test → tested` |
 | ends in `e`: add `-d` | `merge → merged`, `update → updated`, `share → shared` |
 | consonant + `y` → `-ied` | `try → tried`, `apply → applied`, `copy → copied` |
-| short stressed syllable: double the consonant | `plan → planned`, `drop → dropped`, `commit → committed`, `debug → debugged` |
+| short stressed syllable (ends in one vowel letter + one consonant letter, stressed): double the consonant | `plan → planned`, `drop → dropped`, `commit → committed`, `debug → debugged` |
 
 Verbs borrowed from tech nouns are almost all regular: `pushed`, `logged`, `refactored`, `shipped`, `approved`, `rebased`.
+
+### 2.4 How to Pronounce -ed: Important for Listening 🟡
+
+`-ed` has three sounds. Only verbs ending in `t / d` get an extra syllable; otherwise `-ed` is light and sounds almost like the base form:
+
+| Final sound of the base verb | `-ed` sounds like | Examples |
+| --- | --- | --- |
+| `t`, `d` | /ɪd/, an extra syllable | `tested`, `updated`, `added`, `created` |
+| voiceless consonants: `k`, `p`, `s`, `sh`, `ch`, `f` | /t/ | `fixed` (sounds like "fixt"), `checked`, `pushed`, `stopped` |
+| others: vowels, voiced consonants | /d/ | `deployed`, `merged`, `planned`, `called` |
+
+So `I fixed it` sounds very close to `I fix it`. When listening, use time words such as `yesterday` and `last week`, or the subtitles, to tell that it is past. For voiceless and voiced consonants, see [Pronunciation basics: consonants](../../zero-to-work-english/01-发音入门/03-辅音.md).
 
 ## 3. Present Perfect: "Already" and "So Far"
 
@@ -108,6 +122,18 @@ Verbs borrowed from tech nouns are almost all regular: `pushed`, `logged`, `refa
 | Positive | `I've fixed it.`, `She's raised a PR.`, `We've finished the planning.` |
 | Negative | `I haven't tested it yet.`, `It hasn't been merged.` |
 | Question | `Have you tested it?`, `Has anyone seen this error?` |
+
+**Short answers** (rules in [G05](05-questions-and-negatives.md)):
+
+```text
+Have you tested it?
+
+Yes, I have. / No, not yet.
+
+Did you test it yesterday?
+
+Yes, I did. / No, I didn't.
+```
 
 **Recognize the contractions:** `I've = I have`, `we've = we have`, `he's / she's / it's = he/she/it has` (when a past participle follows).
 

@@ -36,7 +36,7 @@ The host (often the Scrum Master) does these things in a meeting:
 | Share | Open the board or a document | `Let me share my screen. Is my screen visible?` |
 | Call on / hand over | Ask someone to speak | `Ken, you can go ahead.` |
 | Invite questions | After each part | `Any questions or comments?` |
-| Switch | Go to the next part | `If no questions, let's move on.` |
+| Switch | Go to the next part | `If there are no questions, let's move on.` |
 | Keep time | Stop long discussions | `Let's take this offline.` |
 | Close | End the meeting (see M07) | `That's all for today. Thank you.` |
 
@@ -46,7 +46,7 @@ Your meetings cross time zones (China, India, the UK, the US), so the greeting i
 
 **Six steps to host a part of the meeting:**
 
-> ① Open `Hi, everyone. Let's get started.` → ② Agenda `Today we have …` → ③ Share and check `Let me share my screen. Can you see it?` → ④ Present or call on `For …, …` / `Ken, you can go ahead.` → ⑤ Questions `Any questions or comments?` → ⑥ Switch `If no questions, let's move on to …`
+> ① Open `Hi, everyone. Let's get started.` → ② Agenda `Today we have …` → ③ Share and check `Let me share my screen. Can you see it?` → ④ Present or call on `For …, …` / `Ken, you can go ahead.` → ⑤ Questions `Any questions or comments?` → ⑥ Switch `If there are no questions, let's move on to …`
 
 **When it's your turn to demo or present:**
 
@@ -114,6 +114,8 @@ Sorry, you're breaking up a little. Could you say that again?
 Sorry, my network is not stable today.
 ```
 
+These are **network** problems. If the audio is fine but you didn't understand the **content**, see [M04 Asking, Clarifying, and Confirming](04-questions-and-clarifying.md), section 3.5, for ways to ask someone to repeat or clarify.
+
 ### 3.5 Calling On People and Handing Over
 
 ```text
@@ -143,7 +145,7 @@ You can also leave your questions in the chat.
 ### 3.7 Switching Topics
 
 ```text
-If no questions, let's move on to the next topic.
+If there are no questions, let's move on to the next topic.
 
 Okay, let's move to the platform part.
 
@@ -213,7 +215,7 @@ Ken: Sure.
 
 Alex: Thanks, Priya, for the demo. Any other topics?
 
-Alex: Okay, if no other topics, that's all for today. Thank you, everyone.
+Alex: Okay, if there are no other topics, that's all for today. Thank you, everyone.
 ```
 
 ## 5. When You Hear This…
@@ -228,6 +230,32 @@ Alex: Okay, if no other topics, that's all for today. Thank you, everyone.
 | `Let's move on.` / `Let's move to …` | Next part | Check whether it's your module |
 | `Let's take this offline.` | Discuss it after the meeting | Stop the discussion, follow up later |
 | `I have a hard stop at 8.` | They must leave at 8 | Ask them your question soon |
+
+### 5.1 Hear a Question, Answer in One Sentence
+
+Most process questions people ask you directly look like these. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare.
+
+```text
+Grace: Alex, can you see my screen?
+
+Alex: Yes, we can see it.
+
+Ken: Can you hear me?
+
+Alex: Yes, I can hear you.
+
+Grace: Alex, can you share your screen?
+
+Alex: Sure. Let me share my screen.
+
+Ken: Could you zoom in a little?
+
+Alex: Sure. Is it better now?
+
+Grace: Any questions or comments?
+
+Alex: No questions from me. Thanks.
+```
 
 ## 6. Reading the Subtitles
 
@@ -263,7 +291,7 @@ Alex: Okay, if no other topics, that's all for today. Thank you, everyone.
 | Share | `Let me share my screen. Can you see it?` | Share and check |
 | Call on | `________, you can go ahead.` | Ask someone to speak |
 | Questions | `Any questions or comments on ________?` | After each part |
-| Switch | `If no questions, let's move on to ________.` | Next part |
+| Switch | `If there are no questions, let's move on to ________.` | Next part |
 | Time | `We are running out of time, so let's take ________ offline.` | Move it after the meeting |
 
 The demo version:
@@ -280,7 +308,7 @@ Let me share my screen. Can you see it? Today I will do a quick demo of the new 
 | Yes/no questions | `Can you see my screen?` `Is my screen visible?` | [G05](../grammar/05-questions-and-negatives.md) |
 | Modals can / could | `Could you zoom in a little?` | [G11](../grammar/11-modal-verbs.md) |
 | Phrasal verbs | `go ahead`, `move on`, `take … offline` | [G14](../grammar/14-phrasal-verbs-and-collocations.md) |
-| if-clauses | `If no questions, let's move on.` | [G21](../grammar/21-conditionals.md) |
+| if-clauses | `If there are no questions, let's move on.` | [G21](../grammar/21-conditionals.md) |
 | Spoken ellipsis | `Any questions?` `Not yet.` | [G23](../grammar/23-spoken-grammar.md) |
 
 For more real opening and screen-sharing phrases, see [Meeting English Phrases](../../meeting-english-phrases.md); for process vocabulary, see [Meeting Frequent Words](../../meeting-frequent-words.md).
@@ -303,7 +331,7 @@ a. `Sure. A quick update from my side.` b. `Yes, we can see it.` c. `We are runn
 3. Please open your mic, Ken.
 4. Let's discuss about this offline.
 
-**C. Say it in English**
+**C. Say it with this lesson's phrases**
 
 1. Let's give people one more minute.
 2. I'll share my screen. Is it visible now?

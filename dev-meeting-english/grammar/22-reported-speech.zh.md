@@ -20,7 +20,7 @@ Ken 确认了 Linux 这一步可以拉取 Docker 镜像。
 
 这两句里真正的信息在后半句。前面的 `As Mia just mentioned`、`Ken confirmed that` 只是告诉你"**这话是谁说的、是什么态度**"。
 
-课本讲间接引语，重点是"时态后移"。但会议数据显示：**大家转述时很少后移时态**，过去完成时每万词只有 0.4 次。你真正需要的是认出转述结构、分清 `say` 和 `tell`、用对几个转述动词。
+课本讲间接引语，重点是"时态后移"（也叫"时态呼应"）：转述时因为用了过去时的 `said`，就把原话的时态也往"过去"退一步，比如原话 `is` 转述成 `was`（详见第 6 节）。但会议数据显示：**大家转述时很少后移时态**，过去完成时每万词只有 0.4 次。你真正需要的是认出转述结构、分清 `say` 和 `tell`、用对几个转述动词。
 
 **学完这一课，你应该能：**
 
@@ -50,11 +50,11 @@ Ken 说构建现在是绿的。（口语：省掉 that，也不后移）
 
 **公式：** `谁 + 转述动词 + (that) + 完整的句子`
 
-后面那个"完整的句子"就是 [G18 名词性从句](18-noun-clauses.zh.md) 里讲的宾语从句。`that` 在口语里经常省略。
+后面那个"完整的句子"就是 [G18 名词性从句](18-noun-clauses.zh.md) 里讲的宾语从句：整个小句子当 `said` 的宾语，回答"他说了什么"。`that` 在口语里经常省略。
 
 ## 2. 插入语：as I mentioned / like I said（最常听到）
 
-会议里最常见的转述，其实不是完整的 `he said that…`，而是一个短短的插入语，放在句首或句中，意思是"刚才说过了，我再提一下"。
+会议里最常见的转述，其实不是完整的 `he said that…`，而是一个短短的插入语，放在句首或句中，意思是"刚才说过了，我再提一下"。**插入语**就是插在句子里的一小段话，前后常有逗号；把它去掉，剩下的句子照样完整。
 
 **公式：** `As + 人 + (just / already) + mentioned / said, + 主句`
 
@@ -134,6 +134,13 @@ Someone asked in the chat whether we have the AWS environment already.
 
 ❌ `She asked what is the plan.` ✅ `She asked what the plan is.`
 
+会议里还常用**现在进行时**转述聊天框里或刚刚有人提的问题，从句不用后移：
+
+```text
+Ken is asking if we can move the meeting to Friday.
+Ken 在问能不能把会议挪到周五。
+```
+
 会议里还有一种"自己转述自己的问题"，非常礼貌：`I wonder if…`、`I'm not sure if…`、`I was wondering if…`，详见 [G18](18-noun-clauses.zh.md)。
 
 ## 5. 转述请求和建议：ask / tell + to do，suggest
@@ -146,6 +153,13 @@ Ken 让我更新一下工单。
 
 The lead told us not to merge it before Friday.
 负责人让我们周五之前不要合并。
+```
+
+口语里也常听到 `say to do`，不带人，意思是"说让（我们）做……"：
+
+```text
+He said to wait until Friday.
+他说等到周五再说。
 ```
 
 **建议：** `suggest` 有两种正确用法，但**不能接"人 + to do"**。
@@ -163,7 +177,7 @@ Priya 建议我们把细节发到更大的群里。
 ❌ `Priya suggested us to post the details.`
 ✅ `Priya suggested that we post the details.`
 
-> `suggest that we post` 里的 `post` 用的是动词原形，这是虚拟语气的残留。会议里大家通常直接说 `suggested we post` 或 `suggested we should post`，都没问题。详见 [G24](24-advanced-grammar-overview.zh.md)。
+> `suggest that we post` 里的 `post` 用的是动词原形（不加 s、不变过去时），这是虚拟语气（一种表示"建议、希望"而不是陈述事实的老式动词形式）的残留。会议里大家通常直接说 `suggested we post` 或 `suggested we should post`，都没问题。详见 [G24](24-advanced-grammar-overview.zh.md)。
 
 ## 6. 时态后移：规则和口语里的例外
 

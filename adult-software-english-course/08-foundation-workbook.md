@@ -25,7 +25,7 @@ Use at least two sessions per station: first understand and answer; later cover 
 
 Answer the six exercises independently. Accept natural alternatives that preserve the intended meaning. A suggested learning check is five correct exercises out of six, with no reversed time, negative, or person; then produce three original sentences without the model and answer two related questions. Revisit weak points instead of restarting everything. This is not a CEFR or formal examination standard.
 
-These new sentences have no bundled audio. For listening contrasts, ask a partner to read only the English, or prepare both sentences with TTS and close the text before listening. Previously read material is supported practice. Directly playable recordings are in the [listening lab](04-listening-lab.md).
+These new sentences have no bundled audio. For listening contrasts, ask a partner to read only the English, or prepare both sentences with TTS and close the text before listening. Previously read material is supported practice. Directly playable recordings are in the [listening lab](../dev-meeting-english/practice/03-listening-lab.md).
 
 ## Station 1: Separate States from Actions
 

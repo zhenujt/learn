@@ -5,7 +5,7 @@
 > 📦 **Archived (2026-11-26):** This content has been merged into the new main course, [English for Software Meetings: From Reading Subtitles to Giving Updates](../dev-meeting-english/README.md): [P02 Checkpoint Tests](../dev-meeting-english/practice/02-checkpoint-tests.md). This page is kept for reference and is no longer updated.
 
 
-[中文](05-assessments.zh.md) · [Course](README.md) · [Listening practice](04-listening-lab.md) · [Grammar help](02-grammar-reference.md)
+[中文](05-assessments.zh.md) · [Course](README.md) · [Listening practice](../dev-meeting-english/practice/03-listening-lab.md) · [Grammar help](02-grammar-reference.md)
 
 ## How to assess fairly
 

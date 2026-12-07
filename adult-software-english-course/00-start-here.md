@@ -71,7 +71,7 @@ After Units 4, 8, 12, 16, and 20, use the [assessments](05-assessments.md). Cont
 
 ## Solo study and feedback
 
-For listening, ask TTS to read only the English script, not the questions or answers. Use [Listening Lab](04-listening-lab.md) for unseen scripts. For speaking, record first, then compare facts and sentence patterns. Speech recognition may mishear accents; its transcript is a clue, not a pronunciation score.
+For listening, ask TTS to read only the English script, not the questions or answers. Use [Listening Lab](../dev-meeting-english/practice/03-listening-lab.md) for unseen scripts. For speaking, record first, then compare facts and sentence patterns. Speech recognition may mishear accents; its transcript is a clue, not a pronunciation score.
 
 A partner can ask: "What did you mean?", "Which time?", "Is that finished?" Ask them to correct meaning-changing errors first. An AI conversation partner can generate practice turns, but its grammar feedback and factual claims can be wrong. Do not treat an automated score as a certified level.
 

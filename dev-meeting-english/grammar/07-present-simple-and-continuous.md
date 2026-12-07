@@ -48,13 +48,21 @@ The three parts of a stand-up map to different tenses:
 
 ### 2.1 Pattern
 
+First, one term: **third-person singular** means the subject is not "I" and not "you", but **one other person or thing**: `he`, `she`, `it`, `Ken`, `the build`, `the team`.
+
 | Sentence | I / you / we / they | he / she / it / singular noun |
 | --- | --- | --- |
 | Positive | `We use Jira.` | `It uses Jira.` |
 | Negative | `We don't use Jira.` | `It doesn't use Jira.` |
 | Question | `Do you use Jira?` | `Does it use Jira?` |
 
-Key point: **only third-person singular subjects (he / she / it / the build / the team) add `-s`**. After `doesn't` or `does`, the verb goes back to the base form.
+Key point: **only third-person singular subjects (he / she / it / the build / the team) add `-s`**. After `doesn't` or `does`, the verb goes back to the base form. For the full rules of questions and negatives, see [G05](05-questions-and-negatives.md).
+
+```text
+Does it work on iOS?
+
+Yes, it does. / No, it doesn't.
+```
 
 ### 2.2 Five Uses in Meetings
 
@@ -127,7 +135,7 @@ The sprint starts on Monday.
 
 ### 2.4 Position of Frequency Adverbs
 
-`always`, `usually`, `often`, `sometimes`, and `never` go **before the main verb and after be**:
+`always`, `usually`, `often`, `sometimes`, and `never` go **before the main verb (an ordinary action verb such as `release` or `work`) and after be**:
 
 ```text
 We usually release on Thursday.
@@ -148,6 +156,18 @@ The test is sometimes flaky.
 | Question | `Are you working on it?`, `Is anyone working on this ticket?` |
 
 You need **both** `am/is/are` and `-ing`. `I working on it` is missing `am`; `I am work on it` is missing `-ing`.
+
+This is the question you hear, and the answer you give, in almost every stand-up:
+
+```text
+What are you working on today?
+
+I'm working on the login page.
+
+Are you still working on the bug?
+
+Yes, I am. / No, it's done.
+```
 
 ### 3.2 Four Uses in Meetings
 
@@ -197,7 +217,7 @@ More teams are using the component library now.
 | --- | --- |
 | add `-ing` | `test → testing`, `review → reviewing`, `deploy → deploying` |
 | silent `e`: drop it | `make → making`, `write → writing`, `merge → merging` |
-| short stressed syllable: double the consonant | `run → running`, `set → setting`, `plan → planning`, `debug → debugging` |
+| short stressed syllable (ends in one vowel letter + one consonant letter, stressed): double the consonant | `run → running`, `set → setting`, `plan → planning`, `debug → debugging` |
 | `ie` → `y` | `die → dying` |
 
 ### 3.4 Stand-Up Phrases in the Continuous
@@ -212,7 +232,7 @@ More teams are using the component library now.
 | `be planning to` | intending |
 | `be focusing on` | concentrating on |
 
-> ⚠️ `We are blocked by …` and `It is merged.` also contain `be`, but they are followed by a **past participle**. They are passive or adjectival, not continuous. See [G12](12-passive-voice.md).
+> ⚠️ `We are blocked by …` and `It is merged.` also contain `be`, but they are followed by a **past participle** (the third form of a verb, such as `blocked` or `merged`; see [G08](08-past-simple-and-present-perfect.md)). They are passive or adjectival, not continuous. See [G12](12-passive-voice.md).
 
 ## 4. Choosing Between the Two
 
@@ -278,63 +298,33 @@ We're having a problem with the build.
 
 > You will often hear `I'm thinking maybe …`, `I'm wondering if …`, and `We're hoping to …`. The continuous here **softens** the statement. It is natural spoken English and worth copying.
 
-## 6. Subject–Verb Agreement: is or are, has or have
+## 6. Subject–Verb Agreement: is or are, has or have (Review)
 
-In the present simple, the verb follows **the number of the subject**: singular subjects take `is / has / verb-s`, plural subjects take `are / have / base verb`. These subjects cause the most mistakes in meetings.
+> The full explanation is in [G01 Sentence Skeleton, section 5](01-sentence-skeleton.md). Here we only review the subjects that cause the most mistakes in meetings.
 
-### 6.1 Team Nouns: the team is / the teams are
+In the present simple, the verb follows **the number of the subject**: singular subjects take `is / has / verb-s`, plural subjects take `are / have / base verb`.
 
-`team`, `QA`, and `the design team` are **one group**. American English uses the singular; British English sometimes uses the plural. You will hear both:
-
-```text
-The team is working on the sprint backlog.
-
-The platform team has a new runner.
-
-Both teams are using the same pipeline.
-```
-
-### 6.2 everyone / each / every: Always Singular
-
-`everyone`, `everybody`, `anyone`, `nobody`, `each`, and `every` feel like "all of us", but they are grammatically **singular**:
+| Subject | Verb | Example |
+| --- | --- | --- |
+| `the team`, `the design team` (one group) | singular (US; British English sometimes plural) | `The team is working on the sprint backlog.` |
+| `everyone`, `anyone`, `nobody`, `each`, `every` | **singular** (feels like "all of us", but is singular) | `Everyone is here.`, `Every ticket needs an owner.` |
+| `most / some / all of + plural noun` | plural | `Most of the stories are done.` |
+| `most / some / all of + uncountable noun` | singular | `Most of the work is done.` |
+| `one of + plural noun` | **singular** (the subject is `one`) | `One of the tests is failing.` |
+| `A and B` | plural | `Mia and Ken are working on this story.` |
+| long subject | follow the **head noun** | `The list of open tickets is on the Confluence page.` (head noun: `list`) |
 
 ```text
 Everyone is here, so let's get started.
 
-Each story has a story point.
+Both teams are using the same pipeline.
 
-Every ticket needs an owner.
-
-Each of the components has its own test.
-```
-
-### 6.3 most of / some of / all of: Look at the Noun After of
-
-| Structure | Verb | Example |
-| --- | --- | --- |
-| `most / some / all of + plural noun` | plural | `Most of the stories are done.` |
-| `most / some / all of + uncountable noun` | singular | `Most of the work is done.` |
-| `one of + plural noun` | **singular** (the subject is `one`) | `One of the tests is failing.` |
-| `a lot of + plural noun` | plural | `A lot of tickets are still open.` |
-| `the number of + plural noun` | singular | `The number of bugs is going down.` |
-
-```text
 Most of the stories are already done.
 
 One of the tests is failing on CI.
+
+Each of the components has its own test.
 ```
-
-### 6.4 A and B / Long Subjects
-
-Two people or things joined by `and` take a plural verb. With a long subject, find the **head noun**:
-
-```text
-Mia and Ken are working on this story.
-
-The list of open tickets is on the Confluence page.
-```
-
-In the second sentence, the head noun is `list`, so the verb is `is`.
 
 ## 7. Real Meeting Examples (Adapted)
 

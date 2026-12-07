@@ -50,13 +50,23 @@ It works on Android, but it doesn't work on iOS yet.
 
 ### 2.1 公式
 
+先认识一个词：**第三人称单数**＝说的既不是"我"（`I`），也不是"你"（`you`），而是**另外一个人或一样东西，而且只有一个**：`he`、`she`、`it`、`Ken`、`the build`、`the team`。
+
 | 句型 | I / you / we / they | he / she / it / 单数名词 |
 | --- | --- | --- |
 | 肯定 | `We use Jira.` | `It uses Jira.` |
 | 否定 | `We don't use Jira.` | `It doesn't use Jira.` |
 | 疑问 | `Do you use Jira?` | `Does it use Jira?` |
 
-关键点：**只有第三人称单数（he / she / it / the build / the team）要在动词后加 `-s`**；一旦用了 `doesn't` 或 `does`，后面的动词就回到原形。
+关键点：**只有第三人称单数（he / she / it / the build / the team）要在动词后加 `-s`**；一旦用了 `doesn't` 或 `does`，后面的动词就回到原形。问句和否定句的完整规则见 [G05](05-questions-and-negatives.zh.md)。
+
+```text
+Does it work on iOS?
+在 iOS 上能用吗？
+
+Yes, it does. / No, it doesn't.
+能。/ 不能。
+```
 
 ### 2.2 会议里的五种用法
 
@@ -144,7 +154,7 @@ Sprint 周一开始。
 
 ### 2.4 频率副词的位置
 
-`always`、`usually`、`often`、`sometimes`、`never` 放在**实义动词前、be 动词后**：
+`always`、`usually`、`often`、`sometimes`、`never` 放在**实义动词（普通的动作动词，如 `release`、`work`）前、be 动词后**：
 
 ```text
 We usually release on Thursday.
@@ -167,6 +177,22 @@ The test is sometimes flaky.
 | 疑问 | `Are you working on it?`、`Is anyone working on this ticket?` |
 
 注意：`am / is / are` 和 `-ing` **缺一不可**。`I working on it` 少了 `am`，`I am work on it` 少了 `-ing`，都不对。
+
+站会里最常被问、也最常回答的就是这种句子：
+
+```text
+What are you working on today?
+你今天在做什么？
+
+I'm working on the login page.
+我在做登录页面。
+
+Are you still working on the bug?
+你还在修那个 Bug 吗？
+
+Yes, I am. / No, it's done.
+是的，还在做。/ 没有，已经做完了。
+```
 
 ### 3.2 会议里的四种用法
 
@@ -226,7 +252,7 @@ More teams are using the component library now.
 | --- | --- |
 | 一般直接加 `-ing` | `test → testing`、`review → reviewing`、`deploy → deploying` |
 | 不发音的 `e` 结尾，去 `e` 加 `-ing` | `make → making`、`write → writing`、`merge → merging` |
-| 重读闭音节，双写末尾辅音 | `run → running`、`set → setting`、`plan → planning`、`debug → debugging` |
+| 重读闭音节（短词以"一个元音字母 + 一个辅音字母"结尾，且重音在这里），双写末尾辅音 | `run → running`、`set → setting`、`plan → planning`、`debug → debugging` |
 | `ie` 结尾，变 `y` | `die → dying` |
 
 ### 3.4 站会高频"进行时"短语
@@ -241,7 +267,7 @@ More teams are using the component library now.
 | `be planning to` | 在打算…… |
 | `be focusing on` | 在重点做…… |
 
-> ⚠️ `We are blocked by …`、`It is merged.` 里也有 `be`，但后面是**过去分词**，这是被动语态或形容词，不是进行时，见 [G12](12-passive-voice.zh.md)。
+> ⚠️ `We are blocked by …`、`It is merged.` 里也有 `be`，但后面是**过去分词**（动词的第三种形式，如 `blocked`、`merged`，见 [G08](08-past-simple-and-present-perfect.zh.md)），这是被动语态或形容词，不是进行时，见 [G12](12-passive-voice.zh.md)。
 
 ## 4. 一般现在时和现在进行时怎么选
 
@@ -314,71 +340,37 @@ We're having a problem with the build.
 
 > 会议里常听到 `I'm thinking maybe …`、`I'm wondering if …`、`We're hoping to …`。这里用进行时是**让语气更委婉**，是自然的口语，可以学。
 
-## 6. 主谓一致：is 还是 are，has 还是 have
+## 6. 主谓一致：is 还是 are，has 还是 have（复习）
 
-一般现在时里，动词形式要跟着**主语的单复数**变：单数主语用 `is / has / 动词-s`，复数主语用 `are / have / 动词原形`。会议里最容易错的是下面几类主语。
+> 完整讲解在 [G01 句子骨架 第 5 节](01-sentence-skeleton.zh.md)，这里只复习会议里最容易错的几类主语。
 
-### 6.1 团队名词：the team is / the teams are
+一般现在时里，动词形式要跟着**主语的单复数**变：单数主语用 `is / has / 动词-s`，复数主语用 `are / have / 动词原形`。
 
-`team`、`QA`、`the design team` 本身是**一个整体**。美式英语用单数；英式英语有时用复数，两种都能听到：
-
-```text
-The team is working on the sprint backlog.
-团队正在做 Sprint Backlog。
-
-The platform team has a new runner.
-平台团队有了一台新的执行机。
-
-Both teams are using the same pipeline.
-两个团队都在用同一条流水线。
-```
-
-### 6.2 everyone / each / every：一律单数
-
-`everyone`、`everybody`、`anyone`、`nobody`、`each`、`every` 意思像"大家"，但语法上是**单数**：
+| 主语 | 动词 | 例子 |
+| --- | --- | --- |
+| `the team`、`the design team`（一个整体） | 单数（美式；英式有时用复数） | `The team is working on the sprint backlog.` |
+| `everyone`、`anyone`、`nobody`、`each`、`every` | **单数**（意思像"大家"，语法是单数） | `Everyone is here.`、`Every ticket needs an owner.` |
+| `most / some / all of + 复数名词` | 复数 | `Most of the stories are done.` |
+| `most / some / all of + 不可数名词` | 单数 | `Most of the work is done.` |
+| `one of + 复数名词` | **单数**（主语是 one） | `One of the tests is failing.` |
+| `A and B` | 复数 | `Mia and Ken are working on this story.` |
+| 长主语 | 看**中心词** | `The list of open tickets is on the Confluence page.`（中心词是 list） |
 
 ```text
 Everyone is here, so let's get started.
 大家都到了，我们开始吧。
 
-Each story has a story point.
-每个 Story 都有一个故事点。
+Both teams are using the same pipeline.
+两个团队都在用同一条流水线。
 
-Every ticket needs an owner.
-每个工单都需要一个负责人。
-
-Each of the components has its own test.
-每个组件都有自己的测试。
-```
-
-### 6.3 most of / some of / all of：看 of 后面的名词
-
-| 结构 | 动词 | 例子 |
-| --- | --- | --- |
-| `most / some / all of + 复数名词` | 复数 | `Most of the stories are done.` |
-| `most / some / all of + 不可数名词` | 单数 | `Most of the work is done.` |
-| `one of + 复数名词` | **单数**（主语是 one） | `One of the tests is failing.` |
-| `a lot of + 复数名词` | 复数 | `A lot of tickets are still open.` |
-| `the number of + 复数名词` | 单数 | `The number of bugs is going down.` |
-
-```text
 Most of the stories are already done.
 大部分 Story 已经完成了。
 
 One of the tests is failing on CI.
 其中一个测试在 CI 上失败了。
-```
 
-### 6.4 A and B / 长主语
-
-两个人或两件事用 `and` 连接，用复数；主语很长时，要找到**真正的中心词**：
-
-```text
-Mia and Ken are working on this story.
-Mia 和 Ken 在做这个 Story。
-
-The list of open tickets is on the Confluence page.
-未关闭工单的清单在 Confluence 页面上。（中心词是 list）
+Each of the components has its own test.
+每个组件都有自己的测试。
 ```
 
 ## 7. 真实会议例句（改编）

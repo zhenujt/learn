@@ -10,6 +10,18 @@
 
 Chinese can line up verbs one after another. English cannot. **Each clause has only one main (finite) verb.** Every other verb must change form into `to do`, `doing`, or `done`.
 
+> **Main (finite) verb** = the main verb that says what the subject does; it changes with tense and subject (`need / needs / needed`), see [G01](01-sentence-skeleton.md). **Clause** = one "subject + main verb" unit. **Non-finite verbs** = the other verbs in the sentence that change form and are not the main verb: the `to do`, `doing`, and `done` of this lesson.
+
+Start with a short sentence:
+
+```text
+I want to share my screen.
+```
+
+`want` is the main verb; `share` is a second verb, so it becomes `to share`. You cannot say `I want share my screen.`
+
+Now a longer meeting sentence:
+
 ```text
 We need to make sure the pipeline is set up before we start working on the components.
 ```
@@ -40,6 +52,16 @@ Here is the updated document.
 ```
 
 If you remember these three feelings, you can often guess patterns you haven't learned yet.
+
+**School grammar names (recognize only):**
+
+| Name in this lesson | School grammar name | Example |
+| --- | --- | --- |
+| `to do` | infinitive (`to` + base verb) | `I want to share.` |
+| `doing` | gerund (action used as a noun) / present participle (used as an adjective or background) | `Thanks for sharing.` / `the remaining tasks` |
+| `done` | past participle (the verb's "third form", see [G08](08-past-simple-and-present-perfect.md)) | `the updated document` |
+
+You do not need to sort them precisely; the "three feelings" above are enough.
 
 ## 2. to do: Going to Do, In Order to Do
 
@@ -80,7 +102,7 @@ I want you to take a look at the error log.
 Please remind me to send the notes.
 ```
 
-> ⚠️ `let` and `make` take **person + base verb**, with no `to`: `Let me share my screen.`, `Let's move on.`, `Let me know.` The subtitle form `let us to decide` is wrong. `help` works with or without `to`: `Can you help me (to) check it?`
+> ⚠️ `let` and `make` take **person + base verb**, with no `to`: `Let me share my screen.`, `Let's move on.`, `Let me know.` The subtitle form `let us to decide` is wrong. `help` works with or without `to`: `Can you help me (to) check it?` (For all the ways to get someone to do something, see 2.7.)
 
 ### 2.3 to do for Purpose
 
@@ -134,11 +156,35 @@ I'm not sure how to set it up.
 We need to decide which option to choose.
 ```
 
+### 2.7 Getting Someone to Do Something: let / make / have / get + Person + Action 🟡
+
+In meetings you often need to say "someone will do something because of you". The four common verbs take different verb forms after the person:
+
+| Pattern | Meaning | Verb after the person | Example |
+| --- | --- | --- | --- |
+| `let + person + base verb` | allow | base verb, no `to` | `Let me share my screen.` |
+| `make + person + base verb` | force, cause | base verb, no `to` | `The new rule makes us create a ticket first.` |
+| `have + person + base verb` | arrange for someone to do it | base verb, no `to` | `I'll have Leo check it.` |
+| `get + person + to do` | ask or persuade someone to do it | with `to` | `I'll get Leo to check it.` |
+
+```text
+Let me share my screen.
+
+The new policy makes us create a ticket for every change.
+
+I'll have Leo look into it.
+
+Can you get QA to test it today?
+```
+
+- More uses of `let` (`Let's`, `Let me know`): see [G06](06-imperatives-lets-please.md).
+- When the point is that **a thing gets done**, use `have / get + thing + past participle`; see 5.2.
+
 ## 3. doing: An Action Used as a Noun
 
 ### 3.1 Preposition + doing 🔴
 
-A base verb cannot follow a preposition; use `-ing` (prepositions: [G16](16-prepositions.md)):
+Prepositions are small relation words placed before nouns, such as `for`, `about`, `by`, `before`, `after`, and `without`. A base verb cannot follow a preposition; use `-ing` (prepositions: [G16](16-prepositions.md)):
 
 ```text
 Thanks for bringing that up.
@@ -221,11 +267,21 @@ The components migrated from the old library work fine.
 
 ### 5.2 have / get + Thing + done 🟡
 
+`have / get + thing + past participle` means "**cause something to be done**". The focus is the result, and often someone else does the work. Compare:
+
 ```text
+I fixed the config.
+
+I got the config fixed.
+
 We need to get the access approved first.
+
+We had the license renewed last week.
 
 I'll get it done by Friday.
 ```
+
+`I fixed the config.` means you did it yourself; `I got the config fixed.` means it is fixed now, maybe by someone else. `get it done` (finish it, sort it out) is a fixed phrase and very common in meetings. For "have / get + person + action", see 2.7.
 
 `be + done` is the passive voice; see [G12](12-passive-voice.md).
 
@@ -379,7 +435,7 @@ Would you mind taking a look at the updated document?
 
 ## 12. Practice
 
-**A. Fill in the correct form of the verb** (to do / doing / done / base form)
+**A. Fill in the correct form of the verb** (to do / doing / done / base form; after `make sure` comes a full sentence, so use a normal main-verb form)
 
 1. I want ___ (share) my screen.
 2. Thanks for ___ (join) the call.

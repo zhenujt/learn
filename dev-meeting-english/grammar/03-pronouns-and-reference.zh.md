@@ -38,6 +38,8 @@ I checked it with them yesterday, and they said this one is fine, but that one s
 | we | us | our | ours | ourselves |
 | they | them | their | theirs | themselves |
 
+五列用大白话说：谁做事（`I`）/ 事情落在谁身上（`me`）/ 谁的 + 名词（`my PR`）/ 谁的，单独用（`mine`）/ 自己（`myself`）。
+
 ### 1.1 主格和宾格：看位置 🔴
 
 - **主格**放在谓语动词前面（做主语）。
@@ -112,12 +114,14 @@ Their team is working on the same feature.
 I can do it by myself.
 我可以自己做。
 
-They don't depend on each other.
-它们之间互不依赖。
+Let me introduce myself.
+我先自我介绍一下。
 
 The page itself is fine, but the API is slow.
 页面本身没问题，但接口很慢。
 ```
+
+`each other`（互相）不是反身代词，见第 7.1 节。
 
 ## 4. it：会议里最忙的代词 🔴
 
@@ -155,7 +159,7 @@ It seems that nobody has checked it yet.
 好像还没人看过。
 ```
 
-这里的 `it` **不指任何东西**，翻译时不用译出来。
+这里的 `it` **不指任何东西**，翻译时不用译出来。`It looks like …`、`It seems that …` 里的 `it` 也是这种占位用法。
 
 ### 4.3 时间、情况、天气
 
@@ -229,6 +233,8 @@ I think those comments are already resolved.
 | 连词（引导宾语从句，可省略） | 跟在 `think / know / said / make sure` 后面 | `I think that it works.`（见 [G18](18-noun-clauses.zh.md)） |
 | 关系代词（引导定语从句） | 跟在名词后面 | `the bug that we found`（见 [G19](19-relative-clauses.zh.md)） |
 
+用大白话说：作**连词**时，`that` 把"想了什么 / 说了什么"这一整句接进来，相当于中文的冒号，常常省略；作**关系代词**时，`that` 跟在名词后面，引出一小句来说明"是哪一个"，相当于中文的"……的"。
+
 ```text
 That is the main problem.
 那就是主要问题。（代词）
@@ -263,7 +269,7 @@ Not this one, sorry. The one below.
 
 两个提醒：
 
-- `one` 不能代替不可数名词：❌ `a better one feedback`。
+- `one` 不能代替不可数名词：❌ `I need more information. Can you send me one?`　✅ `Can you send me some?`
 - `one of the + 复数` 是"其中一个"，`one` 这里是数词：`One of the tests is failing.`
 
 ## 7. 不定代词：someone、anything、nothing… 🔴
@@ -348,7 +354,7 @@ Okay, let's have a second vote for this one.
 So that's something we need to figure out with the native team.
 所以这是我们需要和 Native 团队一起搞清楚的事。
 
-Except this one, does anyone have other topics to discuss?
+Besides this one, does anyone have other topics to discuss?
 除了这个，还有人有别的议题要讨论吗？
 ```
 
@@ -431,7 +437,7 @@ Let's move to the next one.
 
 **C. 改错**
 
-1. Everyone have the access now.
+1. This tickets are ready for review.
 2. Is not necessary to update the doc.
 3. Ben is busy today, so she can't join.
 4. Its already merged.
@@ -449,7 +455,7 @@ Let's move to the next one.
 **B.** 1 me　2 she　3 It's　4 anyone　5 ones　6 I
 
 **C.**
-1. Everyone has access now.
+1. These tickets are ready for review.
 2. It's not necessary to update the doc.
 3. Ben is busy today, so he can't join.
 4. It's already merged.

@@ -223,6 +223,8 @@ The one highlight is about, let me see, the browser version support.
 
 **公式：** `Let me/us know + if 从句 / 名词 / 疑问词从句`
 
+> **从句**＝放在大句子里的一个小句子，它自己也有主语和动词。比如 `if you have any questions`（如果你有问题）、`what you think`（你怎么想）。详见 [G18](18-noun-clauses.zh.md) 和 [G20](20-adverbial-clauses.zh.md)，这里先整句记住。
+
 ```text
 Let me know if you have any questions.
 有问题的话告诉我。
@@ -361,6 +363,23 @@ Maybe you can check with the design team first.
 | `Let me check and get back to you.` | 我确认一下再回复你 |
 | `Sorry, I can't today. Can I do it tomorrow?` | 抱歉今天不行，明天可以吗？ |
 
+### 5.6 请求允许、请对方重复 🔴
+
+自己想做某事，用 `Can I …?` / `Could I …?`（我可以……吗？），详见 [G11](11-modal-verbs.zh.md)。没听清或字幕看不懂时，也用礼貌请求句：
+
+```text
+Can I ask a quick question?
+我可以问个简单的问题吗？
+
+Sorry, could you say that again?
+不好意思，能再说一遍吗？
+
+Could you speak a bit more slowly, please?
+能请你说慢一点吗？
+```
+
+更多确认和追问的说法见 [会议场景：提问与澄清](../meetings/04-questions-and-clarifying.zh.md)。
+
 ## 6. 感叹句：What a …! / How …! ⚪
 
 > 会议中几乎用不到，了解即可，可以跳过。
@@ -381,7 +400,7 @@ What useful feedback!
 这些反馈太有用了！
 
 How fast it is now!
-现在快多了！
+现在真快啊！
 ```
 
 真实会议里，大家更常用简短的说法来表达同样的感受：
@@ -405,7 +424,7 @@ Awesome, thanks for sharing.
 Okay, hello everyone. Is my screen visible?
 好，大家好。能看到我的屏幕吗？
 
-Since everyone has joined, let's get it started.
+Since everyone has joined, let's get started.
 大家都到了，我们开始吧。
 
 If there are no questions, let's move to the platform part.

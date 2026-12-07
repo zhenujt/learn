@@ -27,7 +27,7 @@ PR 还没合并吗？
 **学完这一课，你应该能：**
 
 1. 用"助动词提前"造一般疑问句：`Is …?`、`Do you …?`、`Did you …?`、`Can you …?`、`Have you …?`
-2. 用 `what / when / who / how` 提问，分清 `Who is working on it?` 和 `What did you change?` 两种语序。
+2. 用 `what / when / who / how` 提问，分清 `Who is working on it?` 和 `What did you change?` 两种语序，并能用关键词直接回答（`Tomorrow.`、`About two days.`）。
 3. 用对否定：`don't / doesn't / didn't`、`not yet`、`no + 名词`、`I don't think …`
 4. 用简短回答自然地回应，并按事实正确回答否定疑问句。
 
@@ -37,6 +37,13 @@ PR 还没合并吗？
 
 - **问：** 把它提到主语前面。
 - **否定：** 在它后面加 `not`。
+
+> **先认识几个词（白话版）：**
+>
+> - **主语**：句子里"谁 / 什么"，比如 `It`、`You`、`She`。
+> - **谓语**：句子里说"做什么 / 是什么"的那组动词，比如 `is ready`、`can see`、`has checked`。
+> - **助动词**：放在主要动词前面"帮忙"的小词，本身没有具体意思，比如 `is / are`、`can / will`、`has / have`、`do / does / did`。
+> - `can / could / will / should` 这类表示"能、会、应该"的词叫**情态动词**，详见 [G11](11-modal-verbs.zh.md)；`has checked` 这种"`have / has` + 动词的另一种形式"叫**现在完成时**，详见 [G08](08-past-simple-and-present-perfect.zh.md)。这一课只要记住：它们都可以当"操作词"。
 
 | 陈述句 | 否定句 | 疑问句 | 操作词 |
 | --- | --- | --- | --- |
@@ -112,6 +119,8 @@ Has the PR been merged?
 PR 合并了吗？
 ```
 
+`been merged` 是"被合并"（被动语态，见 [G12](12-passive-voice.zh.md)），现在先把整句当成固定问法记住。
+
 ## 3. 特殊疑问句：what、who、when、how… 🔴
 
 **公式：** `疑问词 + 一般疑问句语序`
@@ -144,6 +153,8 @@ How long will the migration take?
 
 ### 3.1 问主语时不加 do 🔴
 
+先分清两个词：**主语**是做动作的人或东西（`Ken fixed it.` 里的 `Ken`）；**宾语**是动作的对象，也就是"被做的那个"（`Ken fixed it.` 里的 `it`）。
+
 如果疑问词本身就是**主语**（问"谁做了""什么发生了"），直接按陈述句语序，不加 `do`：
 
 | 问主语（不加 do） | 问宾语（要加 do） |
@@ -168,7 +179,37 @@ How about Thursday?
 周四怎么样？（提建议，不需要助动词）
 ```
 
-中文"你**怎么**看"让人想用 `how`，但英语问"看法的内容"用 `what`。`How do you feel about it?` 也可以，但会议里最常说的是 `What do you think?`。
+中文"你**怎么**看"让人想用 `how`，但英语问"看法的内容"用 `what`。`How do you feel about it?` 也可以，但会议里最常说的是 `What do you think?`。`why` 后面同样要用问句语序：`Why don't we …?`，不是 `Why we don't …?`。`How about …?` 是提建议，不需要助动词。
+
+### 3.3 怎么回答特殊疑问句：直接给信息 🔴
+
+特殊疑问句**不能用 `Yes / No` 回答**，要直接说出对方问的那个信息。开会时只说关键词也完全可以：
+
+```text
+When will it be ready?
+什么时候能好？
+
+Tomorrow. / By Friday.
+明天。/ 周五前。
+
+Who is working on this?
+这个是谁在做？
+
+Me. / I am.
+我。/ 我在做。
+
+How long will it take?
+要多久？
+
+About two days.
+大概两天。
+
+What's the status?
+现在什么状态？
+
+It's in review.
+在评审中。
+```
 
 ## 4. 选择疑问句：A 还是 B？ 🟡
 
@@ -229,6 +270,8 @@ You mean the web part, correct?
 | 情态动词 | can / will / should + not | `I can't access it.`、`It won't work.` |
 | 完成时 | have / has + not + 过去分词 | `I haven't checked it yet.` |
 | 普通动词 | do / does / did + not + 原形 | `It doesn't work.`、`I didn't see the message.` |
+
+> **过去分词**：动词的"第三种形式"，放在 `have / has` 后面，比如 `checked`、`started`、`done`、`seen`。规则动词和过去式一样加 `-ed`，不规则的见 [G08](08-past-simple-and-present-perfect.zh.md)。
 
 ```text
 I don't have any updates today.
@@ -343,12 +386,18 @@ Can't you see my screen?
 | 问句 | 肯定 | 否定 |
 | --- | --- | --- |
 | `Is it ready?` | `Yes, it is.` | `No, it isn't.` |
+| `Are you ready?` | `Yes, I am.` | `No, I'm not.` |
 | `Do you have access?` | `Yes, I do.` | `No, I don't.` |
 | `Did you check it?` | `Yes, I did.` | `No, I didn't.` |
 | `Can you see my screen?` | `Yes, I can.` | `No, I can't.` |
-| `Have you tested it?` | `Yes, I have.` | `No, I haven't.` |
+| `Will it be ready by Friday?` | `Yes, it will.` | `No, it won't.` |
+| `Have you tested it?` | `Yes, I have.` | `No, I haven't.` / `Not yet.` |
+
+注意：问句用 `you` 问，回答要换成 `I`（问 `Are you …?` 答 `Yes, I am.`）；问 `it` 就答 `it`。
 
 ❌ `Yes, I can see.`（缺宾语）　✅ `Yes, I can.` 或 `Yes, I can see it.`
+
+❌ `Yes, I'm.`　❌ `Yes, it's.`　✅ `Yes, I am.`　✅ `Yes, it is.`（肯定简短回答的结尾不能缩写；否定可以缩写：`No, it isn't.`）
 
 **会议里更自然的回应：**
 
@@ -436,6 +485,7 @@ No, I don't have any questions.
 | `I don't have no questions.` | `I don't have any questions.` | 不要双重否定 |
 | `— Isn't it done? — Yes.`（实际没做完） | `— Isn't it done? — No, not yet.` | 按事实回答 |
 | `Yes, I can see.` | `Yes, I can.` / `Yes, I can see it.` | `see` 后要宾语，或只用操作词 |
+| `— Are you ready? — Yes, I'm.` | `— Are you ready? — Yes, I am.` | 肯定简短回答结尾不缩写 |
 
 ## 12. 你可以直接用的句子
 
@@ -490,6 +540,7 @@ I don't think we need it for this sprint.
 1. Isn't the PR merged yet?（事实：还没合并）
 2. Don't you have access to Jira?（事实：有权限）
 3. The build failed again, right?（事实：确实失败了）
+4. When will the fix be ready?（事实：明天）
 
 **D. 改错**
 
@@ -518,6 +569,7 @@ I don't think we need it for this sprint.
 1. No, not yet. It's still under review.
 2. Yes, I do. I can access it.
 3. Yes, it did. / Right, it failed again.
+4. Tomorrow. / It'll be ready tomorrow.（特殊疑问句直接给信息，不说 Yes / No）
 
 **D.**
 1. Does anyone have any comments?

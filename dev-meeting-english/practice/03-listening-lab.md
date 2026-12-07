@@ -1,11 +1,9 @@
-# Listening Lab: Ten Short Information Tasks
-
-<!-- course-status: dev-meeting-english -->
-
-> 📦 **Archived (2026-11-26):** This content has been merged into the new main course, [English for Software Meetings: From Reading Subtitles to Giving Updates](../dev-meeting-english/README.md): [Study Plan: 16 Weeks, 40 Minutes a Day](../dev-meeting-english/00-study-plan.md). This page is kept for reference and is no longer updated.
+# P03 Listening Lab: Ten Short Information Tasks
 
 
-[中文](04-listening-lab.zh.md) · [Course](README.md) · [Sounds](01-sounds-and-spelling.md) · [Assessments](05-assessments.md)
+> **Type: listening practice** | Use with the [16-week study plan](../00-study-plan.md) | 10–15 minutes per lab
+>
+> [中文版](03-listening-lab.zh.md) · [Previous: P02 Checkpoint Tests](02-checkpoint-tests.md) · [Pronunciation basics](../../zero-to-work-english/01-发音入门/README.md) · [Course home](../README.md)
 
 ## Audio setup and boundaries
 
@@ -26,7 +24,7 @@ Use a comfortable natural voice with clear phrase boundaries. Beginners may need
 
 Record whether each answer was independent, obtained after repetition, or obtained only from text. Repetition is a legitimate skill, not automatic failure. After you learn a card, ask for the supplied variant; the new spoken details become the answer key for that variant.
 
-## Lab 1: A new colleague (after Unit 2)
+## Lab 1: A new colleague (after week 2)
 
 Support: tester = someone who checks software; bag = a container you carry.
 
@@ -56,7 +54,7 @@ Hello. My name is Rosa. I'm a tester. This is my laptop. It isn't new, but it is
 
 Variant for the reader: change tester to designer and bag to desk. The learner must update job and location, not repeat the first answers.
 
-## Lab 2: A changed meeting time (after Unit 4)
+## Lab 2: A changed meeting time (after week 4)
 
 Support: changed = became different; instead = replacing the earlier choice.
 
@@ -80,13 +78,13 @@ The meeting is on Thursday. The time has changed. It is not at nine fifteen. It 
 <details>
 <summary>Answers and response</summary>
 
-1. Thursday. 2. Old 9:15; new 9:50. 3. Room 306. 4. UTC+0. Reply: `Thursday at 9:50, UTC+0, in Room 306. Is that correct?` `has changed` is a phrase here; Unit 11 explains the form. Do not infer morning or evening if you need that distinction; ask.
+1. Thursday. 2. Old 9:15; new 9:50. 3. Room 306. 4. UTC+0. Reply: `Thursday at 9:50, UTC+0, in Room 306. Is that correct?` `has changed` is a phrase here; [G08](../grammar/08-past-simple-and-present-perfect.md) explains the form. Do not infer morning or evening if you need that distinction; ask.
 
 </details>
 
 Variant: change the new time to 10:15 and room to 308. Ask for a read-back of all appointment details.
 
-## Lab 3: An unavailable menu item (after Unit 6)
+## Lab 3: An unavailable menu item (after week 5)
 
 Support: soup = liquid food; total = all prices added.
 
@@ -128,7 +126,7 @@ Server: Yes, you can.
 
 Variant: sandwich unavailable, customer chooses rice and water, total six dollars. Change the entire exchange coherently, not only one word.
 
-## Lab 4: Temporary location and current action (after Unit 8)
+## Lab 4: Temporary location and current action (after week 6)
 
 Support: repair = fix; result = information from a test.
 
@@ -158,7 +156,7 @@ I usually work in Room 12, but someone is repairing the window there. Today I'm 
 
 Variant: Room 14 becomes Room 16 and two thirty becomes three thirty; keep the normal room unchanged.
 
-## Lab 5: A failed first attempt (after Unit 9)
+## Lab 5: A failed first attempt (after week 7)
 
 Support: connection = link between systems; address = destination identifier here.
 
@@ -188,7 +186,7 @@ Yesterday at eleven, the app lost its connection. I restarted it, but the connec
 
 Variant: the address is correct and a missing setting is added instead. The reader must revise the cause and fix sentences together.
 
-## Lab 6: Finished work and conditional plans (after Unit 12)
+## Lab 6: Finished work and conditional plans (after week 8)
 
 Support: permission = authorization; summary = short account of main points.
 
@@ -218,7 +216,7 @@ I've written the summary and sent it to the team. I haven't run the final tests 
 
 Variant: Mei becomes Arun and access becomes available only Friday morning; the reader replaces the finish estimate with `I'll revise the estimate after I get access`.
 
-## Lab 7: A reproducible bug (after Unit 14)
+## Lab 7: A reproducible bug (after week 9)
 
 Support: affected = experiencing the problem; session = one period of using the app.
 
@@ -248,7 +246,7 @@ I'm testing in the staging environment with Browser R version eight. I open a ne
 
 Variant: four of four attempts and body also disappears; revise both observed scope and frequency, but keep root cause unknown.
 
-## Lab 8: Review priorities (after Unit 16)
+## Lab 8: Review priorities (after week 10)
 
 Support: approval = permission to proceed; wording = words used in a message.
 
@@ -278,7 +276,7 @@ The empty-input check needs to happen before the network request. That's require
 
 Variant: rename is required too; reviewer still allows message wording to remain. Learner must not reuse the old optional classification.
 
-## Lab 9: A release decision meeting (after Unit 17)
+## Lab 9: A release decision meeting (after week 11)
 
 Support: target = desired outcome; evidence = information supporting a decision.
 
@@ -318,7 +316,7 @@ Coordinator: Thanks, Leila. I'll record you as the decision owner.
 
 Variant: change review to tomorrow 11:00 and add `Friday is no longer our target; we will choose a new date after review`. Revise the earlier Friday statement too.
 
-## Lab 10: Incident handover (after Unit 20)
+## Lab 10: Incident handover (after week 12)
 
 Support: sample = limited set examined; recovery = return to normal service; handover = transfer of responsibility.
 
@@ -350,6 +348,6 @@ Variant: production checks confirm the same problem, but cause and recovery rema
 
 ## After the ten labs
 
-Use the [assessments](05-assessments.md) with fresh scripts. For continued listening, choose lawful short materials with transcripts and topics you partly understand: everyday dialogues, beginner explanations, then public software demos. Listen first, check the transcript, replay, summarize, and respond. Increase length, speed, speaker variety, or topic novelty one at a time; difficulty is not determined by duration alone.
+After the ten labs, use the weekly five-unfamiliar-question check in the [study plan](../00-study-plan.md) to test transfer to new material. For continued listening, choose lawful short materials with transcripts and topics you partly understand: everyday dialogues, beginner explanations, then public software demos. Listen first, check the transcript, replay, summarize, and respond. Increase length, speed, speaker variety, or topic novelty one at a time; difficulty is not determined by duration alone.
 
 Do not use confidential workplace recordings without authorization. Captions and transcripts can assist learning but may contain errors. Gradually include text-hidden attempts and live follow-up questions so that reading ability does not conceal a listening gap.

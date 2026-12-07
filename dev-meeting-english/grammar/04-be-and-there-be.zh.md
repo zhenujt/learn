@@ -73,9 +73,33 @@ They aren't available today.
 
 > ⚠️ `I'm not` 没有 `amn't` 这种缩写；问句里说 `Aren't I …?`（🟢，会议很少用）。
 
+否定有两种缩写，意思一样，字幕里都常见：`it's not = it isn't`、`we're not = we aren't`、`they're not = they aren't`。
+
+### 2.1 be 的疑问句和简短回答 🔴
+
+把 `am / is / are / was / were` 移到主语前面就是疑问句；回答时只用"主语 + be"，不重复整句：
+
+```text
+Is it ready?
+好了吗？
+
+Yes, it is. / No, it isn't. / Not yet.
+好了。/ 没好。/ 还没有。
+
+Are you there?
+你在吗？
+
+Yes, I am. Sorry, I was on mute.
+在的，抱歉我刚才静音了。
+```
+
+注意：肯定的简短回答不能缩写，说 `Yes, it is.`，不说 ❌ `Yes, it's.`。更多疑问句和简短回答见 [G05](05-questions-and-negatives.zh.md)。
+
 ## 3. be + 表语：汇报状态的万能句型 🔴
 
 **公式：** `主语 + be + 状态（形容词 / 介词短语 / 名词 / 地点副词）`
+
+`be` 后面这个说明主语"怎么样、是什么、在哪"的部分叫**表语**（见 [G01](01-sentence-skeleton.zh.md)）。
 
 ### 3.1 be + 形容词
 
@@ -164,13 +188,15 @@ Sorry, I'm here now.
 
 ## 4. be 作助动词：三种结构要认得 🔴
 
-`be` 不只是"连接"，它还是很多语法结构的"零件"。在字幕里看到 `be` 后面跟着动词，先判断是哪一种：
+`be` 不只是"连接"，它还是很多语法结构的"零件"。这时它叫**助动词**：本身没有"是"的意思，只帮后面的动词表示"正在""被""将要"。在字幕里看到 `be` 后面跟着动词，先判断是哪一种：
 
 | 结构 | 公式 | 例子 | 详见 |
 | --- | --- | --- | --- |
 | 进行时 | be + `-ing` | `I'm working on it.` | [G07](07-present-simple-and-continuous.zh.md) |
 | 被动语态 | be + 过去分词 | `It was deployed yesterday.` | [G12](12-passive-voice.zh.md) |
 | 将来 | be going to + 动词原形 | `We're going to release next week.` | [G09](09-future-will-going-to.zh.md) |
+
+**过去分词**是动词的"完成形式"：规则动词加 `-ed`（`merged`、`deployed`、`blocked`），不规则动词要单独记（`done`、`written`），见 [G08](08-past-simple-and-present-perfect.zh.md)。
 
 ```text
 I'm still working on the login page.
@@ -333,7 +359,7 @@ VPN 好像有问题。（🟢）
 名词后面常常挂一个"尾巴"，说明这个东西怎么样：
 
 ```text
-There are two items to follow up.
+There are two items to follow up on.
 有两件事要跟进。（to do）
 
 There is one thing I want to mention.
@@ -408,12 +434,11 @@ We were about to discuss it in the daily sync.
 | 字幕里可能看到 | 标准说法 |
 | --- | --- |
 | `When you ready for test, …` | `When you are ready for testing, …` |
-| `when he back tomorrow` | `when he is back tomorrow` |
 | `I'm agree with that.` | `I agree with that.` |
-| `there is an issue has raised` | `an issue has been raised` / `there is an issue that was raised` |
 | `there are left two subtasks` | `there are two subtasks left` |
 | `there is no something blocked` | `nothing is blocked` |
-| `there's no much updates` | `there aren't many updates` |
+
+`when he back`、`there is an issue has raised` 等漏动词、双谓语的例子见 [G01 §8](01-sentence-skeleton.zh.md#8-字幕里怎么认)；`no much updates` 见 [G02](02-nouns-articles-quantifiers.zh.md)。
 
 ## 10. 常见错误
 

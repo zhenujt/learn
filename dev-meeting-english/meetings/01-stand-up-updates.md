@@ -57,7 +57,7 @@ Two things to know:
 | ① Done | `Yesterday I finished / fixed / merged + task.` or `I've completed + task.` | past simple / present perfect |
 | ② Doing | `Today I'm working on + task.` / `I'm still + -ing…` | present continuous |
 | ③ Next | `Next, I will + verb…` / `After that, I'm going to…` | `will` / `be going to` |
-| ④ Blockers | `No blockers.` or `I'm blocked by + reason.` | `be blocked by` (passive) |
+| ④ Blockers | `No blockers.` or `I'm blocked by + reason.` | `be blocked by` (passive: something is stopping you) |
 | ⑤ Close | `That's all from my side.` / `That's it for me.` | fixed phrase |
 
 Skip any step that has nothing in it. In real meetings, nobody recites all five steps mechanically.
@@ -219,6 +219,32 @@ Mia: Okay, thank you, everyone. That's all for today.
 | `X is working on…` / `X has completed…` | The Scrum Master is reading someone's update | Catch "who + what + status" |
 | `That's all for today.` | The meeting is over | `Thank you. Bye.` |
 
+### 5.1 Hear a Question, Answer in One Sentence
+
+Most questions people ask you in a stand-up look like these. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare. Change the answer to fit your own work.
+
+```text
+Ken: Alex, any updates from your side?
+
+Alex: Yes. Today I'm working on the unit tests.
+
+Mia: Any blockers?
+
+Alex: No blockers for now.
+
+Ken: Is the PR merged?
+
+Alex: Not yet. It's still in review.
+
+Mia: When can you finish it?
+
+Alex: I think I can finish it by tomorrow.
+
+Ken: Same as yesterday?
+
+Alex: Yes, I'm still working on the login page.
+```
+
 ## 6. Reading the Subtitles
 
 Common speech-recognition errors and non-native forms in stand-up subtitles:
@@ -299,11 +325,11 @@ For more real meeting phrases, see [Meeting English Phrases](../../meeting-engli
 2. What is she doing now, and what is next?
 3. What is blocking her?
 
-**C. Say these updates in English**
+**C. Say these updates in stand-up English**
 
-1. I have no update.
-2. Yesterday I shared the document in the channel. Today I'm fixing the review comments.
-3. I'm waiting for the design team's feedback. That's all for my part.
+1. (You have nothing new to report.)
+2. (Yesterday: you posted the document in the channel. Today: you are handling the review comments.)
+3. (You need feedback from the design team. Then you end your update.)
 
 <details>
 <summary>Answers</summary>

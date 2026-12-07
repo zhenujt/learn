@@ -22,7 +22,7 @@ About **one third of the words** in subtitles are signal words such as `okay`, `
 
 **After this lesson, you can:**
 
-1. Know what signal each of the 10 most common fillers sends, and skip or use them while reading.
+1. Know what signal each of the dozen or so most common fillers sends, and skip or use them while reading.
 2. Understand fragments and ellipsis such as `Nothing from my side.`, `Any questions?`, `Sounds good.`
 3. Handle repeats, restarts, and tag questions, and find the speaker's final version.
 4. Recognize non-native forms and speech-recognition (ASR) errors, and guess the intended word.
@@ -61,6 +61,9 @@ Fillers are not useless. They tell you **what the speaker is about to do**.
 | `kind of` / `sort of` | 🟡 7 | somewhat, roughly | vaguer tone, not "type" |
 | `basically` | 🟢 4 | in short | the main point follows |
 | `right?` | 🟡 4.5 | is that correct? | the speaker wants confirmation |
+| `um` / `uh` / `er` | — | pure pause, searching for a word | skip it (subtitle software often hides it) |
+| `well` | 🟢 | a pause before answering; gentle disagreement | "not exactly" may follow |
+| `anyway` | 🟢 | back to the main topic / in any case | the side topic is over; the main point follows |
 
 ### 2.1 okay / yeah / so: Opening, Acknowledging, Moving On
 
@@ -114,6 +117,18 @@ We need, like, a shared config for all repos.
 
 > ⚠️ Here `kind of` does not mean "type". In `some kind of training` it does. Followed by a noun it often means "some type of"; used before an adjective or as an aside it means "somewhat".
 
+### 2.5 um / well / anyway: Pausing, Softening, Returning to the Topic
+
+```text
+Um, I think it's ready.
+
+Well, it depends on the design.
+
+Anyway, let's move on to the next item.
+```
+
+`um` is a pure pause; `well` buys a moment before answering and often hints "not exactly"; `anyway` ends a side topic and returns to the main one.
+
 ## 3. Fragments and Ellipsis: Missing Subjects and Verbs
 
 Many meeting sentences have no subject, or even no verb. They drop **what everyone already knows**: `I`, `it`, `that`, `do you`, `is`.
@@ -128,7 +143,7 @@ Many meeting sentences have no subject, or even no verb. They drop **what everyo
 | `Got it.` | `I've got it.` | understood |
 | `Not yet.` | `It's not done yet.` | not yet |
 | `Will do.` | `I will do that.` | I'll do it |
-| `Good to know.` | `It's good to know that.` | useful information |
+| `Good to know.` | `That's good to know.` | useful information |
 | `Next one.` | `Let's look at the next one.` | next item |
 | `Ready for review.` | `It's ready for review.` | ready for review |
 | `Same here.` | `It's the same for me.` | same for me |
@@ -188,7 +203,7 @@ Subtitles contain about 66 repeated words per 10,000, such as `we can, we can` o
 | Restart (new structure) | `are we going to, like, is there any plan to…` | drop the first half, read the complete structure |
 | Correction (mistake) | `on Monday, sorry, on Tuesday` | take the corrected version |
 
-Correction signals: `I mean`, `sorry`, `or rather`, `let me rephrase`, `no, wait`.
+Correction signals: `I mean`, `sorry`, `what I mean is`, `or rather`, `let me rephrase`, `no, wait`.
 
 **Rule: the last complete structure is what the speaker means.**
 
@@ -209,6 +224,22 @@ Sorry, let me rephrase that.
 
 I mean the web part, not the native part.
 ```
+
+### 4.1 When You Get Stuck: Buy Time With One Sentence
+
+When it is your turn and you can't find the words, don't go silent or panic. Native speakers use these to buy a few seconds:
+
+```text
+Um, let me think.
+
+Sorry, one second.
+
+How do I say it… it's like a checklist.
+
+What I mean is, we need more time.
+```
+
+If you forget a word, describe it with simple words (`it's like…`, `the thing for…`). It doesn't need to be perfect.
 
 ## 5. Tag Questions: right? / isn't it? / is it?
 
@@ -300,7 +331,7 @@ Your colleagues come from different countries, so subtitles contain many "non-st
 **About overusing `already`:** Chinese uses its word for "already" a lot, so Chinese colleagues often add `already` to every sentence (about 25 times per 10,000 words). `already` itself is fine — `It's already merged.` is natural — but:
 
 - With past time words such as `yesterday` or `last week`, use the past simple; `already` is usually unnecessary.
-- Don't use it to mean "since some time": ❌ `I'm already working on it since Monday.` ✅ `I've been working on it since Monday.`
+- `I'm already working on it.` is fine on its own; but with "from a time" such as `since Monday`, use the present perfect continuous: ❌ `I'm already working on it since Monday.` ✅ `I've been working on it since Monday.` (see [G10](10-other-tenses.md))
 
 ## 8. Speech-Recognition (ASR) Errors: Guessing the Real Word
 
@@ -359,13 +390,13 @@ What changed: `Uh` and the repeated `as a, as a` were removed; `gonna` was expan
 
 ## 10. Reading Spoken Grammar in Subtitles
 
-Apply the five steps from Section 1 to a real subtitle line:
+Apply the five steps from Section 1 to a real subtitle line (it has no ellipsis or recognition errors, so the Restore and Fix steps are not needed):
 
 > Yeah, I mean, so I, I prefer to keep the, keep the third party, I mean the external delegate, in a single environment.
 
 1. **Delete:** `Yeah, I mean, so`.
 2. **Merge:** `I, I` → `I`; `keep the, keep the` → `keep the`.
-3. **Correct:** `third party, I mean the external delegate` → take `external delegate`.
+3. **Merge (self-correction):** `third party, I mean the external delegate` → take the later version, `external delegate` (see Section 4).
 4. **Skeleton:** `I prefer to keep the external delegate in a single environment.`
 
 ```text
@@ -459,7 +490,7 @@ Not yet. I'll update the ticket once it's done.
 5. I have nothing to update from my side.
 
 **C.**
-1. We have finished the login page.
+1. We have finished the login page already. (`already` is not a filler; keep it.)
 2. Is there any plan to support iOS?
 3. We can discuss the timeline offline. (`regarding to` and `discuss about` are non-native forms.)
 

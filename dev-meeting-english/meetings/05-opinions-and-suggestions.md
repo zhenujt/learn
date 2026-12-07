@@ -108,7 +108,7 @@ The differences: `Sounds good` accepts a **plan or suggestion**; `Looks good` ap
 ```text
 I see your point, but I'm a bit worried about the maintenance cost.
 
-That makes sense, but I'm not sure if there's any risk if we upgrade the version.
+That makes sense, but I'm not sure if it's safe to upgrade the version.
 
 I don't think it's a real blocker for us.
 
@@ -168,7 +168,7 @@ Good idea. I'll try it.
 
 Thanks for the suggestion. Let me think about it.
 
-Okay, got your point.
+Okay, I get your point.
 ```
 
 ## 4. Full Dialogue: Local Runner or Cloud Runner? (Adapted from Real Meetings)
@@ -214,6 +214,32 @@ Notice the rhythm: **opinion** (`I think it's fine for now`) → **polite disagr
 | `Let's leave it for now.` / `Let's put it into the backlog.` | **Not doing it now** |
 | `Sounds good.` / `Makes sense.` | Agreement or acceptance |
 | `Hmm, okay…` (hesitant) | There may be doubts; you can ask `Any concerns?` |
+
+### 5.1 Hear a Question, Answer in One Sentence
+
+When people ask for your opinion, they usually sound like this. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare. Change the answer to your own opinion.
+
+```text
+Ken: What do you think, Alex?
+
+Alex: I think option B is better, because it's easier to maintain.
+
+Grace: Does that work for you?
+
+Alex: Yes, that works for me.
+
+Ken: Any concerns?
+
+Alex: I'm a bit worried about the timeline.
+
+Grace: How many points would you give it?
+
+Alex: I'd give it three points.
+
+Priya: Should we try it on one component first?
+
+Alex: Sounds good. Let's try it.
+```
 
 ## 6. Reading the Subtitles
 
@@ -290,7 +316,7 @@ For more real agreement and suggestion phrases, see the responses section of [Me
 3. How about ask the design team?
 4. I think it's not a blocker.
 
-**C. Say it in English**
+**C. Say it with this lesson's phrases**
 
 1. In my view this is okay at the moment, but long term we need something better.
 2. I understand what you mean, though the cost worries me a little.

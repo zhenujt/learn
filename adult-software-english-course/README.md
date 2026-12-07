@@ -15,7 +15,7 @@ Build the ability to introduce yourself, manage everyday needs, read short messa
 
 Completing pages does not guarantee fluency, a CEFR level, or success in every technical meeting. The early material works toward A1-type tasks, followed by A2-type exchanges and selected B1-type workplace tasks. This is curriculum orientation, not certification. Unfamiliar accents, fast group discussion, and complex technical negotiations require further practice.
 
-These are complete text lessons with dialogues, explanations, exercises, answers, and performance tasks. **The [listening lab](04-listening-lab.md) includes 20 TTS recordings across 10 tasks**, playable on the website with Michelle (US) or Sonia (UK), both slightly slowed. Other lessons and variants do not yet include audio; use a partner, teacher, or text-to-speech reader. Text-to-speech supports initial practice but cannot replace varied human speakers or conversational feedback.
+These are complete text lessons with dialogues, explanations, exercises, answers, and performance tasks. **The [listening lab](../dev-meeting-english/practice/03-listening-lab.md) includes 20 TTS recordings across 10 tasks**, playable on the website with Michelle (US) or Sonia (UK), both slightly slowed. Other lessons and variants do not yet include audio; use a partner, teacher, or text-to-speech reader. Text-to-speech supports initial practice but cannot replace varied human speakers or conversational feedback.
 
 ## Teaching design and commercial courses
 
@@ -47,7 +47,7 @@ A 45-minute session: 5 minutes retrieval, 10 minutes listening/reading, 10 minut
 - [Common grammar: 12 topics, 48 exercises, and transfer tasks](06-everyday-grammar.md)
 - [Optional grammar: brief recognition notes, safe to skip for now](07-optional-grammar.md)
 - [Vocabulary and retrieval practice](03-vocabulary-and-review.md)
-- [Listening lab: scripts, questions, answers](04-listening-lab.md)
+- [Listening lab: scripts, questions, answers](../dev-meeting-english/practice/03-listening-lab.md)
 - [Assessments, rubrics, and next steps](05-assessments.md)
 
 **Build foundations alongside the lessons, then expand common grammar as tasks require it.** You do not need a completed grammar book before speaking. Recognizing advanced patterns does not establish reliable basics.

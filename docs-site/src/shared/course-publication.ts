@@ -1,6 +1,6 @@
 export class CoursePublication {
   public static validate(documentPaths: readonly string[]): void {
-    const prefix = "adult-software-english-course/";
+    const prefix = "dev-meeting-english/";
     const paths = new Set(documentPaths);
     const englishPaths = documentPaths.filter(
       (documentPath) => documentPath.startsWith(prefix) &&

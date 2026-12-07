@@ -39,7 +39,7 @@ I'm blocked by the access request. It's still pending, so I can't test on the st
 | --- | --- | --- |
 | `blocker` / `blocked` | 完全卡住，没法继续 | `I'm blocked by the access request.` |
 | `dependency` / `depend on` | 要等别人先完成 | `This story depends on the design team.` |
-| `risk` | 可能出问题，还没发生 | `There's a risk that we can't finish it this sprint.` |
+| `risk` | 可能出问题，还没发生 | `There's a risk that we won't finish it this sprint.` |
 | `delay` / `behind` | 已经确定会晚 | `This story will be delayed by two days.` |
 
 你们的 Tech Lead 很常问 `Is it a hard blocker?`。`hard blocker` 是"真的完全卡死"；`not a hard blocker` 是"有点麻烦，但能绕过去，不影响继续做"。
@@ -101,7 +101,7 @@ These two tasks don't depend on each other, so we can work on them in parallel.
 ### 3.3 提醒风险 🟡
 
 ```text
-There's a risk that we can't finish it in this sprint.
+There's a risk that we won't finish it in this sprint.
 这个 Sprint 有可能做不完。
 
 The license will expire soon, so we may need to move to another tool.
@@ -239,6 +239,42 @@ Alex 的说法里有完整的四步：**问题**（`blocked on the iOS pipeline`
 | `I'll mark it as at risk.` | Story 被标记为有风险 | 下次会议要给出新进展 |
 | `It's unblocked now.` | 问题解决了，可以继续 | 更新状态 |
 
+### 5.1 听问题，一句话回答
+
+别人问你卡点时，大多是下面这几种问法。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。回答换成你自己的情况。
+
+```text
+Ken: Is anything blocking you?
+Ken：有什么卡住你了吗？
+
+Alex: Yes, I'm still waiting for the access request.
+Alex：有，我还在等权限申请。
+
+Ken: Is it a hard blocker?
+Ken：是完全卡死了吗？
+
+Alex: Not really. I can work on the Android part first.
+Alex：不算，我可以先做 Android 部分。
+
+Grace: What do you need to unblock it?
+Grace：要解决这个，你需要什么？
+
+Alex: I need someone from the platform team to approve it.
+Alex：我需要平台组有人帮我批一下。
+
+Grace: Will it be done this sprint?
+Grace：这个 Sprint 能做完吗？
+
+Alex: Probably not. I need two more days.
+Alex：可能不行，我还需要两天。
+
+Priya: Do you need any help?
+Priya：需要帮忙吗？
+
+Alex: Yes. Could you take a look at my PR?
+Alex：需要。你能看一下我的 PR 吗？
+```
+
 ## 6. 字幕里怎么认
 
 | 字幕里可能看到 | 实际意思 / 标准说法 |
@@ -311,7 +347,7 @@ I'm blocked by the test account. I requested it on Monday, but it's still pendin
 2. This story depends ___ the platform team.
 3. ___ the repository is created, we can start.
 4. I'm waiting ___ the final design.
-5. There's a risk ___ we can't finish it this sprint.
+5. There's a risk ___ we won't finish it this sprint.
 
 **C. 用四步法说成英文**
 

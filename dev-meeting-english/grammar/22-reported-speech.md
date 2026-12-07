@@ -18,7 +18,7 @@ Ken confirmed that the Linux step can pull the Docker image.
 
 The real information is in the second half. `As Mia just mentioned` and `Ken confirmed that` only tell you **who said it and how**.
 
-Textbooks focus on tense backshift. Meeting data shows that **speakers rarely backshift**: the past perfect appears only 0.4 times per 10,000 words. What you really need is to recognize reporting structures, separate `say` from `tell`, and use a few reporting verbs correctly.
+Textbooks focus on tense backshift (also called "sequence of tenses"): because the reporting verb `said` is past, the tense of the original words moves one step into the past, e.g. `is` becomes `was` (see section 6). Meeting data shows that **speakers rarely backshift**: the past perfect appears only 0.4 times per 10,000 words. What you really need is to recognize reporting structures, separate `say` from `tell`, and use a few reporting verbs correctly.
 
 **After this lesson, you can:**
 
@@ -43,11 +43,11 @@ Meetings use reported speech almost all the time. Direct speech appears mainly w
 
 **Pattern:** `who + reporting verb + (that) + full clause`
 
-The full clause is an object clause, covered in [G18 Noun Clauses](18-noun-clauses.md). `that` is often dropped in speech.
+The full clause is an object clause, covered in [G18 Noun Clauses](18-noun-clauses.md): the whole small sentence is the object of `said` and answers "what did he say?". `that` is often dropped in speech.
 
 ## 2. Set Phrases: as I mentioned / like I said (Most Frequent)
 
-The most common kind of reporting is not a full `he said that…` sentence but a short phrase meaning "this was said earlier; I'm repeating it".
+The most common kind of reporting is not a full `he said that…` sentence but a short phrase meaning "this was said earlier; I'm repeating it". This kind of **inserted phrase** is a short piece put into the sentence, usually with commas around it; remove it and the rest is still a complete sentence.
 
 **Pattern:** `As + person + (just / already) + mentioned / said, + main clause`
 
@@ -114,6 +114,12 @@ Someone asked in the chat whether we have the AWS environment already.
 
 ❌ `She asked what is the plan.` ✅ `She asked what the plan is.`
 
+Meetings also use the **present continuous** to report a question just asked, for example in the chat. No backshift is needed:
+
+```text
+Ken is asking if we can move the meeting to Friday.
+```
+
 Meetings also use polite "self-reported" questions: `I wonder if…`, `I'm not sure if…`, `I was wondering if…`. See [G18](18-noun-clauses.md).
 
 ## 5. Reporting Requests and Suggestions
@@ -124,6 +130,12 @@ Meetings also use polite "self-reported" questions: `I wonder if…`, `I'm not s
 Ken asked me to update the ticket.
 
 The lead told us not to merge it before Friday.
+```
+
+In speech you will also hear `say to do`, with no person, meaning "said that we should":
+
+```text
+He said to wait until Friday.
 ```
 
 **Suggestions:** `suggest` has two correct patterns, and **never takes "person + to do"**.
@@ -139,7 +151,7 @@ Priya suggested that we post the details in the wider group.
 ❌ `Priya suggested us to post the details.`
 ✅ `Priya suggested that we post the details.`
 
-> The base form `post` in `suggest that we post` is a trace of the subjunctive. In meetings people usually say `suggested we post` or `suggested we should post`; both are fine. See [G24](24-advanced-grammar-overview.md).
+> The base form `post` in `suggest that we post` (no -s, no past tense) is a trace of the subjunctive, an old verb form for suggestions and wishes rather than facts. In meetings people usually say `suggested we post` or `suggested we should post`; both are fine. See [G24](24-advanced-grammar-overview.md).
 
 ## 6. Backshift: The Rule and the Spoken Exceptions
 

@@ -66,7 +66,7 @@ Start with these three questions. Read them once to distinguish **status, timing
 | --- | --- | --- |
 | 1–4 | Read for meaning, then cover the text and listen. | Give the piece of information requested. A time alone can answer a *when* question. |
 | 5–8 | Listen and answer before checking the text. | Try a new wording such as `Is the login issue fixed?` Use the [clarification lesson](meetings/04-questions-and-clarifying.md) rather than guessing. |
-| 9–12 | Check the text after the whole exchange. | Use defect or review scenarios from sets 7 and 8 of the [listening lab](../adult-software-english-course/04-listening-lab.md). Have your partner follow up, for example with `What do you need from me?` |
+| 9–12 | Check the text after the whole exchange. | Use defect or review scenarios from sets 7 and 8 of the [listening lab](practice/03-listening-lab.md). Have your partner follow up, for example with `What do you need from me?` |
 | 13–16 | Keep subtitles off for unfamiliar questions; use them for review. | Try a different speaker or an unfamiliar meeting clip. After replying, check whether you missed a date, an owner, or a negative. |
 
 **Once a week, use one of these ten-minute sessions for five unfamiliar questions.** Record one outcome per question: answered directly / answered after one clarification / answered only after reading / not yet answered. If the text immediately unlocks the answer, practice recognizing the sounds. If you understand the question but cannot reply in English, practice a short answer instead. This checks conversation skills separately from the grammar tests below.

@@ -31,6 +31,8 @@ English nouns are **countable** (one, two, three) or **uncountable** (cannot be 
 
 > **A singular countable noun needs a determiner**: `a / an / the / this / my / our / each / one`, and so on.
 
+A **determiner** is a small word before a noun that says "which one / whose / how many".
+
 ```text
 I fixed a bug.
 
@@ -111,7 +113,7 @@ People are still testing it.
 
 ## 4. Nouns Describing Nouns: Reading Noun Stacks 🔴
 
-English often stacks nouns. The earlier nouns describe; **the last noun is the head**.
+English often stacks nouns. The earlier nouns describe the later ones, like adjectives; **the last noun is the head**.
 
 ```text
 the login page
@@ -174,11 +176,19 @@ a user
 
 ### 6.2 the: Both Sides Know Which One
 
+**The most common pattern: use `a` the first time you mention something, and `the` when you mention the same thing again.**
+
+```text
+I found a bug yesterday. The bug only happens on iOS.
+
+We need a new branch for this. I'll create the branch today.
+```
+
 | Use | Examples |
 | --- | --- |
 | Mentioned before or under discussion | `I checked the PR.` |
 | A specific team, part, or system | `the design team`, `the web part`, `the backend` |
-| Ordinals, superlatives, `same / next / last / only / latest / current` | `the first story`, `the next one`, `the latest version` |
+| Ordinals (`first`, `second`…), superlatives (`best`, `fastest`…), `same / next / last / only / latest / current` | `the first story`, `the next one`, `the latest version` |
 | The only one in the situation | `the screen`, `the chat`, `the agenda` |
 
 ```text
@@ -247,9 +257,11 @@ Any comments are welcome.
 
 ### 7.2 many / much / a lot of 🟡
 
-`much` is mainly used in negatives and questions; positive sentences usually use `a lot of`.
+`much` is mainly used in negatives and questions; positive sentences usually use `a lot of`. To ask about quantity, use `How many` with countable nouns and `How much` with uncountable nouns.
 
 ```text
+How many tickets are left?
+
 There isn't much time left.
 
 How much work is left?
@@ -401,7 +413,7 @@ It's a two-day task, so I'll finish it by Friday.
 1. I have ___ quick update.
 2. It's ___ API issue, not ___ UI issue.
 3. Let's move to ___ next topic.
-4. I'll check it on ___ Jira.
+4. I'll check it in ___ Jira.
 5. We'll finish it in ___ next sprint.
 
 **C. Choose the right word**

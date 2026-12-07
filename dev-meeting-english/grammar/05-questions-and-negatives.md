@@ -25,7 +25,7 @@ If it is not merged, Chinese habit says "Right, not yet", but English says `No, 
 **After this lesson, you can:**
 
 1. Form yes/no questions by moving the helper verb: `Is …?`, `Do you …?`, `Did you …?`, `Can you …?`, `Have you …?`
-2. Ask with `what / when / who / how`, and tell the word order of `Who is working on it?` from `What did you change?`
+2. Ask with `what / when / who / how`, tell the word order of `Who is working on it?` from `What did you change?`, and answer with just the key information (`Tomorrow.`, `About two days.`).
 3. Form negatives correctly: `don't / doesn't / didn't`, `not yet`, `no + noun`, `I don't think …`
 4. Respond naturally with short answers, and answer negative questions according to the facts.
 
@@ -35,6 +35,13 @@ English forms questions and negatives with **the first helper verb in the predic
 
 - **Question:** move it before the subject.
 - **Negative:** add `not` after it.
+
+> **A few terms in plain words:**
+>
+> - **Subject**: the "who / what" of the sentence, such as `It`, `You`, `She`.
+> - **Predicate**: the verb group that says "does what / is what", such as `is ready`, `can see`, `has checked`.
+> - **Helper verb**: a small word in front of the main verb that "helps" but has no meaning of its own, such as `is / are`, `can / will`, `has / have`, `do / does / did`.
+> - Words such as `can / could / will / should`, which add meanings like "able to", "future", or "advice", are **modal verbs**; see [G11](11-modal-verbs.md). `has checked` ("`have / has` + another form of the verb") is the **present perfect**; see [G08](08-past-simple-and-present-perfect.md). For this lesson, just remember that all of them can act as the operator.
 
 | Statement | Negative | Question | Operator |
 | --- | --- | --- | --- |
@@ -95,6 +102,8 @@ Have you checked the latest build?
 Has the PR been merged?
 ```
 
+`been merged` means "has been merged by someone" (the passive; see [G12](12-passive-voice.md)). For now, learn the whole sentence as a fixed question.
+
 ## 3. Wh- Questions: what, who, when, how… 🔴
 
 **Pattern:** `question word + yes/no question order`
@@ -123,6 +132,8 @@ How long will the migration take?
 
 ### 3.1 Subject Questions Take No do 🔴
 
+First, two terms: the **subject** is the person or thing doing the action (`Ken` in `Ken fixed it.`); the **object** is what the action is done to (`it` in `Ken fixed it.`).
+
 When the question word **is the subject** ("who did it", "what happened"), keep statement order and don't add `do`:
 
 | Asking about the subject (no do) | Asking about the object (add do) |
@@ -145,6 +156,28 @@ How about Thursday?
 ```
 
 The Chinese word *zěnme* ("how") tempts speakers to say `How do you think?`, but to ask for an opinion English uses `what`. `How do you feel about it?` is also fine, but `What do you think?` is the meeting standard. After `why`, keep question order: `Why don't we …?`, not `Why we don't …?`. `How about …?` makes a suggestion and needs no helper verb.
+
+### 3.3 Answering Wh- Questions: Give the Information 🔴
+
+You **cannot answer a wh- question with `Yes / No`**. Give the information that was asked for. In meetings, a key word or short phrase is completely fine:
+
+```text
+When will it be ready?
+
+Tomorrow. / By Friday.
+
+Who is working on this?
+
+Me. / I am.
+
+How long will it take?
+
+About two days.
+
+What's the status?
+
+It's in review.
+```
 
 ## 4. Choice Questions: A or B? 🟡
 
@@ -196,6 +229,8 @@ For more spoken tags such as `right?`, `you know?`, and `okay?`, see [G23](23-sp
 | Modal | can / will / should + not | `I can't access it.`, `It won't work.` |
 | Perfect | have / has + not + past participle | `I haven't checked it yet.` |
 | Ordinary verb | do / does / did + not + base verb | `It doesn't work.`, `I didn't see the message.` |
+
+> **Past participle**: the "third form" of a verb, used after `have / has`, such as `checked`, `started`, `done`, `seen`. Regular verbs add `-ed`, just like the past tense; for irregular ones, see [G08](08-past-simple-and-present-perfect.md).
 
 ```text
 I don't have any updates today.
@@ -292,12 +327,18 @@ Can't you see my screen?
 | Question | Yes | No |
 | --- | --- | --- |
 | `Is it ready?` | `Yes, it is.` | `No, it isn't.` |
+| `Are you ready?` | `Yes, I am.` | `No, I'm not.` |
 | `Do you have access?` | `Yes, I do.` | `No, I don't.` |
 | `Did you check it?` | `Yes, I did.` | `No, I didn't.` |
 | `Can you see my screen?` | `Yes, I can.` | `No, I can't.` |
-| `Have you tested it?` | `Yes, I have.` | `No, I haven't.` |
+| `Will it be ready by Friday?` | `Yes, it will.` | `No, it won't.` |
+| `Have you tested it?` | `Yes, I have.` | `No, I haven't.` / `Not yet.` |
+
+Note: when the question uses `you`, answer with `I` (`Are you …?` → `Yes, I am.`); when it uses `it`, answer with `it`.
 
 ❌ `Yes, I can see.` (missing object) ✅ `Yes, I can.` or `Yes, I can see it.`
+
+❌ `Yes, I'm.` ❌ `Yes, it's.` ✅ `Yes, I am.` ✅ `Yes, it is.` (A positive short answer cannot end with a contraction; negatives can: `No, it isn't.`)
 
 **More natural meeting responses:**
 
@@ -370,6 +411,7 @@ No, I don't have any questions.
 | `I don't have no questions.` | `I don't have any questions.` | no double negatives |
 | `— Isn't it done? — Yes.` (it's not done) | `— Isn't it done? — No, not yet.` | answer the fact |
 | `Yes, I can see.` | `Yes, I can.` / `Yes, I can see it.` | `see` needs an object, or use the operator only |
+| `— Are you ready? — Yes, I'm.` | `— Are you ready? — Yes, I am.` | no contraction at the end of a positive short answer |
 
 ## 12. Sentences You Can Use Today
 
@@ -415,6 +457,7 @@ I don't think we need it for this sprint.
 1. Isn't the PR merged yet? (Fact: not merged)
 2. Don't you have access to Jira? (Fact: you do have access)
 3. The build failed again, right? (Fact: it did fail)
+4. When will the fix be ready? (Fact: tomorrow)
 
 **D. Correct the sentences**
 
@@ -443,6 +486,7 @@ I don't think we need it for this sprint.
 1. No, not yet. It's still under review.
 2. Yes, I do. I can access it.
 3. Yes, it did. / Right, it failed again.
+4. Tomorrow. / It'll be ready tomorrow. (Give the information; don't say Yes / No.)
 
 **D.**
 1. Does anyone have any comments?

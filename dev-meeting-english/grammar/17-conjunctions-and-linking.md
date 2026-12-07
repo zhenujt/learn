@@ -42,7 +42,7 @@ Two differences from Chinese:
 - **Chinese uses pairs** ("because … so …", "although … but …"). **English uses one word only:** with `because`, drop `so`; with `although`, drop `but`.
 - **Chinese often links clauses with no word at all.** In English, two full clauses need a linking word or a full stop, not just a comma.
 
-> Terms: `and / but / or / so` are **coordinating conjunctions** (they join equal parts). `because / when / if` are **subordinating conjunctions** that start a clause; see [G20 Adverbial Clauses](20-adverbial-clauses.md). `also / then` are adverbs, but they do linking work in meetings, so they are covered here.
+> Terms: `and / but / or / so` are **coordinating conjunctions** (they join equal parts). `because / when / if` are **subordinating conjunctions** that start a **subordinate clause**: a small sentence inside a bigger one that cannot stand alone, such as `because the API is down`. The part that can stand alone (`we can't test it`) is the **main clause**. See [G20 Adverbial Clauses](20-adverbial-clauses.md). `also / then` are adverbs, but they do linking work in meetings, so they are covered here.
 
 ## 2. so: The Most Frequent Linking Word in Meetings
 
@@ -132,6 +132,8 @@ Send me the link so I can check it.
 
 **Purpose vs result:** purpose `so (that)` usually has `can / will / could` and describes a goal. Result `so` describes something that happened or must follow.
 
+For more purpose and result clauses (including `so … that`), see [G20](20-adverbial-clauses.md).
+
 ### 2.5 so Replacing a Clause: I think so, If so
 
 ```text
@@ -155,6 +157,8 @@ We have so many tickets this sprint.
 
 So far, everything looks good.
 ```
+
+For `so` vs `such` (`such a big change`), see [G15](15-adjectives-adverbs-comparison.md).
 
 ## 3. and: Adding, Listing, Sequence
 
@@ -245,6 +249,7 @@ Two reminders:
 
 - **In negative sentences use `either`** at the end: `I didn't see it either` sounds more natural than `I also didn't see it`. Short replies: `Me too.` / `Me neither.`
 - **Use only one "also" word per clause.** `I will also take a look at the PR as well` repeats itself; keep one.
+- **`too` has two meanings; check its position.** At the end it means "also" (`I checked it, too.`); before an adjective it means "excessively" (`It's too slow.`; see [G15](15-adjectives-adverbs-comparison.md)).
 
 ## 7. then: Sequence and Conclusion
 
@@ -306,7 +311,7 @@ Rare in meetings; recognize them in documents and email:
 | --- | --- |
 | `both A and B` | `It supports both iOS and Android.` |
 | `either A or B` | `We can use either Harness or GitHub Actions.` |
-| `neither A nor B` ⚪ | `Neither option is ready.` |
+| `neither A nor B` ⚪ | `Neither the API nor the UI is ready.` |
 | `not only A but also B` | `It's not only for the design system but also for other teams.` |
 
 ```text
@@ -414,7 +419,7 @@ So that's all for my part. Thank you.
 3. Is it a blocker? I don't think so.
 4. Please assign it to me so that I can track it.
 5. So that's all for today.
-6. Okay, so next one is the release plan.
+6. Okay, so the next one is the release plan.
 
 **B. Fill in with and / but / or / so / because / either / also**
 

@@ -4,7 +4,6 @@ import "@toast-ui/editor/dist/toastui-editor.css";
 import { App } from "./App";
 import { HomePage } from "./HomePage";
 import { NumberPage } from "./NumberPage";
-import { PlanPage } from "./PlanPage";
 import { SentencesPage } from "./SentencesPage";
 import { WordsPage } from "./WordsPage";
 import documents from "virtual:analysis-documents";
@@ -16,13 +15,14 @@ const prepositionDocumentPath = "zero-to-work-english/04-工作沟通B1/software
 function resolvePage(pathname: string): ReactElement {
   const requestedPath = new URL(window.location.href).searchParams.get("doc");
   if ((pathname === siteBasePath && requestedPath === null) || /\/list\/?$/.test(pathname)) return <HomePage />;
-  if (/\/plan\/?$/.test(pathname)) return <PlanPage />;
   if (/\/sentences\/?$/.test(pathname)) return <SentencesPage />;
   if (/\/words\/?$/.test(pathname)) return <WordsPage />;
   if (/\/number\/?$/.test(pathname)) return <NumberPage />;
   const defaults = new Map([
     ["adult-english", "adult-software-english-course/README.zh.md"],
     ["workplace-speaking", "workplace-spoken-english.zh.md"],
+    // The 24-week plan page was retired; its bookmark opens the current study plan.
+    ["plan", "dev-meeting-english/00-study-plan.zh.md"],
     ["demo-platform", "demo-platform.md"],
     ["meeting-complete-vocabulary", "meeting-complete-vocabulary.zh.md"],
     ["meeting-english-phrases", "meeting-english-phrases.zh.md"],

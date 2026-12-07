@@ -1,11 +1,9 @@
-# 听力训练室：十组短信息任务
-
-<!-- course-status: dev-meeting-english -->
-
-> 📦 **已存档（2026-11-26）**：本文内容已合并到新主线教材 [软件开发会议英语：从看懂字幕到开口汇报](../dev-meeting-english/README.zh.md)，对应 [学习计划：16 周，每天 40 分钟](../dev-meeting-english/00-study-plan.zh.md)。本文保留作参考，不再更新；学习请以新教材为准。
+# P03 听力练习：十组短信息任务
 
 
-[English](04-listening-lab.md) · [目录](README.zh.md) · [发音](01-sounds-and-spelling.zh.md) · [测评](05-assessments.zh.md)
+> **类型：听力练习** ｜ 配合 [16 周学习计划](../00-study-plan.zh.md) 使用 ｜ 每组 10–15 分钟
+>
+> [English version](03-listening-lab.md) · [上一篇：P02 阶段测验](02-checkpoint-tests.zh.md) · [发音入门](../../zero-to-work-english/01-发音入门/README.md) · [课程首页](../README.zh.md)
 
 ## 声音怎样准备
 
@@ -26,7 +24,7 @@
 
 记录每题是独立听到、重复后听到、还是看文才知道。会请求重复本身是技能，不自动算失败。熟练后用变式，变式答案以新朗读的实际信息为准。
 
-## 第 1 组：新同事（第 2 课后）
+## 第 1 组：新同事（第 2 周后）
 
 辅助词：tester 软件测试者；bag 包。
 
@@ -56,7 +54,7 @@ Rosa，测试者，电脑是 Rosa 的，充电器在她包里。电脑不是新�
 
 给朗读者的变式：tester 换 designer，bag 换 desk。学习者更新职业和位置，不能重复旧答案。
 
-## 第 2 组：会议改时间（第 4 课后）
+## 第 2 组：会议改时间（第 4 周后）
 
 辅助词：changed 改变了；instead 改成、替代。
 
@@ -80,13 +78,13 @@ The meeting is on Thursday. The time has changed. It is not at nine fifteen. It 
 <details>
 <summary>答案、含义与回复</summary>
 
-周四，9:15 改成 9:50，306 室，UTC+0。回复：Thursday at 9:50, UTC+0, in Room 306. Is that correct? 复述请确认。has changed 先整句理解，第 11 课会讲形式。没有交代上午晚上，需要区分时继续问，别猜。
+周四，9:15 改成 9:50，306 室，UTC+0。回复：Thursday at 9:50, UTC+0, in Room 306. Is that correct? 复述请确认。has changed 先整句理解，[G08](../grammar/08-past-simple-and-present-perfect.zh.md) 会讲这个形式。没有交代上午晚上，需要区分时继续问，别猜。
 
 </details>
 
 变式：新时间改 10:15，房间改 308，完整复述。
 
-## 第 3 组：菜单缺货（第 6 课后）
+## 第 3 组：菜单缺货（第 5 周后）
 
 辅助词：soup 汤；total 合计。
 
@@ -128,7 +126,7 @@ Server: Yes, you can.
 
 变式：三明治缺货，改米饭和水，总共六美元。朗读者完整调整对话，不只换一个词导致矛盾。
 
-## 第 4 组：临时地点与当前活动（第 8 课后）
+## 第 4 组：临时地点与当前活动（第 6 周后）
 
 辅助词：repair 修理；result 结果。
 
@@ -158,7 +156,7 @@ I usually work in Room 12, but someone is repairing the window there. Today I'm 
 
 变式：14 改 16，2:30 改 3:30，平时房间不变。
 
-## 第 5 组：第一次处理失败（第 9 课后）
+## 第 5 组：第一次处理失败（第 7 周后）
 
 辅助词：connection 连接；address 本例为服务器地址。
 
@@ -188,7 +186,7 @@ Yesterday at eleven, the app lost its connection. I restarted it, but the connec
 
 变式：地址正确，添加缺少的设置才解决。朗读者同时改原因与解决句。
 
-## 第 6 组：完成状态与条件计划（第 12 课后）
+## 第 6 组：完成状态与条件计划（第 8 周后）
 
 辅助词：permission 许可；summary 摘要。
 
@@ -218,7 +216,7 @@ I've written the summary and sent it to the team. I haven't run the final tests 
 
 变式：Mei 换 Arun，权限周五上午才有，估时改成 I'll revise the estimate after I get access（拿到权限再改估时）。
 
-## 第 7 组：可复现缺陷（第 14 课后）
+## 第 7 组：可复现缺陷（第 9 周后）
 
 辅助词：affected 受影响；session 一次使用会话。
 
@@ -248,7 +246,7 @@ I'm testing in the staging environment with Browser R version eight. I open a ne
 
 变式：四次均发生、正文也消失；修改观察范围和频率，根因仍未知。
 
-## 第 8 组：评审优先项（第 16 课后）
+## 第 8 组：评审优先项（第 10 周后）
 
 辅助词：approval 批准；wording 提示用词。
 
@@ -278,7 +276,7 @@ The empty-input check needs to happen before the network request. That's require
 
 变式：改名也必须，错误提示仍保留。别复用旧版“可选”判断。
 
-## 第 9 组：发布决策会（第 17 课后）
+## 第 9 组：发布决策会（第 11 周后）
 
 辅助词：target 目标；evidence 决策证据。
 
@@ -318,7 +316,7 @@ Coordinator: Thanks, Leila. I'll record you as the decision owner.
 
 变式：评审改明天 11:00，且周五不再是目标、评审后重选日期。朗读者同步改开头周五表述，保持一致。
 
-## 第 10 组：事故交接（第 20 课后）
+## 第 10 组：事故交接（第 12 周后）
 
 辅助词：sample 样本；recovery 恢复；handover 交接。
 
@@ -350,6 +348,6 @@ Here's the handover. At thirteen ten, four of six report downloads failed in our
 
 ## 十组之后
 
-用[测评](05-assessments.zh.md)新脚本检验迁移。继续选合法可用、有脚本且部分能懂的短材料：日常对话、初级解释，再到公开软件演示。先听、查文、重听、概括、回复。长度、速度、说话人变化、主题陌生度一次增加一项；不是越长就一定越难。
+十组做完后，用[学习计划](../00-study-plan.zh.md)里的「每周 5 个陌生问题」检验能不能迁移到新材料。继续选合法可用、有脚本且部分能懂的短材料：日常对话、初级解释，再到公开软件演示。先听、查文、重听、概括、回复。长度、速度、说话人变化、主题陌生度一次增加一项；不是越长就一定越难。
 
 未获授权不使用私人工作录音。字幕脚本有帮助但也会错，逐步加入不看文本和即时追问，避免阅读能力掩盖听力不足。

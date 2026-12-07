@@ -34,6 +34,8 @@ Most of the stories are done, but we still need some feedback from the design te
 
 > **单数可数名词前面必须有一个"限定词"**：`a / an / the / this / my / our / each / one` 等。
 
+**限定词**就是放在名词前面、说明"哪一个 / 谁的 / 多少"的小词。
+
 ```text
 I fixed a bug.
 我修了一个 Bug。
@@ -131,7 +133,7 @@ People are still testing it.
 
 ## 4. 名词修饰名词：读懂"名词串" 🔴
 
-英语喜欢把名词直接叠在一起，前面的名词当定语，**最后一个才是核心**。
+英语喜欢把名词直接叠在一起，前面的名词当定语（修饰后面的名词，像形容词一样），**最后一个才是核心**。
 
 ```text
 the login page
@@ -202,11 +204,21 @@ a user
 
 ### 6.2 the：双方都知道是"哪一个"
 
+**最常见的规律：第一次提到用 `a`，再提到同一个东西就用 `the`。**
+
+```text
+I found a bug yesterday. The bug only happens on iOS.
+我昨天发现了一个 Bug。这个 Bug 只在 iOS 上出现。
+
+We need a new branch for this. I'll create the branch today.
+这个需要一个新分支。我今天就建这个分支。
+```
+
 | 用法 | 例子 |
 | --- | --- |
 | 前面提过，或正在讨论的 | `I checked the PR.`（我们都知道的那个 PR） |
 | 某个团队、模块、系统 | `the design team`、`the web part`、`the backend` |
-| 序数词、最高级、`same / next / last / only / latest / current` | `the first story`、`the next one`、`the latest version` |
+| 序数词（`first`、`second`…）、最高级（`best`、`fastest`…）、`same / next / last / only / latest / current` | `the first story`、`the next one`、`the latest version` |
 | 场景里唯一的东西 | `the screen`、`the chat`、`the agenda` |
 
 ```text
@@ -283,9 +295,12 @@ Any comments are welcome.
 
 ### 7.2 many / much / a lot of 🟡
 
-`much` 主要用于否定句和疑问句；肯定句里更常说 `a lot of`。
+`much` 主要用于否定句和疑问句；肯定句里更常说 `a lot of`。问数量时，可数名词用 `How many`，不可数名词用 `How much`。
 
 ```text
+How many tickets are left?
+还剩几个工单？
+
 There isn't much time left.
 剩下的时间不多了。
 
@@ -466,7 +481,7 @@ It's a two-day task, so I'll finish it by Friday.
 1. I have ___ quick update.
 2. It's ___ API issue, not ___ UI issue.
 3. Let's move to ___ next topic.
-4. I'll check it on ___ Jira.
+4. I'll check it in ___ Jira.
 5. We'll finish it in ___ next sprint.
 
 **C. 选择正确的词**

@@ -23,7 +23,7 @@ For the native part, most tasks are already done.
 
 1. 看懂 `for` 的 7 种会议用法，并能按句子判断是哪一种。
 2. 掌握 `to`、`of`、`in`、`on`、`with`、`from`、`by`、`at`、`about` 的核心关系。
-3. 记住 30 个会议高频介词短语，比如 `on track`、`in progress`、`from my side`。
+3. 记住 20 个会议高频介词短语，比如 `on track`、`in progress`、`from my side`。
 4. 认出字幕里非母语同事常见的介词错误，不去模仿它们。
 
 ## 1. 先建立一个正确的认识
@@ -306,7 +306,7 @@ The change is visible to all users.
 这个改动对所有用户可见。
 ```
 
-> ⚠️ `to` 有两种身份：介词（后面接名词）和不定式符号（后面接动词原形）。`move to the next topic` 里的 `to` 是介词；`need to check` 里的 `to` 是不定式，详见 [G13](13-to-do-doing-done.zh.md)。
+> ⚠️ `to` 有两种身份：介词（后面接名词）和不定式符号（后面接动词原形；`to + 动词原形` 叫**不定式**，如 `to check`）。`move to the next topic` 里的 `to` 是介词；`need to check` 里的 `to` 是不定式，详见 [G13](13-to-do-doing-done.zh.md)。
 >
 > 少数固定搭配里的 `to` 是介词，后面要接 `-ing`：`look forward to hearing from you`、`be used to working remotely`。
 
@@ -356,6 +356,51 @@ We will finish it in two days.
 ```
 
 `in two days` 和 `within two days` 的区别：`in two days` 是"两天后"；`within two days` 是"两天之内（不超过两天）"。
+
+### 5.1 时间：at 几点，on 哪天，in 一段时间
+
+先看一句最常见的：
+
+```text
+The demo is on Monday at 10 AM.
+演示在周一上午 10 点。
+```
+
+拆开：`on Monday`（哪一天）+ `at 10 AM`（几点）。**一个时间点用 `at`，某一天用 `on`，比一天长的时间（月、年）或一天里的上午、下午用 `in`。**
+
+| 介词 | 用在 | 例子 |
+| --- | --- | --- |
+| `at` | 钟点、时刻 | `at 3 PM`、`at noon`、`at the end of the sprint` |
+| `on` | 星期、日期、具体某一天 | `on Monday`、`on May 5`、`on Friday morning` |
+| `in` | 月、年、季度、上午 / 下午、一段时间之后 | `in May`、`in 2025`、`in Q3`、`in the morning`、`in two days` |
+
+```text
+Let's meet at 3 PM.
+我们下午 3 点碰一下。
+
+The release is on May 5.
+发布在 5 月 5 日。
+
+We will start the migration in Q3.
+我们会在第三季度开始迁移。
+
+I'm usually free in the afternoon.
+我通常下午有空。
+```
+
+**`this / next / last / every` 前面不加介词：**
+
+```text
+Let's discuss it next Monday.
+我们下周一再讨论吧。
+
+I fixed it last week.
+我上周修好的。
+```
+
+❌ `on next Monday`、`in last week` ✅ `next Monday`、`last week`
+
+注意：泛指上午用 `in the morning`，具体某天的上午用 `on`：`on Friday morning`。日期和星期的读法见 [年份、月份、星期与数字读法](../../numbers-years-months-weekdays.zh.md)。
 
 ## 6. with：和……一起、用、带有
 
@@ -436,6 +481,36 @@ Do you have any questions about this?
 | `across` | 跨越 | `across all teams` |
 | `behind / ahead of` | 落后于 / 提前于 | `We are behind schedule.` |
 
+### 10.1 as：拿 A 当 B 用
+
+先看生活里的例子。没有鼠标垫，就拿一本书垫在鼠标下面：
+
+```text
+I use this book as a mouse pad.
+我拿这本书当鼠标垫。
+```
+
+拆成两块：`I use this book`（我用这本书）+ `as a mouse pad`（当鼠标垫）。**`use A as B` 就是「拿 A 当 B 用」。** 会议里的句子用法一样：
+
+```text
+I'll use your code as a starting point and improve the logic.
+我会在你的代码基础上改进逻辑。
+```
+
+`your code` 是 A，`a starting point` 是 B。意思是不从零开始写，而是拿你的代码当起点。
+
+| 你会这样说 | 意思 |
+| --- | --- |
+| `use this template as a reference` | 拿这个模板作参考 |
+| `use this version as a backup` | 拿这个版本当备份 |
+| `use it as a temporary fix` | 先拿它临时解决问题 |
+
+固定的只有 `as`。`a` 属于后面的名词：说一个起点用 `as a starting point`；`evidence`（证据）不可数，就说 `use the logs as evidence`。
+
+`as` 也能说明人的身份：`I joined the review as an observer.`（我以旁听者的身份参加了评审。）
+
+> ⚠️ 别和 `for` 混：`We use this template as a checklist.` 是「拿模板**当**检查清单」；`We use this template for code reviews.` 是「拿模板**来做**代码评审」。`as` 后面是它充当的东西，`for` 后面是要做的事。
+
 ## 11. 会议高频介词短语（整体记）
 
 | 短语 | 意思 | 短语 | 意思 |
@@ -481,6 +556,21 @@ Thanks in advance.
 | `thanks for your share` | `thanks for sharing` |
 | `in Monday` | `on Monday` |
 
+5. **介词可能跑到句末。** 在问句和定语从句里，介词常常留在最后。把它和前面的动词连起来理解：`work on`、`assign to`、`wait for`。
+
+```text
+What are you working on?
+你在做什么？
+
+Who is this ticket assigned to?
+这个工单分配给谁了？
+
+What are we waiting for?
+我们在等什么？
+```
+
+`the ticket I'm working on`（我正在做的工单）也是这样，见 [G19](19-relative-clauses.zh.md)。
+
 ## 13. 常见错误
 
 | ❌ 错误 | ✅ 正确 | 原因 |
@@ -492,6 +582,7 @@ Thanks in advance.
 | `Please finish until Friday.` | `Please finish by Friday.` | 截止用 `by` |
 | `I will finish it after two days.` | `I will finish it in two days.` | 将来的"几天后"用 `in` |
 | `I worked here since three years.` | `I have worked here for three years.` | 一段时间用 `for` |
+| `Let's meet on next Monday.` | `Let's meet next Monday.` | `next / last / this` 前不加介词 |
 
 ## 14. 你可以直接用的句子
 
@@ -538,24 +629,27 @@ That's all for my part. Thank you.
 4. I left a comment ___ the PR.
 5. Let's talk ___ the release plan.
 6. He has been out of office ___ Monday.
+7. The demo is ___ Friday ___ 3 PM.
 
 **C. 改错**
 
 1. Thanks for share the document.
 2. We need to discuss about the timeline.
 3. Regarding to the budget, we need more data.
+4. Let's discuss it on next Monday.
 
 <details>
 <summary>答案</summary>
 
 **A.** 1 话题　2 原因　3 用途　4 对象　5 时间（暂时）　6 搭配（wait for）　7 范围
 
-**B.** 1 for　2 to, by　3 of　4 on　5 about　6 since
+**B.** 1 for　2 to, by　3 of　4 on　5 about　6 since　7 on, at
 
 **C.**
 1. Thanks for sharing the document.
 2. We need to discuss the timeline.
 3. Regarding the budget, we need more data.（或 As for the budget, …）
+4. Let's discuss it next Monday.
 
 </details>
 

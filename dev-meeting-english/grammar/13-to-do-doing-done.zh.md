@@ -10,6 +10,19 @@
 
 中文可以把动词一个接一个地排：我们"需要""确保"流水线"搭好"再"开始""做"组件。英文不行。**一个句子（一个分句）只能有一个真正的谓语动词**，其他动词都要变形，变成 `to do`、`doing` 或 `done`。
 
+> **谓语动词** = 句子里说"主语做什么"的那个主要动词，它会跟着时态和主语变化（`need / needs / needed`），见 [G01](01-sentence-skeleton.zh.md)。**分句** = 一组"主语 + 谓语"。**非谓语动词** = 句子里其他变了形、不当谓语的动词，也就是本课的 `to do`、`doing`、`done`。
+
+先看一个短句：
+
+```text
+I want to share my screen.
+我想共享一下屏幕。
+```
+
+`want` 是谓语；`share` 是第二个动词，所以要变成 `to share`。不能说 `I want share my screen.`
+
+再看一个长一点的会议句子：
+
 ```text
 We need to make sure the pipeline is set up before we start working on the components.
 我们需要确保在开始做组件之前，流水线已经搭好。
@@ -44,6 +57,16 @@ Here is the updated document.
 ```
 
 记住这三种感觉，遇到没学过的搭配也能猜个大概。
+
+**课本里的名称（认得即可）：**
+
+| 本课叫法 | 课本叫法 | 例子 |
+| --- | --- | --- |
+| `to do` | 不定式（`to` + 动词原形） | `I want to share.` |
+| `doing` | 动名词（把动作当名词用）/ 现在分词（当形容词或背景信息用） | `Thanks for sharing.` / `the remaining tasks` |
+| `done` | 过去分词（动词的"第三种形式"，见 [G08](08-past-simple-and-present-perfect.zh.md)） | `the updated document` |
+
+不用分得太细，按上面的"三种感觉"理解就够了。
 
 ## 2. to do：要去做、为了做
 
@@ -90,7 +113,7 @@ Please remind me to send the notes.
 请提醒我发会议纪要。
 ```
 
-> ⚠️ `let`、`make` 后面是**人 + 动词原形**，不加 `to`：`Let me share my screen.`、`Let's move on.`、`Let me know.`。字幕里的 `let us to decide` 是错的。`help` 后面加不加 `to` 都可以：`Can you help me (to) check it?`
+> ⚠️ `let`、`make` 后面是**人 + 动词原形**，不加 `to`：`Let me share my screen.`、`Let's move on.`、`Let me know.`。字幕里的 `let us to decide` 是错的。`help` 后面加不加 `to` 都可以：`Can you help me (to) check it?`（"让别人做事"的几种说法见 2.7。）
 
 ### 2.3 to do 表示目的：为了……
 
@@ -158,11 +181,39 @@ We need to decide which option to choose.
 我们需要决定选哪个方案。
 ```
 
+### 2.7 让别人做事：let / make / have / get + 人 + 动作 🟡
+
+会议里经常要说"让某人做某事"。常用的四个词后面的动词形式不一样，要分开记：
+
+| 说法 | 意思 | 后面的动词 | 例句 |
+| --- | --- | --- | --- |
+| `let + 人 + 原形` | 允许、让 | 原形，不加 `to` | `Let me share my screen.` |
+| `make + 人 + 原形` | 使得、迫使（不得不） | 原形，不加 `to` | `The new rule makes us create a ticket first.` |
+| `have + 人 + 原形` | 安排某人去做 | 原形，不加 `to` | `I'll have Leo check it.` |
+| `get + 人 + to do` | 请、说服某人去做 | 要加 `to` | `I'll get Leo to check it.` |
+
+```text
+Let me share my screen.
+我来共享一下屏幕。
+
+The new policy makes us create a ticket for every change.
+新规定要求我们每个改动都要建工单。
+
+I'll have Leo look into it.
+我让 Leo 去查一下。
+
+Can you get QA to test it today?
+你能让 QA 今天测一下吗？
+```
+
+- `let` 的更多用法（`Let's`、`Let me know`）见 [G06](06-imperatives-lets-please.zh.md)。
+- 如果后面说的是"**东西被做好**"，用 `have / get + 东西 + 过去分词`，见 5.2。
+
 ## 3. doing：动作当名词用
 
 ### 3.1 介词 + doing 🔴
 
-介词后面不能接动词原形，必须用 `-ing`（介词见 [G16](16-prepositions.zh.md)）：
+介词就是 `for`、`about`、`by`、`before`、`after`、`without` 这类放在名词前面、表示关系的小词。介词后面不能接动词原形，必须用 `-ing`（介词见 [G16](16-prepositions.zh.md)）：
 
 ```text
 Thanks for bringing that up.
@@ -259,13 +310,26 @@ The components migrated from the old library work fine.
 
 ### 5.2 have / get + 东西 + done：让某事被做好 🟡
 
+`have / get + 东西 + 过去分词` 的意思是"**让某事被做好**"。重点是事情的结果，常常是请别人做的。对比：
+
 ```text
+I fixed the config.
+我自己改好了配置。
+
+I got the config fixed.
+我把配置弄好了。（可能是请别人改的）
+
 We need to get the access approved first.
 我们得先把权限批下来。
+
+We had the license renewed last week.
+我们上周把许可证续好了。
 
 I'll get it done by Friday.
 我周五前把它搞定。
 ```
+
+`get it done`（搞定）是固定说法，会议里很常见。"让某人去做"（`have / get + 人 + 动作`）见 2.7。
 
 `be + done` 就是被动语态，见 [G12](12-passive-voice.zh.md)。
 
@@ -445,7 +509,7 @@ Would you mind taking a look at the updated document?
 
 ## 12. 练习
 
-**A. 用括号里动词的正确形式填空**（to do / doing / done / 原形）
+**A. 用括号里动词的正确形式填空**（to do / doing / done / 原形；`make sure` 后面是完整句子，要用正常的谓语形式）
 
 1. I want ___ (share) my screen.
 2. Thanks for ___ (join) the call.

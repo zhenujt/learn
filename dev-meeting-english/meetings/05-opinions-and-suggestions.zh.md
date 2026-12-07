@@ -120,8 +120,8 @@ That works for me.
 I see your point, but I'm a bit worried about the maintenance cost.
 我明白你的意思，不过我有点担心维护成本。
 
-That makes sense, but I'm not sure if there's any risk if we upgrade the version.
-有道理，不过我不确定升级版本会不会有风险。
+That makes sense, but I'm not sure if it's safe to upgrade the version.
+有道理，不过我不确定升级版本安不安全。
 
 I don't think it's a real blocker for us.
 我觉得这对我们来说不算真正的阻塞。
@@ -200,7 +200,7 @@ Good idea. I'll try it.
 Thanks for the suggestion. Let me think about it.
 谢谢你的建议，我考虑一下。
 
-Okay, got your point.
+Okay, I get your point.
 好的，明白你的意思了。
 ```
 
@@ -258,6 +258,42 @@ Alex：同意。
 | `Let's leave it for now.` / `Let's put it into the backlog.` | 这件事**暂时不做** |
 | `Sounds good.` / `Makes sense.` | 同意或接受 |
 | `Hmm, okay…`（语气犹豫） | 可能还有保留意见，可以追问 `Any concerns?` |
+
+### 5.1 听问题，一句话回答
+
+别人问你的看法时，大多是下面这几种问法。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。回答换成你自己的看法。
+
+```text
+Ken: What do you think, Alex?
+Ken：Alex，你怎么看？
+
+Alex: I think option B is better, because it's easier to maintain.
+Alex：我觉得方案 B 更好，因为它更容易维护。
+
+Grace: Does that work for you?
+Grace：你这边可以吗？
+
+Alex: Yes, that works for me.
+Alex：可以，我没问题。
+
+Ken: Any concerns?
+Ken：有什么顾虑吗？
+
+Alex: I'm a bit worried about the timeline.
+Alex：我有点担心时间安排。
+
+Grace: How many points would you give it?
+Grace：你给它估几个点？
+
+Alex: I'd give it three points.
+Alex：我给三个点。
+
+Priya: Should we try it on one component first?
+Priya：我们要不要先在一个组件上试试？
+
+Alex: Sounds good. Let's try it.
+Alex：好啊，试试吧。
+```
 
 ## 6. 字幕里怎么认
 

@@ -127,11 +127,13 @@ I've fixed three bugs today.
 I've been fixing bugs all day.
 ```
 
-> State verbs (`know`, `need`, `understand`) do not use this tense: say `I've known it for a while.`, not `I've been knowing`.
+> State verbs (verbs for a **state** such as knowing, needing, understanding, or liking, not an action: `know`, `need`, `understand`) do not use this tense: say `I've known it for a while.`, not `I've been knowing`.
 
 ## 4. Past Perfect: had + Past Participle ⚪
 
 > Almost never used in meetings. Read it once, or skip it.
+
+**First, the "past participle":** it is the verb's "third form", the `fixed` in `I've fixed it`. Regular verbs add `-ed`, the same as the past tense (`fix → fixed → fixed`); irregular verbs must be learned one by one (`write → wrote → written`, `do → did → done`). See [G08](08-past-simple-and-present-perfect.md).
 
 **Pattern:** `had + past participle`. Meaning: "**the past before the past**". Of two past events, the earlier one takes the past perfect.
 
@@ -187,7 +189,15 @@ I was going to ask the same question.
 We were going to release it on Friday, but QA found a blocker.
 ```
 
+The close cousin `was / were about to + base verb` means "**was just about to** do something":
+
+```text
+We were about to discuss it.
+```
+
 ## 7. The Full 16-Tense Table
+
+> **📖 Reference only; do not memorize.** Use this table to look up an unfamiliar tense when you see one. You only need to speak the 🔴 tenses (already covered in G07–G09); recognize the 🟢 ones, and skip the ⚪ ones completely.
 
 An English tense = **4 times × 4 aspects**. With `he / work`, plus meeting frequency:
 
@@ -318,19 +328,19 @@ Sorry, I was saying that the API isn't ready yet.
 
 **C. Correct the sentences**
 
-1. I am waiting for the access since last week.
+1. I am waiting for access since last week.
 2. I was wonder if we can skip this.
 3. I have been knowing this issue for a long time.
 
 <details>
 <summary>Answers</summary>
 
-**A.** 1 past continuous 🟢 2 present perfect continuous 🟢 3 past perfect ⚪ 4 future perfect ⚪ 5 present continuous 🔴 6 future in the past (`was going to`, planned) ⚪
+**A.** 1 past continuous 🟢 2 present perfect continuous 🟢 3 past perfect ⚪ 4 future perfect ⚪ 5 present continuous 🔴 6 future in the past (`was going to`, planned): the tense as a whole is ⚪, but the phrase `was going to` is 🟢 and worth recognizing
 
 **B.** 1 has been running 2 was wondering 3 were testing 4 have been looking into
 
 **C.**
-1. I've been waiting for the access since last week.
+1. I've been waiting for access since last week.
 2. I was wondering if we could skip this.
 3. I've known about this issue for a long time.
 

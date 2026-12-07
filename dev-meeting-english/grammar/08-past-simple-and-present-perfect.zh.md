@@ -18,7 +18,7 @@ I've already raised a PR, but it hasn't been merged yet.
 我已经提了 PR，但还没合并。
 ```
 
-第一句是**一般过去时**（`fixed`），因为有明确的过去时间 `yesterday`；第二句是**现在完成时**（`have raised`），因为说的是"到现在为止的结果"。这两种时态是汇报进度的核心，也是中国工程师最容易混的地方。
+第一句是**一般过去时**（`fixed`），因为有明确的过去时间 `yesterday`；第二句是**现在完成时**（`have raised`），因为说的是"到现在为止的结果"。（后半句 `hasn't been merged` 是"还没被合并"，见 3.5。）这两种时态是汇报进度的核心，也是中国工程师最容易混的地方。
 
 **学完这一课，你应该能：**
 
@@ -36,10 +36,12 @@ I've already raised a PR, but it hasn't been merged yet.
 
 | | 一般过去时 | 现在完成时 |
 | --- | --- | --- |
-| 公式 | `did` | `have / has + 过去分词` |
+| 公式 | 过去式（`fixed`、`sent`） | `have / has + 过去分词` |
 | 关注点 | 过去的时间、经过 | 现在的结果、状态 |
 | 能不能加具体过去时间 | ✅ `yesterday`、`last week` | ❌ 不能 |
 | 例子 | `I merged it yesterday.` | `I've merged it.`（现在已经合并了） |
+
+> **两个术语：** **过去式**＝动词表示"过去"的形式，单独使用（`I fixed it.`、`I sent it.`）。**过去分词**＝动词的"第三种形式"，放在 `have / has` 后面（`I've fixed it.`、`I've seen it.`）。规则动词两者一样，都加 `-ed`；不规则动词常常不一样（`saw / seen`），见第 6 节。
 
 中文的"了"两边都能对应，所以不能靠"了"来判断。要问自己：**我是在说"那时候"，还是在说"现在的状态"？**
 
@@ -106,9 +108,21 @@ I thought it was merged.
 | 一般加 `-ed` | `fix → fixed`、`deploy → deployed`、`test → tested` |
 | `e` 结尾加 `-d` | `merge → merged`、`update → updated`、`share → shared` |
 | 辅音 + `y` 结尾，变 `y` 为 `i` 加 `-ed` | `try → tried`、`apply → applied`、`copy → copied` |
-| 重读闭音节，双写末尾辅音 | `plan → planned`、`drop → dropped`、`commit → committed`、`debug → debugged` |
+| 重读闭音节（短词以"一个元音字母 + 一个辅音字母"结尾，且重音在这里），双写末尾辅音 | `plan → planned`、`drop → dropped`、`commit → committed`、`debug → debugged` |
 
 软件里从名词借来的动词基本都是规则的：`pushed`、`logged`、`refactored`、`shipped`、`approved`、`rebased`。
+
+### 2.4 -ed 怎么读：听的时候很重要 🟡
+
+`-ed` 有三种读音。只有 `t / d` 结尾的动词会多出一个音节，其他情况 `-ed` 很轻，听起来几乎和原形一样：
+
+| 动词原形结尾的音 | `-ed` 读作 | 例子 |
+| --- | --- | --- |
+| `t`、`d` | /ɪd/，多一个音节 | `tested`、`updated`、`added`、`created` |
+| 清辅音（声带不振动）：`k`、`p`、`s`、`sh`、`ch`、`f` | /t/ | `fixed`（像 fixt）、`checked`、`pushed`、`stopped` |
+| 其他：元音、浊辅音 | /d/ | `deployed`、`merged`、`planned`、`called` |
+
+所以 `I fixed it` 听起来很像 `I fix it`。听的时候要靠 `yesterday`、`last week` 这类时间词，或者看字幕判断是过去。清辅音和浊辅音见 [发音入门：辅音](../../zero-to-work-english/01-发音入门/03-辅音.md)。
 
 ## 3. 现在完成时：说"已经"和"到目前为止"
 
@@ -119,6 +133,22 @@ I thought it was merged.
 | 肯定 | `I've fixed it.`、`She's raised a PR.`、`We've finished the planning.` |
 | 否定 | `I haven't tested it yet.`、`It hasn't been merged.` |
 | 疑问 | `Have you tested it?`、`Has anyone seen this error?` |
+
+**简短回答**（规则见 [G05](05-questions-and-negatives.zh.md)）：
+
+```text
+Have you tested it?
+你测过了吗？
+
+Yes, I have. / No, not yet.
+测过了。/ 还没有。
+
+Did you test it yesterday?
+你昨天测了吗？
+
+Yes, I did. / No, I didn't.
+测了。/ 没测。
+```
 
 **缩写要认得：** `I've = I have`，`we've = we have`，`he's / she's / it's = he/she/it has`（后面是过去分词时）。
 

@@ -8,7 +8,7 @@ import remarkParse from "remark-parse";
 
 class ListeningAudioGenerator {
   root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-  course = path.join(this.root, "adult-software-english-course");
+  course = path.join(this.root, "dev-meeting-english", "practice");
   output = path.join(this.root, "docs-site/public/audio/listening");
   voices = [
     { id: "michelle-us", name: "Michelle (US)", voice: "en-US-MichelleNeural" },
@@ -43,7 +43,7 @@ class ListeningAudioGenerator {
   }
 
   run() {
-    const englishFile = path.join(this.course, "04-listening-lab.md");
+    const englishFile = path.join(this.course, "03-listening-lab.md");
     const cards = this.cards(fs.readFileSync(englishFile, "utf8"));
     if (process.argv.includes("--dry-run")) {
       console.log(JSON.stringify(cards.map(({ id, text }) => ({ id, text })), null, 2));
@@ -70,7 +70,7 @@ class ListeningAudioGenerator {
         return { ...voice, src: `audio/listening/${filename}` };
       });
     }
-    for (const filename of ["04-listening-lab.md", "04-listening-lab.zh.md"]) {
+    for (const filename of ["03-listening-lab.md", "03-listening-lab.zh.md"]) {
       const file = path.join(this.course, filename);
       let content = fs.readFileSync(file, "utf8").replace(/<!-- listening-audio:start -->[\s\S]*?<!-- listening-audio:end -->\n\n/g, "");
       for (const card of cards) {

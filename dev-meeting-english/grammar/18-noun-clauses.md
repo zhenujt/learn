@@ -16,7 +16,7 @@ I'm not sure if the platform team is working on it already.
 Can you check if the build is green?
 ```
 
-A full sentence sits inside `I'm not sure if …` and `Can you check if …`. That inner sentence is a **noun clause**.
+A full sentence sits inside `I'm not sure if …` and `Can you check if …`. That inner sentence is a **noun clause**: a "clause" is a small sentence inside a bigger one, and "noun" means it does the job of a noun. The short shell outside (`I'm not sure`) is the **main clause**.
 
 This is also where Chinese speakers make a classic mistake: `I don't know what is it.` The correct form is `I don't know what it is.`
 
@@ -55,6 +55,8 @@ I know what the answer is.
 | Appositive (after a noun, explaining it) | `the fact that it's free` | 🟢 |
 
 **Key rule: inside the box, always use statement order (subject + verb). No inversion, no do / does / did.**
+
+> Term tip: **statement order** is normal sentence order, subject first and verb second: `it is`. Questions move `is / will / can / do` in front of the subject: `is it`. That is called **inversion**. In the table, the **object** is what the verb acts on (know *what*), and the **complement** is the part after `is` that says what the subject is.
 
 ## 2. I think (that) …: Giving Opinions 🔴
 
@@ -176,6 +178,16 @@ The first `if` means "whether", so `will` is fine. The second `if` is a conditio
 
 **Pattern:** `… + question word + subject + verb …` (**statement order**, no do / does / did)
 
+Change one sentence step by step:
+
+```text
+Where is the log?
+
+Do you know where the log is?
+```
+
+① Move `is` back after the subject `the log`: `where the log is`. ② Add a shell in front: `Do you know …?`, `I don't know …`, `Can you tell me …?`.
+
 | Direct question | Inside a sentence |
 | --- | --- |
 | `Where is the log?` | `Do you know where the log is?` |
@@ -202,6 +214,10 @@ We need to understand which pipeline is using this feature.
 - Remove `do / does / did` and put the tense back on the verb: `What does it do?` → `what it does`.
 - Move `is / will / can` back after the subject: `Where is it?` → `where it is`.
 - **If the question word is the subject, the order does not change:** `Who is sharing?` → `Do you know who is sharing?`
+
+**The shell decides the punctuation:** if the shell is a question (`Do you know …?`, `Could you tell me …?`), use a question mark; if it is a statement (`I don't know …`, `Let me know …`), use a full stop. Wrapping a question in `Do you know …?` or `Could you tell me …?` is more polite than asking `When …?` directly.
+
+Sometimes `what` does not ask "what?" but means "the thing that": `Let me know what you think.` = tell me the thing you think, your opinion. This is the same use as `What we need` in 5.2.
 
 > Native speakers sometimes say `Can you tell me what's the difference?` in casual speech, and you will see it in subtitles. When you speak or write, use `what the difference is`.
 
@@ -279,7 +295,7 @@ There is a concern that the change may break old versions.
 We discussed the question of whether we should publish each component separately.
 ```
 
-**How is this different from a relative clause?** In an appositive clause, `that` only links, and the clause inside is complete. In a relative clause, `that` is the subject or object of the clause, so something is missing. See [G19 Relative Clauses](19-relative-clauses.md).
+**How is this different from a relative clause?** (A relative clause follows a noun and tells you which one; it is the next lesson.) In an appositive clause, `that` only links, and the clause inside is complete. In a relative clause, `that` is the subject or object of the clause, so something is missing. See [G19 Relative Clauses](19-relative-clauses.md).
 
 ## 7. When Can that Be Dropped?
 

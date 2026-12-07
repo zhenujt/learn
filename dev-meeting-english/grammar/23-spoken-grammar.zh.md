@@ -23,7 +23,7 @@ I think we can keep it for now.
 
 **学完这一课，你应该能：**
 
-1. 知道 10 个最常见的填充词各自在"发什么信号"，读字幕时能快速跳过或利用它们。
+1. 知道最常见的十几个填充词各自在"发什么信号"，读字幕时能快速跳过或利用它们。
 2. 看懂碎片句和省略句，例如 `Nothing from my side.`、`Any questions?`、`Sounds good.`。
 3. 处理重复、重说和附加疑问，找到说话人"最后想说的那个版本"。
 4. 认出非母语说法和语音识别（ASR）错误，并会用方法猜出原本的词。
@@ -62,6 +62,9 @@ I think we can keep it for now.
 | `kind of` / `sort of` | 🟡 7 | 有点、大概、某种 | 语气变模糊，不是"种类" |
 | `basically` | 🟢 4 | 总结一下、简单说 | 后面是要点 |
 | `right?` | 🟡 4.5 | 对吧？（确认） | 说话人在等你确认 |
+| `um` / `uh` / `er` | — | 纯停顿，在想下一个词 | 直接跳过（字幕软件常常不显示） |
+| `well` | 🟢 | 嗯……（回答前缓一下；委婉地不同意） | 后面可能是"不完全同意" |
+| `anyway` | 🟢 | 好了，回到正题 / 不管怎样 | 前面的话题结束了，后面是重点 |
 
 ### 2.1 okay / yeah / so：开场、收到、换话题
 
@@ -128,6 +131,19 @@ We need, like, a shared config for all repos.
 
 > ⚠️ `kind of` 在这里不是"种类"。`some kind of training` 才是"某种培训"。看后面：接名词多半是"某种"，接形容词或放在句中当插入语多半是"有点"。
 
+### 2.5 um / well / anyway：停顿、缓冲、回到正题
+
+```text
+Um, I think it's ready.
+嗯，我觉得好了。（um：停顿，可删）
+
+Well, it depends on the design.
+嗯……这要看设计。（well：回答前缓一下，常带一点"不完全是"的意思）
+
+Anyway, let's move on to the next item.
+好了，我们看下一项吧。（anyway：结束跑题，回到正题）
+```
+
 ## 3. 碎片句和省略：主语和动词被省掉了
 
 会议里很多句子没有主语，甚至没有动词。它们省掉的是**大家都知道的部分**：`I`、`it`、`that`、`do you`、`is`。
@@ -142,7 +158,7 @@ We need, like, a shared config for all repos.
 | `Got it.` | `I've got it.` | 明白了 |
 | `Not yet.` | `It's not done yet.` | 还没有 |
 | `Will do.` | `I will do that.` | 好的，我会做 |
-| `Good to know.` | `It's good to know that.` | 知道了，挺好 |
+| `Good to know.` | `That's good to know.` | 知道了，挺好 |
 | `Next one.` | `Let's look at the next one.` | 下一个 |
 | `Ready for review.` | `It's ready for review.` | 可以评审了 |
 | `Same here.` | `It's the same for me.` | 我这边也一样 |
@@ -214,7 +230,7 @@ I can join the call, but Leo can't.
 | 重说（换结构） | `are we going to, like, is there any plan to…` | 丢掉前半截，读后面的完整结构 |
 | 修正（说错了） | `on Monday, sorry, on Tuesday` | 以修正后的为准 |
 
-常见的修正信号：`I mean`、`sorry`、`or rather`、`let me rephrase`、`no, wait`。
+常见的修正信号：`I mean`、`sorry`、`what I mean is`、`or rather`、`let me rephrase`、`no, wait`。
 
 **原则：说话人最后说出的那个完整结构，才是他想说的。**
 
@@ -238,6 +254,26 @@ Sorry, let me rephrase that.
 I mean the web part, not the native part.
 我是说 Web 部分，不是 Native 部分。
 ```
+
+### 4.1 自己卡住时：先用一句话争取时间
+
+轮到你回答但一时想不起词，不要沉默，也不要慌。母语者也会用下面这些话争取几秒钟：
+
+```text
+Um, let me think.
+嗯，我想一下。
+
+Sorry, one second.
+不好意思，稍等一下。
+
+How do I say it… it's like a checklist.
+怎么说呢……就是类似一个检查清单。
+
+What I mean is, we need more time.
+我的意思是，我们需要更多时间。
+```
+
+想不起某个词时，就用简单的词描述它（`it's like…`、`the thing for…`），不必追求完美。
 
 ## 5. 附加疑问：right? / isn't it? / is it?
 
@@ -340,7 +376,7 @@ We have to fix it today because the release is tomorrow.
 **关于 `already` 的过度使用：** 中文"已经"用得很多，所以中国同事常在每句里都加 `already`（字幕里每万词约 25 次）。`already` 本身没错，`It's already merged.` 很自然；但：
 
 - 和 `yesterday`、`last week` 这类过去时间一起时，用一般过去时，`already` 通常可以不要。
-- 不要和"进行中"搭配：❌ `I'm already working on it since Monday.` ✅ `I've been working on it since Monday.`
+- `I'm already working on it.`（我已经在做了）本身没问题；但如果加上 `since Monday` 这类"从某时起"，就要用现在完成进行时：❌ `I'm already working on it since Monday.` ✅ `I've been working on it since Monday.`（见 [G10](10-other-tenses.zh.md)）
 
 ## 8. 语音识别（ASR）错误：怎么猜原来的词
 
@@ -406,13 +442,13 @@ The two solutions are feasible for us.
 
 ## 10. 字幕里怎么认
 
-把第 1 节的五步法用在一句真实字幕上：
+把第 1 节的五步法用在一句真实字幕上（这句没有省略和识别错误，所以"补"和"修"两步不用做）：
 
 > Yeah, I mean, so I, I prefer to keep the, keep the third party, I mean the external delegate, in a single environment.
 
 1. **删**：`Yeah, I mean, so` → 删。
 2. **并**：`I, I` → `I`；`keep the, keep the` → `keep the`。
-3. **修正**：`third party, I mean the external delegate` → 以 `external delegate` 为准。
+3. **并（自我修正）**：`third party, I mean the external delegate` → 取后面的版本 `external delegate`（见第 4 节）。
 4. **找主干**：`I prefer to keep the external delegate in a single environment.`
 
 ```text
@@ -515,7 +551,7 @@ Not yet. I'll update the ticket once it's done.
 5. I have nothing to update from my side.
 
 **C.**
-1. We have finished the login page.（我们已经完成了登录页面。）
+1. We have finished the login page already.（我们已经完成了登录页面。`already` 不是填充词，要保留。）
 2. Is there any plan to support iOS?（有支持 iOS 的计划吗？）
 3. We can discuss the timeline offline.（时间线我们可以会后再讨论。`regarding to` 和 `discuss about` 都是非母语说法。）
 

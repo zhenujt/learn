@@ -115,7 +115,7 @@ I'm not sure I understand the difference between these two options.
 我不太明白这两个方案的区别。
 ```
 
-`I wonder if …` 和 `I'm not sure if …` 本身是陈述句，但在会议里**就是在提问**。它们比直接问更柔和，所以经常用来问别人的工作进度。后面是从句，用陈述语序：`if the repository has been created`，不是 `if has the repository been created`。详见 [G18](../grammar/18-noun-clauses.zh.md)。
+`I wonder if …` 和 `I'm not sure if …` 本身是陈述句，但在会议里**就是在提问**。它们比直接问更柔和，所以经常用来问别人的工作进度。后面是从句，用陈述语序（主语在前、动词在后，和普通陈述句一样，不把 `has`、`is`、`can` 提到前面）：`if the repository has been created`，不是 `if has the repository been created`。详见 [G18](../grammar/18-noun-clauses.zh.md)。
 
 ### 3.4 澄清对方的意思 ⭐ 最实用
 
@@ -132,8 +132,8 @@ When you say "done", do you mean merged or released?
 Sorry, what do you mean by "a temporary solution"?
 不好意思，你说的"临时方案"具体是指什么？
 
-Is it to identify the gap between the two tools?
-它是为了找出这两个工具之间的差距吗？
+Is the goal to find the gap between the two tools?
+目的是找出这两个工具之间的差距吗？
 ```
 
 **为什么这样问最好：** 你把自己的理解说出来，对方只要回答 `Yes` 或纠正一个词。比让对方从头再讲一遍，省时间，也更礼貌。
@@ -190,7 +190,7 @@ Let me check and get back to you after the meeting.
 
 ## 4. 完整对话：问清楚 QA 子任务（改编自真实会议）
 
-场景：Grace 刚讲完新的看板流程。Alex 有一个问题。Mia 是 QA 负责人，Ken 是 Tech Lead。
+场景：Grace 刚讲完新的看板流程。Alex 有一个问题。Anna 是 QA 负责人，Ken 是 Tech Lead。
 
 ```text
 Grace: Okay, do you have any questions regarding this part?
@@ -205,14 +205,14 @@ Grace：你是说要把 Story 分配给 QA 工程师，对吧？
 Alex: Yes, exactly.
 Alex：对，就是这个意思。
 
-Mia: No, you don't need to. Each story has a separate QA subtask, so QA will track their work there.
-Mia：不用。每个 Story 都有单独的 QA 子任务，QA 会在那里跟踪自己的工作。
+Anna: No, you don't need to. Each story has a separate QA subtask, so QA will track their work there.
+Anna：不用。每个 Story 都有单独的 QA 子任务，QA 会在那里跟踪自己的工作。
 
 Alex: Oh, I see. So, just to confirm, I keep the assignee and only move the story to Ready for QA. Is that correct?
 Alex：哦，明白了。那我确认一下：负责人不变，只把 Story 移到"可以提测"，对吗？
 
-Mia: Yes, that's correct.
-Mia：对，没错。
+Anna: Yes, that's correct.
+Anna：对，没错。
 
 Alex: Got it. Thanks.
 Alex：明白了，谢谢。
@@ -241,6 +241,42 @@ Ken：好的，没关系。
 | `Good question.` | 对方在争取思考时间 | 等他回答 |
 | `I'll get back to you.` | 对方现在答不了，之后回复 | 会后记得跟进 |
 
+### 5.1 听问题，一句话回答
+
+别人问你、或者等你确认时，大多是下面这几种问法。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。
+
+```text
+Grace: Does that make sense?
+Grace：这样讲明白吗？
+
+Alex: Yes, that makes sense.
+Alex：明白，说得通。
+
+Anna: So we only need to change the status, right?
+Anna：所以我们只需要改状态，对吧？
+
+Alex: Yes, that's right.
+Alex：对，没错。
+
+Ken: You mean the native part, right?
+Ken：你是说 Native 部分，对吧？
+
+Alex: Yes, exactly.
+Alex：对，就是这个意思。
+
+Ken: Alex, do you know if the repository has been created?
+Ken：Alex，你知道仓库建好了没有吗？
+
+Alex: I'm not sure. Let me check and get back to you.
+Alex：我不太确定，我查一下再回复你。
+
+Grace: Could you put the link in the chat?
+Grace：你能把链接发到聊天框里吗？
+
+Alex: Sure, I'll send it now.
+Alex：好的，我现在就发。
+```
+
 ## 6. 字幕里怎么认
 
 非母语同事的问句常常语序不标准，或者干脆用陈述句加问号：
@@ -248,7 +284,7 @@ Ken：好的，没关系。
 | 字幕里可能看到 | 标准说法 |
 | --- | --- |
 | `What's a comparison for?` | `What's this comparison for?` |
-| `Is that like to identify the gap?` | `Is it to identify the gap?` |
+| `Is that like to identify the gap?` | `Is the goal to identify the gap?` |
 | `You mean, do we need to QA to prepare test case?` | `You mean, do we need QA to prepare test cases?` |
 | `Can you tell me what is the status?` | `Can you tell me what the status is?` |
 | `So it is you can plan in Sprint 1, is that correct?` | `So you can plan it in Sprint 1, is that correct?` |

@@ -33,6 +33,8 @@ I think we don't need to wait for the final design. We can start with the web pa
 
 **公式：** `主语 + 情态动词 + 动词原形 + 其他`
 
+> **动词原形** = 字典里的样子，不加 `-s`、`-ed`、`-ing`，前面也不加 `to`，比如 `fix`、`check`、`be`（见 [G06](06-imperatives-lets-please.zh.md)）。
+
 同一个动作，换一个情态动词，意思就变了：
 
 ```text
@@ -57,7 +59,7 @@ We might fix the bug today.
 | 规则 | ✅ 正确 | ❌ 错误 |
 | --- | --- | --- |
 | 后面接动词原形 | `He can join.` | `He can joins.` / `He can to join.` |
-| 没有三单 `-s` | `She should check it.` | `She shoulds check it.` |
+| 没有三单 `-s`（主语是 he / she / it 时，普通动词要加 `-s`，情态动词不加） | `She should check it.` | `She shoulds check it.` |
 | 否定加 `not`，疑问把情态动词提前 | `We can't merge it.` / `Can we merge it?` | `We don't can merge it.` / `Do we can merge it?` |
 
 还有一条：**两个情态动词不能连用。** 字幕里常听到 `may could`、`will can`，这是错的。要用 `be able to` 代替其中一个（见第 11 节）。
@@ -271,6 +273,19 @@ That would be really helpful.
 - `I would say …`、`I would recommend …` 用来**软化观点**，听起来不那么绝对。
 - `would` 表示假设的用法（`If we had more time, we would …`）见 [G21 条件句](21-conditionals.zh.md)。
 
+**主动提出帮忙：** 想说"要不要我来……？"，用 `Do you want me to …?`（随意）或 `Would you like me to …?`（更客气）。`Shall I …?` 意思一样，偏英式，认得即可。
+
+```text
+Do you want me to share my screen?
+要不要我共享一下屏幕？
+
+Would you like me to create a ticket for it?
+要不要我为这个建个工单？
+
+Shall I start?
+我先开始吧？
+```
+
 ## 8. may / might：可能，但不确定
 
 ```text
@@ -412,6 +427,21 @@ Who is supposed to update the ticket status?
 
 `be supposed to` 常常暗示"**本来应该……但是**"，听到它要留意后面可能有问题。
 
+### 11.3 used to：以前常常（现在不了）🟢
+
+**公式：** `used to + 动词原形`，只用于过去，表示"**以前是这样，现在不是了**"。讨论迁移、改流程时常听到。
+
+```text
+We used to deploy manually.
+我们以前是手动部署的。
+
+We used to use Jenkins, but now we use Harness.
+我们以前用 Jenkins，现在用 Harness。
+```
+
+- 否定和疑问用 `did`：`We didn't use to …`、`Did you use to …?`（`did` 后面写 `use to`）。
+- 不要和 `be used to + -ing`（习惯于……）混淆：`I'm used to working remotely.` = 我习惯远程办公了，见 [G13](13-to-do-doing-done.zh.md)。
+
 ## 12. 推测的把握度
 
 | 把握度 | 肯定 | 否定 |
@@ -437,7 +467,7 @@ It might be related to the new SDK version.
 
 **为什么需要它：** 情态动词本身没有过去式的意思。想对**已经发生的事**表达推测或遗憾，就在后面加 `have + 过去分词`。
 
-**公式：** `情态动词 + have + 过去分词`（口语里 `should have` 常读成 `should've`，字幕里可能写成 `should of`，那是识别错误）
+**公式：** `情态动词 + have + 过去分词`（过去分词 = 动词的"第三种形式"，如 `tested`、`done`、`been`，见 [G08](08-past-simple-and-present-perfect.zh.md)；口语里 `should have` 常读成 `should've`，字幕里可能写成 `should of`，那是识别错误）
 
 | 说法 | 意思 | 语气 |
 | --- | --- | --- |

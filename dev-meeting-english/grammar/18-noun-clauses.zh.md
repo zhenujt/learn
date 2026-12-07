@@ -18,7 +18,7 @@ Can you check if the build is green?
 你能看一下构建是不是通过了吗？
 ```
 
-`I'm not sure if …`、`Can you check if …` 后面装着一个完整的句子。这个"装进去的句子"就是**名词性从句**。
+`I'm not sure if …`、`Can you check if …` 后面装着一个完整的句子。这个"装进去的句子"就是**名词性从句**："从句"是装在大句子里的小句子，"名词性"是说它在句子里当名词用。外面那个短外壳（`I'm not sure`）叫**主句**。
 
 中国同学最常见的错误也在这里：想说"我不知道它是什么"，脱口而出 `I don't know what is it.`。正确的是 `I don't know what it is.`。
 
@@ -59,6 +59,8 @@ I know what the answer is.
 | 同位语（名词后面，解释它） | `the fact that it's free` | 🟢 |
 
 **最重要的规则：盒子里面永远用陈述语序（主语 + 动词），不倒装，不加 do / does / did。**
+
+> 术语小贴士：**陈述语序**就是普通陈述句的顺序，主语在前、动词在后：`it is`。问句会把 `is / will / can / do` 提到主语前面：`is it`，这叫**倒装**。表里的**宾语**是动作的对象（`know` 什么）；**表语**是 `is` 后面说明主语"是什么"的部分。
 
 ## 2. I think (that) …：说看法 🔴
 
@@ -206,6 +208,18 @@ If Ken joins today, we can ask him.
 
 **公式：** `… + 疑问词 + 主语 + 动词 …`（**陈述语序**，不加 do / does / did）
 
+先一步一步变一句：
+
+```text
+Where is the log?
+日志在哪里？
+
+Do you know where the log is?
+你知道日志在哪里吗？
+```
+
+① 把问句里的 `is` 放回主语 `the log` 后面：`where the log is`；② 前面加一个外壳：`Do you know …?`、`I don't know …`、`Can you tell me …?`。
+
 直接问句要倒装；一旦装进盒子，就恢复成陈述语序：
 
 | 直接问句 | 装进句子以后 |
@@ -239,6 +253,10 @@ We need to understand which pipeline is using this feature.
 - 去掉 `do / does / did`，动词恢复时态：`What does it do?` → `what it does`。
 - `is / will / can` 放回主语后面：`Where is it?` → `where it is`。
 - **疑问词本身就是主语时，语序不变**：`Who is sharing?` → `Do you know who is sharing?`
+
+**问号看外壳：** 外壳是问句（`Do you know …?`、`Could you tell me …?`）就用问号；外壳是陈述句（`I don't know …`、`Let me know …`）就用句号。用 `Do you know …?`、`Could you tell me …?` 包一层，比直接问 `When …?` 更客气。
+
+`what` 有时不是问"什么"，而是"……的东西"：`Let me know what you think.` = 告诉我你想的（东西）、你的想法。和 5.2 的 `What we need` 是同一种用法。
 
 > 口语里，母语者有时也会说 `Can you tell me what's the difference?`，这在字幕里能见到。自己说和写的时候，用标准的 `what the difference is`。
 
@@ -334,7 +352,7 @@ We discussed the question of whether we should publish each component separately
 我们讨论了是否要把每个组件单独发布的问题。
 ```
 
-**和定语从句怎么分？** 同位语从句里的 `that` 只是连接词，盒子里句子是完整的；定语从句里的 `that` 在从句中当主语或宾语，从句缺一个成分。详见 [G19 定语从句](19-relative-clauses.zh.md)。
+**和定语从句怎么分？**（定语从句：跟在名词后面、说明"哪一个"的从句，下一课讲。）同位语从句里的 `that` 只是连接词，盒子里句子是完整的；定语从句里的 `that` 在从句中当主语或宾语，从句缺一个成分。详见 [G19 定语从句](19-relative-clauses.zh.md)。
 
 ## 7. that 什么时候可以省
 

@@ -511,6 +511,11 @@ export function App({ initialDocumentPath }: AppProps = {}) {
 
   useLayoutEffect(() => {
     if (isEditing || !documentMainRef.current) return;
+    const anchor = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (anchor && documentMainRef.current.contains(anchor)) {
+      anchor.scrollIntoView({ block: "start" });
+      return;
+    }
     documentMainRef.current.scrollTo({
       top: readingProgress.readPosition(activePath),
       behavior: "auto",
@@ -557,7 +562,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     return () => clearTimeout(timer);
   }, [saveState]);
 
-  const selectDocument = (path: string) => {
+  const selectDocument = (path: string, hash = "") => {
     if (isDirty && !window.confirm("This document has a local draft. Leave it and continue?")) return;
     if (documentMainRef.current) {
       readingProgress.savePosition(activePath, documentMainRef.current.scrollTop);
@@ -565,7 +570,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     readingProgress.saveLastDocument(path);
     const url = new URL(window.location.href);
     url.searchParams.set("doc", path);
-    url.hash = "";
+    url.hash = hash ? `#${hash}` : "";
     window.history.pushState({}, "", url);
     setActivePath(path);
     setNavigationOpen(false);
@@ -1199,7 +1204,7 @@ function MarkdownContent({
   onSaveAnnotation?: (annotation: TextAnnotation) => void;
   onDeleteAnnotation?: (id: string) => void;
   onAddWord?: (word: Pick<SavedWord, "word" | "meaning" | "example">) => Promise<void>;
-  onSelectDocument?: (path: string) => void;
+  onSelectDocument?: (path: string, hash?: string) => void;
 }) {
   const articleRef = useRef<HTMLElement>(null);
   const [audioPlaylist, setAudioPlaylist] = useState<AudioPlaylistManifest>();
@@ -1285,7 +1290,7 @@ function MarkdownContent({
                     onClick={(event) => {
                       if (!onSelectDocument || event.metaKey || event.ctrlKey || event.shiftKey) return;
                       event.preventDefault();
-                      onSelectDocument(target.path);
+                      onSelectDocument(target.path, target.hash);
                     }}
                   >
                     {children}

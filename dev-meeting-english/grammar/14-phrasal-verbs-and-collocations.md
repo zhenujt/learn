@@ -25,6 +25,14 @@ You know every word: `go`, `ahead`, `through`, `pick`, `up`. But `go ahead` does
 
 ## 1. What Is a Phrasal Verb?
 
+Start with one of the most common examples:
+
+```text
+I'll look into it.
+```
+
+Split it: `look` = look, `into` = to the inside. Together, `look into` = "look inside" → **investigate, check**.
+
 **Phrasal verb = verb + particle (an adverb or preposition)**, with a meaning of its own.
 
 The particle often carries a sense of direction that helps you guess:
@@ -161,6 +169,8 @@ For the grammar of `make sure`, see [G13](13-to-do-doing-done.md). Two more very
 
 This is where most phrasal verb mistakes happen.
 
+Two terms first: the **object** is what the action is done to, such as `the pipeline` in `set up the pipeline`; a **pronoun** is a short word that replaces a noun, such as `it`, `them`, or `this`.
+
 ### 3.1 Separable: a Pronoun Must Go in the Middle
 
 In `set up`, `pick up`, `figure out`, `bring up`, `hand over`, `roll out`, `roll back`, `break down`, `point out`, and `wrap up`, the particle is an adverb, so **the verb can be split**:
@@ -206,6 +216,13 @@ I'll get back to you by tomorrow.
 
 `go ahead`, `move on`, `catch up`, and `sync up` usually take no object. To add one, use a preposition: `move on to the next item`, `sync up with the QA team`.
 
+### 3.5 When You Are Not Sure
+
+You do not need to decide whether the particle is an adverb or a preposition. When you speak, follow this order:
+
+1. Noun object: **put it at the end**; this is always correct: `set up the pipeline`, `work on the pipeline`.
+2. `it / them` as the object: separable verbs, such as those listed in 3.1, put it in the middle (`set it up`); inseparable ones, such as those in 3.2 and 3.3, put it at the end (`work on it`).
+
 ## 4. Noun Forms: One Word or Hyphenated
 
 Many phrasal verbs have noun forms. **The verb is two words; the noun is one word or hyphenated.**
@@ -220,6 +237,8 @@ Many phrasal verbs have noun forms. **The verb is two words; the noun is one wor
 | `hand over` | `handover` | `We had a handover session.` |
 | `sync up` | `sync-up` | `We have a daily sync-up.` |
 | `work around` | `workaround` | `Is there a workaround?` |
+| `log in` | `login` | `The login page is broken.` |
+| `back up` | `backup` | `Do we have a backup?` |
 
 ## 5. Verb + Noun Collocations
 

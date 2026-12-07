@@ -68,9 +68,29 @@ They aren't available today.
 
 > ⚠️ There is no `amn't`; in questions English uses `Aren't I …?` (🟢, rare in meetings).
 
+Negatives have two contracted forms with the same meaning, and both are common in subtitles: `it's not = it isn't`, `we're not = we aren't`, `they're not = they aren't`.
+
+### 2.1 Questions and Short Answers with be 🔴
+
+Move `am / is / are / was / were` in front of the subject to make a question. To answer, use only "subject + be"; don't repeat the whole sentence:
+
+```text
+Is it ready?
+
+Yes, it is. / No, it isn't. / Not yet.
+
+Are you there?
+
+Yes, I am. Sorry, I was on mute.
+```
+
+Note: a positive short answer cannot be contracted: say `Yes, it is.`, not ❌ `Yes, it's.` For more on questions and short answers, see [G05](05-questions-and-negatives.md).
+
 ## 3. be + Complement: The All-Purpose Status Pattern 🔴
 
 **Pattern:** `subject + be + status (adjective / prepositional phrase / noun / place adverb)`
+
+The part after `be` that says what the subject is like, what it is, or where it is, is called the **complement** (see [G01](01-sentence-skeleton.md)).
 
 ### 3.1 be + Adjective
 
@@ -145,13 +165,15 @@ Learn these as chunks; the preposition cannot change:
 
 ## 4. be as a Helper Verb: Three Structures to Recognize 🔴
 
-`be` is also a building block. When you see `be` followed by a verb form, decide which structure it is:
+`be` is also a building block. Here it is called a **helper (auxiliary) verb**: it has no "is" meaning of its own and only helps the next verb show "in progress", "done to", or "will". When you see `be` followed by a verb form, decide which structure it is:
 
 | Structure | Formula | Example | See |
 | --- | --- | --- | --- |
 | Continuous | be + `-ing` | `I'm working on it.` | [G07](07-present-simple-and-continuous.md) |
 | Passive | be + past participle | `It was deployed yesterday.` | [G12](12-passive-voice.md) |
 | Future | be going to + base verb | `We're going to release next week.` | [G09](09-future-will-going-to.md) |
+
+A **past participle** is the "finished" form of a verb: regular verbs add `-ed` (`merged`, `deployed`, `blocked`); irregular ones must be learned (`done`, `written`); see [G08](08-past-simple-and-present-perfect.md).
 
 ```text
 I'm still working on the login page.
@@ -284,7 +306,7 @@ There seems to be a problem with the VPN.
 The noun often carries a "tail" that describes it:
 
 ```text
-There are two items to follow up.
+There are two items to follow up on.
 
 There is one thing I want to mention.
 
@@ -345,12 +367,11 @@ We were about to discuss it in the daily sync.
 | Seen in subtitles | Standard form |
 | --- | --- |
 | `When you ready for test, …` | `When you are ready for testing, …` |
-| `when he back tomorrow` | `when he is back tomorrow` |
 | `I'm agree with that.` | `I agree with that.` |
-| `there is an issue has raised` | `an issue has been raised` / `there is an issue that was raised` |
 | `there are left two subtasks` | `there are two subtasks left` |
 | `there is no something blocked` | `nothing is blocked` |
-| `there's no much updates` | `there aren't many updates` |
+
+For missing-verb and double-verb examples such as `when he back` and `there is an issue has raised`, see [G01 §8](01-sentence-skeleton.md#8-reading-subtitles); for `no much updates`, see [G02](02-nouns-articles-quantifiers.md).
 
 ## 10. Common Mistakes
 

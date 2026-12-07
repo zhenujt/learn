@@ -29,7 +29,28 @@ When the setup is done, I will let you know.
 
 ## 1. 先建立一个正确的认识
 
-**状语从句 = 连接词 + 完整句子**，用来给主句补充"什么时候、为什么、为了什么、尽管什么"。
+先看一个最简单的句子：
+
+```text
+I'll call you when I'm free.
+我有空的时候给你打电话。
+```
+
+拆开看：
+
+```text
+I'll call you.
+我会给你打电话。
+
+When I'm free.
+当我有空的时候。
+```
+
+- **主句**：`I'll call you`。单独说出来就是一句完整的话，是这句话的重点。
+- **从句**：`when I'm free`。前面有连接词 `when`，单独说不成一句话，只是给主句"补充说明"。
+- **状语从句**：像这样补充"什么时候、为什么、为了什么、尽管什么"的从句。名字不用记，记住"**连接词 + 一个小句子 = 补充说明**"就够了。
+
+**状语从句 = 连接词 + 完整句子**（有自己的主语和动词），用来给主句补充"什么时候、为什么、为了什么、尽管什么"。
 
 **公式：**
 
@@ -55,6 +76,8 @@ We will start development when the design is ready.
 | 结果 | `so … that`、`such … that` | 如此……以至于 | 🟢 |
 | 让步 / 对比 | `although`、`even though`、`while`、`whereas` | 虽然、即使、而 | 🟢 / ⚪ |
 
+> "让步"是语法书的叫法，意思就是"**虽然 / 即使**……（但结果不变）"。
+
 ## 2. 时间从句
 
 ### 2.1 when：当……的时候 🔴
@@ -70,7 +93,7 @@ When I move the ticket to Done, the status doesn't change.
 我把工单拖到"完成"时，状态并没有变。
 ```
 
-`when` 后面也可以直接接 `-ing`，主语和主句相同时：
+当从句和主句的主语是同一个人时（下面都是 `you`），`when` 后面也可以直接接 `-ing`：
 
 ```text
 Did you have any issues when moving the status?
@@ -188,7 +211,7 @@ After we have tested it on iOS, we will release it.
 在 iOS 上测完以后，我们就发布。
 ```
 
-**对比：** 名词性从句里照常用 `will`：
+**对比：** 名词性从句里照常用 `will`。名词性从句就是"整个小句子当一个名词用"，例如放在 `know / tell / ask` 后面回答"什么"（见 [G18](18-noun-clauses.zh.md)）。简单判断：`when` 前面是 `know / ask / not sure` → 是"什么时候"，可以用 `will`；`when` 引出"等到……时再做" → 不用 `will`。
 
 ```text
 I don't know when it will be ready.
@@ -220,7 +243,18 @@ Since everyone is here, let's start.
 既然大家都到了，我们开始吧。（since：既然 🟢）
 ```
 
-`as` 表示原因比较书面，会议里少见。`since` 还有"自从"的意思（`since Monday`），看后面是时间还是句子来判断。
+`as` 表示原因比较书面，会议里少见。
+
+`since` 还有"自从"的意思。后面可以接时间（`since Monday`，见 [G16](16-prepositions.zh.md)），也可以接一个过去时的句子；这时主句通常用现在完成时：
+
+```text
+It has been failing since we upgraded the SDK.
+自从我们升级了 SDK，它就一直失败。
+```
+
+判断方法：`since` 后面是"过去发生的一件事"、主句是 `has been / have …` → "自从"；否则多半是"既然"。
+
+> 提醒：`because` + 句子，`because of` + 名词（`because of the design change`），详见 [G17](17-conjunctions-and-linking.zh.md)。
 
 ## 5. 目的和结果：so that、so … that、such … that 🟡
 
@@ -311,7 +345,7 @@ Just in case, I'll share the link in the chat.
 以防万一，我把链接发到聊天里。
 ```
 
-> ⚠️ `in case` 不等于 `if`。`Take an umbrella in case it rains` 是"带伞以防下雨"，不是"如果下雨就带伞"。字幕里常听到 `in case if …`，标准说法只说 `in case`。
+> ⚠️ `in case` 不等于 `if`，也不要说成 `in case if …`。两者的区别和更多例句见 [G21 第 8.3 节](21-conditionals.zh.md)。
 
 ## 8. 一句里有多个从句怎么读
 
@@ -348,7 +382,7 @@ Once the planning session is finished, we will share the final sprint scope with
 And once approved, our developer will continue the work.
 批准以后，我们的开发会继续推进。
 
-When the power automation is ready, we can start to work on that task.
+When the automation flow is ready, we can start to work on that task.
 等自动化流程准备好，我们就可以开始做那个任务了。
 
 We will try to fix the accessibility issues before QA starts.

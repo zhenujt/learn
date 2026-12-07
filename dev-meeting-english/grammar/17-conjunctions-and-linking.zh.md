@@ -48,7 +48,7 @@ I fixed the bug, so we can close the ticket.
 - **中文喜欢成对用：** "因为……所以……"、"虽然……但是……"。**英文一次只用一个**：用了 `because` 就不用 `so`，用了 `although` 就不用 `but`。
 - **中文常常不用连接词**，靠语序就能懂。英文两个完整句子之间**必须**有连接词或句号，不能只用逗号硬接。
 
-> 术语小贴士：`and / but / or / so` 叫**并列连词**，连接两个地位相同的部分；`because / when / if` 叫**从属连词**，引导"从句"，详见 [G20 状语从句](20-adverbial-clauses.zh.md)。`also / then` 严格说是副词，但在会议里同样起"连接"作用，所以放在这一课。
+> 术语小贴士：`and / but / or / so` 叫**并列连词**，连接两个地位相同的部分；`because / when / if` 叫**从属连词**，引导"从句"。**从句**就是装在大句子里的小句子，自己不能单独成句，比如 `because the API is down`；句子里能单独站住的那部分（`we can't test it`）叫**主句**。详见 [G20 状语从句](20-adverbial-clauses.zh.md)。`also / then` 严格说是副词，但在会议里同样起"连接"作用，所以放在这一课。
 
 ## 2. so：会议里出现最多的连接词
 
@@ -160,6 +160,8 @@ Send me the link so I can check it.
 
 **和"结果"的区别：** 目的的 `so (that)` 后面通常有 `can / will / could`，说的是"希望达到的效果"；结果的 `so` 说的是"已经或必然发生的后果"。
 
+更多目的、结果从句（包括 `so … that`）见 [G20](20-adverbial-clauses.zh.md)。
+
 ### 2.5 so 代替前文：I think so、If so
 
 `so` 可以代替前面整句话，避免重复：
@@ -192,6 +194,8 @@ We have so many tickets this sprint.
 So far, everything looks good.
 到目前为止，一切都正常。（so far：目前为止）
 ```
+
+`so` 和 `such`（`such a big change`）的区别见 [G15](15-adjectives-adverbs-comparison.zh.md)。
 
 ## 3. and：追加、列举、顺序
 
@@ -305,6 +309,7 @@ I didn't see the email either.
 
 - **否定句的"也"用 `either`**，放在句末：`I didn't see it either.` 比 `I also didn't see it.` 更自然。简短回答说 `Me too.`（肯定）/ `Me neither.`（否定）。
 - **一句里只用一个"也"。** 字幕里常听到 `I will also take a look at the PR as well.`，`also` 和 `as well` 重复了，保留一个即可。
+- **`too` 有两个意思，看位置：** 在句末是"也"（`I checked it, too.`）；在形容词前面是"太、过于"（`It's too slow.`，见 [G15](15-adjectives-adverbs-comparison.zh.md)）。
 
 ## 7. then：然后、那么
 
@@ -376,7 +381,7 @@ Why is it delayed? Because the API changed last week.
 | --- | --- | --- |
 | `both A and B` | A 和 B 都 | `It supports both iOS and Android.` |
 | `either A or B` | 要么 A 要么 B | `We can use either Harness or GitHub Actions.` |
-| `neither A nor B` | 既不 A 也不 B ⚪ | `Neither option is ready.` |
+| `neither A nor B` | 既不 A 也不 B ⚪ | `Neither the API nor the UI is ready.` |
 | `not only A but also B` | 不仅 A 而且 B | `It's not only for the design system but also for other teams.` |
 
 ```text
@@ -507,7 +512,7 @@ So that's all for my part. Thank you.
 3. Is it a blocker? I don't think so.
 4. Please assign it to me so that I can track it.
 5. So that's all for today.
-6. Okay, so next one is the release plan.
+6. Okay, so the next one is the release plan.
 
 **B. 用 and / but / or / so / because / either / also 填空**
 

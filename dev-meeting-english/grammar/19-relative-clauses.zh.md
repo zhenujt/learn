@@ -18,7 +18,7 @@ Is there anyone who wants to bring up a topic?
 有没有人想提一个话题？
 ```
 
-`which can run the macOS image` 说明 runner，`who wants to bring up a topic` 说明 anyone。这种**跟在名词后面、说明这个名词的句子**就是定语从句。
+`which can run the macOS image` 说明 runner，`who wants to bring up a topic` 说明 anyone。这种**跟在名词后面、说明这个名词的句子**就是定语从句。**定语**是说明名词"哪一个、什么样"的部分，相当于中文的"……的"；**从句**是装在大句子里、不能单独成句的小句子。
 
 **学完这一课，你应该能：**
 
@@ -39,14 +39,23 @@ the person who approved the PR
 批准这个 PR 的人
 ```
 
+**怎么造：把两句合成一句。**
+
+```text
+This is the bug. The bug blocked the release.
+这就是那个 Bug。这个 Bug 阻塞了发布。
+
+This is the bug that blocked the release.
+这就是阻塞了发布的那个 Bug。（that = the bug，是从句的主语）
+```
+
+把第二句里的 `The bug` 换成 `that`，接到第一句的名词后面，就成了一个句子。
+
 **公式：** `名词 + 关系词（who / which / that / where）+ 从句`
 
 关系词有两个作用：一是**连接**，二是在从句里**代替前面的名词**。所以从句里不能再出现 `it / them / him`。
 
-```text
-This is the bug that blocked the release.
-这就是阻塞了发布的那个 Bug。（that = the bug，是从句的主语）
-```
+> 术语小贴士：语法书把 `who / which / that` 叫**关系代词**，`where / when` 叫**关系副词**；前面被说明的那个名词（`the bug`）叫**先行词**。
 
 ## 2. 关系词怎么选
 
@@ -98,8 +107,8 @@ Let's check the tickets that are still in progress.
 在软件会议里，`where` 不只指物理地点，还常指**页面、看板、环境、文档**：
 
 ```text
-Page 9 is where we keep the checklist.
-第 9 页是我们放检查清单的地方。
+This is the page where we keep the checklist.
+这就是我们放检查清单的那一页。
 
 I was looking at the Jira board, where we have columns like Ready for QA.
 我刚在看 Jira 看板，上面有"待测试"这样的列。
@@ -107,6 +116,8 @@ I was looking at the Jira board, where we have columns like Ready for QA.
 We need an environment where we can test it safely.
 我们需要一个可以安全测试的环境。
 ```
+
+> 字幕里也常听到 `Page 9 is where we keep the checklist.`（第 9 页就是放检查清单的地方）。这里 `where` 前面没有名词，严格说是名词性从句（"……的地方"），见 [G18](18-noun-clauses.zh.md)，意思一样好懂。
 
 ### 2.4 whose 和 when 🟢
 
@@ -134,6 +145,10 @@ the tool (that) we need
 Is this the version (that) you tested?
 这是你测试过的那个版本吗？
 ```
+
+**怎么判断是不是宾语？** 看从句里谁在做动作：`the PR (that) I mentioned` 里做动作的是 `I`，`that` 是被提到的东西（宾语），所以可以省；`anyone who has concerns` 里是 `who` 自己在做动作 `has`（主语），所以不能省。
+
+如果从句的动词后面带介词，省掉关系词后介词留在句末：`the ticket (that) I'm working on`（我正在做的工单）。
 
 **读字幕的窍门：** 看到"**名词 + 名词/代词 + 动词**"连在一起，比如 `the PR I mentioned`、`the issue Ken found`，中间就省略了 `that`。
 
@@ -356,7 +371,7 @@ Let's go to the page where we keep the release notes.
 
 1. Is there anyone ___ can help with the iOS build?
 2. This is the document ___ we wrote last week.
-3. The Jira board is ___ we track all the tasks.
+3. The Jira board is the place ___ we track all the tasks.
 4. The pipeline failed, ___ means we need to rerun it.
 5. Mia, ___ is our designer, will join the review.
 

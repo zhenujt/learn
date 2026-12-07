@@ -22,6 +22,8 @@ The key is **not knowing every word** but **finding the sentence skeleton quickl
 
 ### Step 1: Find the Topic Label
 
+First check whether the sentence starts with a "topic label". It tells you **which part is being discussed now**:
+
 | Topic label | See |
 | --- | --- |
 | `For the web part, …` | [G16 Prepositions](grammar/16-prepositions.md) |
@@ -30,6 +32,8 @@ The key is **not knowing every word** but **finding the sentence skeleton quickl
 | `And the next one is …` | [M02 Weekly Sprint Sync](meetings/02-weekly-sprint-sync.md) |
 
 ### Step 2: Find the Main Clause (Subject + Verb)
+
+After removing the topic label and fillers, find **who + does what / is what**:
 
 ```text
 For the native part, most tasks are already done.
@@ -50,6 +54,12 @@ See [G01 Sentence Skeleton](grammar/01-sentence-skeleton.md).
 | `will / be going to / gonna` | planned | `We will continue in Sprint 2.` |
 | `need to / have to` | required | `We need to get approval first.` |
 
+Three terms from the table in plain words:
+
+- **Verb (predicate):** the part that says "did what / is in what state" — the "does what" you found in Step 2.
+- **Past participle:** the "finished" form of a verb. Regular verbs add `-ed`, like the past simple (`merged`, `finished`, `blocked`); irregular ones must be learned (`done`, `written`).
+- **Passive (voice):** the subject is not the doer but the thing being handled. `The PR is merged.` = the PR has been merged (who did it doesn't matter).
+
 See [G07](grammar/07-present-simple-and-continuous.md), [G08](grammar/08-past-simple-and-present-perfect.md), [G09](grammar/09-future-will-going-to.md), [G12](grammar/12-passive-voice.md).
 
 ### Step 4: Catch the Action Items
@@ -63,6 +73,26 @@ I will follow up with Mia after the meeting.
 ```
 
 Signal words: `can you`, `could you`, `please`, `we need to`, `I will`, `let's`, `action item`, `follow up`.
+
+**If a subtitle line has your name or a question mark, it is probably a question for you.** Answer with one short sentence first; you don't need a long, complete one:
+
+```text
+Ken, any updates?
+
+Not yet. I'm still working on it.
+
+Does that make sense?
+
+Yes, that makes sense.
+
+Can you take a look at the PR?
+
+Sure, I'll do it today.
+
+Sorry, could you say that again?
+```
+
+For short-answer rules, see [G05 Questions, Negatives, and Short Answers](grammar/05-questions-and-negatives.md); for more ways to ask and confirm, see [M04 Asking, Clarifying, and Confirming](meetings/04-questions-and-clarifying.md).
 
 ## 3. Filtering Fillers
 
@@ -112,7 +142,7 @@ Patterns: similar sounds swap (`part ↔ port / post`, `phase ↔ face`, `branch
 | `thanks for your share` | `thanks for sharing` |
 | `most of story are completed` | `most of the stories are completed` |
 | `he return next week` | `he returns next week` / `he'll be back next week` |
-| `we already merged it yesterday` | `we merged it yesterday` |
+| `I have merged it yesterday` | `I merged it yesterday` (a specific past time such as `yesterday` takes the past simple; see [G08](grammar/08-past-simple-and-present-perfect.md)) |
 
 ## 6. Three Worked Examples
 
@@ -147,7 +177,7 @@ For the web part, we are in the third week. Most of the stories are completed, a
 > Okay, so, um, Ken, can you, can you take a look at the comments? And once he is back, we can align with him and proceed.
 
 1. **Main clauses:** `Ken, can you take a look at the comments?` + `once he is back, we can align with him and proceed`
-2. **Grammar:** `once` + present simple for a future event ([G20](grammar/20-adverbial-clauses.md))
+2. **Grammar:** `once` = "as soon as / after"; the small clause `once he is back` says *when* (a time clause). It is about the future but uses the present simple `is`, not `will be` ([G20](grammar/20-adverbial-clauses.md))
 3. **Action items:** Ken reviews the comments; align when he returns
 
 ```text

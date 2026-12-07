@@ -21,7 +21,7 @@ If that's the case, we don't need to pick up those tasks for now.
 如果是这样，我们暂时不需要接这些任务。
 ```
 
-`if` 是会议里第三常见的连接词（每万词约 86 次）。好消息是：**会议里绝大多数 `if` 只用最简单的两种句型**。教科书花大量篇幅讲的虚拟语气、第三条件句，在 25 场会议里一次都没出现。
+`if` 是会议里第三常见的连接词（每万词约 86 次）。好消息是：**会议里绝大多数 `if` 只用最简单的两种句型**。教科书花大量篇幅讲的虚拟语气（假设"和事实相反"的说法，比如"要是我当时……就好了"）、第三条件句，在 25 场会议里一次都没出现。
 
 **学完这一课，你应该能：**
 
@@ -50,6 +50,18 @@ Can you check if the build fails on main?
 在会议的 `if` 里，大约每三个就有一个是"是否"。所以字幕里看到 `if`，**先看它前面是不是 `check / see / sure / wonder`**。
 
 ## 2. 四种条件句总览
+
+先看一句最简单的：
+
+```text
+If it rains, I'll stay home.
+如果下雨，我就待在家里。
+```
+
+- `If it rains` 是**条件**（if 从句）：说"在什么情况下"。
+- `I'll stay home` 是**结果**（主句）：说"那会怎样"，单独说也是完整的一句话。
+
+条件句就是"**if 条件 + 结果**"。课本按两半用的时态把它分成四类，叫"零 / 第一 / 第二 / 第三条件句"。这些名字只是编号，不用背；会议里你只需要先掌握前两类。
 
 | 类型 | 说什么 | if 从句 | 主句 | 会议频率 |
 | --- | --- | --- | --- | --- |
@@ -125,6 +137,8 @@ We can skip the private registry if we publish it to npm.
 | `if any` | 如果有的话 | 放在名词后面 |
 | `What if …?` | 要是……会怎样？/ 要不…… | 提建议 |
 | `even if` | 即使 | 强调结果不变 |
+| `If I understand correctly, …` | 如果我理解得没错 | 复述对方的意思，求确认 |
+| `if you don't mind` | 如果你不介意 | 让请求更礼貌 |
 
 ```text
 If you have any questions, feel free to reach out.
@@ -153,6 +167,12 @@ What if we split this story into two?
 
 Even if we finish the code today, QA still needs two days.
 就算今天把代码写完，QA 也还需要两天。
+
+If I understand correctly, we only need to change the web part.
+如果我理解得没错，我们只需要改 Web 部分。
+
+If you don't mind, I'll share my screen.
+如果你不介意，我来共享一下屏幕。
 ```
 
 > `If no questions` 是 `If there are no questions` 的省略说法，口语里没问题。但单独说"如果没有"时要用 `If not`，不要说 `If no`。
@@ -260,7 +280,7 @@ Here is the link, in case anyone asks for it.
 这是链接，以防有人要。
 ```
 
-`in case` 是"**为了预防，现在先做**"；`if` 是"**发生了才做**"。比较：
+`in case` 是"**为了预防，现在先做**"；`if` 是"**发生了才做**"。`in case` 后面**不要再加 `if`**（❌ `in case if`）。比较：
 
 ```text
 I'll bring my laptop in case the demo fails.
@@ -313,7 +333,7 @@ You can read it in your free time and get back to us if you have any questions.
 
 1. **先判断 `if` 的身份：** 前面是 `check / see / sure / wonder / know` → "是否"；在句首或主句后 → "如果"。
 2. **找逗号：** `If …,` 后面才是主句。如果没有逗号，就找第二个"主语 + 动词"。
-3. **看到 `would / could` 别慌：** 会议里多半是礼貌说法，不是复杂的虚拟语气。
+3. **看到 `would / could` 别慌：** 会议里多半是礼貌说法（第 6.2 节），不是复杂的虚拟语气。
 4. **非母语和语音识别的变体：**
 
 | 字幕里可能听到 | 标准说法 |

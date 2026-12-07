@@ -101,7 +101,7 @@ Do you know if the repository has been created?
 I'm not sure I understand the difference between these two options.
 ```
 
-`I wonder if …` and `I'm not sure if …` are statements, but in meetings **they work as questions**. They are softer than direct questions, so people often use them to ask about someone else's progress. The clause after `if` uses statement word order: `if the repository has been created`, not `if has the repository been created`. See [G18](../grammar/18-noun-clauses.md).
+`I wonder if …` and `I'm not sure if …` are statements, but in meetings **they work as questions**. They are softer than direct questions, so people often use them to ask about someone else's progress. The clause after `if` uses statement word order (subject first, then the verb, just like a normal statement; `has`, `is`, or `can` does not move to the front): `if the repository has been created`, not `if has the repository been created`. See [G18](../grammar/18-noun-clauses.md).
 
 ### 3.4 Clarifying What Someone Means ⭐ Most Useful
 
@@ -114,7 +114,7 @@ When you say "done", do you mean merged or released?
 
 Sorry, what do you mean by "a temporary solution"?
 
-Is it to identify the gap between the two tools?
+Is the goal to find the gap between the two tools?
 ```
 
 **Why this works best:** you say your understanding, and the other person only needs to answer `Yes` or correct one word. It saves time and is more polite than asking them to explain everything again.
@@ -159,7 +159,7 @@ Let me check and get back to you after the meeting.
 
 ## 4. Full Dialogue: Clarifying the QA Subtask (Adapted from Real Meetings)
 
-Scene: Grace has just explained the new board workflow. Alex has a question. Mia leads QA; Ken is the tech lead.
+Scene: Grace has just explained the new board workflow. Alex has a question. Anna leads QA; Ken is the tech lead.
 
 ```text
 Grace: Okay, do you have any questions regarding this part?
@@ -170,11 +170,11 @@ Grace: You mean we should assign the story to the QA engineer, right?
 
 Alex: Yes, exactly.
 
-Mia: No, you don't need to. Each story has a separate QA subtask, so QA will track their work there.
+Anna: No, you don't need to. Each story has a separate QA subtask, so QA will track their work there.
 
 Alex: Oh, I see. So, just to confirm, I keep the assignee and only move the story to Ready for QA. Is that correct?
 
-Mia: Yes, that's correct.
+Anna: Yes, that's correct.
 
 Alex: Got it. Thanks.
 
@@ -199,6 +199,32 @@ Notice Alex's three moves: **ask** (lead-in + context + question) → **confirm*
 | `Good question.` | They are buying time to think | Wait for the answer |
 | `I'll get back to you.` | They will answer later | Follow up after the meeting |
 
+### 5.1 Hear a Question, Answer in One Sentence
+
+When people ask you something or wait for you to confirm, they usually sound like this. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare.
+
+```text
+Grace: Does that make sense?
+
+Alex: Yes, that makes sense.
+
+Anna: So we only need to change the status, right?
+
+Alex: Yes, that's right.
+
+Ken: You mean the native part, right?
+
+Alex: Yes, exactly.
+
+Ken: Alex, do you know if the repository has been created?
+
+Alex: I'm not sure. Let me check and get back to you.
+
+Grace: Could you put the link in the chat?
+
+Alex: Sure, I'll send it now.
+```
+
 ## 6. Reading the Subtitles
 
 Non-native questions often have unusual word order, or are just statements with a question mark:
@@ -206,7 +232,7 @@ Non-native questions often have unusual word order, or are just statements with 
 | You may see | Standard form |
 | --- | --- |
 | `What's a comparison for?` | `What's this comparison for?` |
-| `Is that like to identify the gap?` | `Is it to identify the gap?` |
+| `Is that like to identify the gap?` | `Is the goal to identify the gap?` |
 | `You mean, do we need to QA to prepare test case?` | `You mean, do we need QA to prepare test cases?` |
 | `Can you tell me what is the status?` | `Can you tell me what the status is?` |
 | `So it is you can plan in Sprint 1, is that correct?` | `So you can plan it in Sprint 1, is that correct?` |
@@ -277,7 +303,7 @@ For more real question and response phrases, see [Meeting English Phrases](../..
 3. What means "on hold"?
 4. I wonder can we reuse the runner.
 
-**C. Say it in English**
+**C. Say it with this lesson's phrases**
 
 1. One small question: can this story be tested now?
 2. By "done", do you mean merged or released?

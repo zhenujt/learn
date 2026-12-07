@@ -27,7 +27,25 @@ Both sentences are about the future, yet `is approved` and `is done` are in the 
 
 ## 1. The Right Way to Think About Adverbial Clauses
 
-**Adverbial clause = linking word + full clause.** It tells the main clause when, why, for what purpose, or despite what.
+Start with a very simple sentence:
+
+```text
+I'll call you when I'm free.
+```
+
+Split it:
+
+```text
+I'll call you.
+
+When I'm free.
+```
+
+- **Main clause:** `I'll call you`. It is a complete sentence on its own and carries the main point.
+- **Clause (subordinate clause):** `when I'm free`. It starts with the linking word `when`, cannot stand alone, and only adds information to the main clause.
+- **Adverbial clause:** a clause like this that adds when, why, for what purpose, or despite what. You don't need to memorize the name; just remember "**linking word + small sentence = extra information**".
+
+**Adverbial clause = linking word + full clause** (with its own subject and verb). It tells the main clause when, why, for what purpose, or despite what.
 
 **Pattern:**
 
@@ -51,6 +69,8 @@ We will start development when the design is ready.
 | Result | `so … that`, `such … that` | 🟢 |
 | Concession / contrast | `although`, `even though`, `while`, `whereas` | 🟢 / ⚪ |
 
+> "Concession" is the textbook name for "**although / even though** … (the result stays the same)".
+
 ## 2. Time Clauses
 
 ### 2.1 when 🔴
@@ -63,7 +83,7 @@ When we have the official channel, we can set up the notifications.
 When I move the ticket to Done, the status doesn't change.
 ```
 
-`when` can be followed by `-ing` when both clauses share the subject:
+When the clause and the main clause have the same subject (here, `you`), `when` can be followed directly by `-ing`:
 
 ```text
 Did you have any issues when moving the status?
@@ -164,7 +184,7 @@ Once I've finished the review, I'll merge it.
 After we have tested it on iOS, we will release it.
 ```
 
-**Contrast:** noun clauses use `will` normally:
+**Contrast:** noun clauses use `will` normally. A noun clause is a whole small sentence used like a noun, for example after `know / tell / ask` to answer "what" (see [G18](18-noun-clauses.md)). Quick test: `when` after `know / ask / not sure` → "at what time", so `will` is fine; `when` meaning "at the time that (I'll do something then)" → no `will`.
 
 ```text
 I don't know when it will be ready.
@@ -190,7 +210,17 @@ I'm looking into it now because I think we gave him edit access.
 Since everyone is here, let's start.
 ```
 
-`since` here means "given that" (🟢). `as` for reason is formal and rare in meetings. `since` can also mean "from a time" (`since Monday`); check whether a time or a clause follows.
+`since` here means "given that" (🟢). `as` for reason is formal and rare in meetings.
+
+`since` can also mean "from a time". It can take a time (`since Monday`; see [G16](16-prepositions.md)) or a past-tense clause; the main clause then usually uses the present perfect:
+
+```text
+It has been failing since we upgraded the SDK.
+```
+
+Test: `since` + a past event, with `has been / have …` in the main clause → "from that time"; otherwise it usually means "given that".
+
+> Reminder: `because` + clause, `because of` + noun (`because of the design change`); see [G17](17-conjunctions-and-linking.md).
 
 ## 5. Purpose and Result: so that, so … that, such … that 🟡
 
@@ -269,7 +299,7 @@ Let's keep the old branch in case we need to roll back.
 Just in case, I'll share the link in the chat.
 ```
 
-> ⚠️ `in case` is not `if`. `Take an umbrella in case it rains` means "take it now, because it might rain". Subtitles often show `in case if …`; the standard form is just `in case`.
+> ⚠️ `in case` is not `if`, and don't say `in case if …`. For the difference and more examples, see [G21 section 8.3](21-conditionals.md).
 
 ## 8. Reading Several Clauses in One Sentence
 
@@ -300,7 +330,7 @@ Once the planning session is finished, we will share the final sprint scope with
 
 And once approved, our developer will continue the work.
 
-When the power automation is ready, we can start to work on that task.
+When the automation flow is ready, we can start to work on that task.
 
 We will try to fix the accessibility issues before QA starts.
 

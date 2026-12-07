@@ -57,6 +57,16 @@ PR 一合并，我就部署到预发布环境。
 
 `will` 后面**永远是动词原形**：不加 `to`，不加 `-s`，不加 `-ed`。`won't` 读作 /wəʊnt/，不要和 `want` 混淆。
 
+被问到 `Will …?` 时，简短回答用 `will / won't`（规则见 [G05](05-questions-and-negatives.zh.md)）：
+
+```text
+Will it be ready by Friday?
+周五前能好吗？
+
+Yes, it will. / No, it won't. / It should be.
+能。/ 不能。/ 应该可以。
+```
+
 ### 2.2 用法一：当场决定、主动认领 ⭐ 最常用
 
 会上听到一个问题，你当场说"我来"——这时只能用 `will`：
@@ -157,6 +167,8 @@ I'm not going to change the API.
 我不打算改 API。
 ```
 
+简短回答用 `be`：`— Are we going to support SSR? — Yes, we are. / No, we're not.`
+
 ### 3.2 用法一：已经打算好的计划
 
 说话之前就已经决定了：
@@ -250,8 +262,8 @@ I'm going to check the logs after the meeting.
 | --- | --- | --- |
 | `will` / `be going to` | 很确定 | `I'll finish it today.` |
 | `I'm planning to` / `We plan to` | 计划中 | `I'm planning to finish it today.` |
-| `I'm hoping to` / `We expect to` | 希望、预计 | `We're hoping to finish it today.` |
-| `It should be …` | 应该会（有把握但留余地） | `It should be done today.` |
+| `It should be …` / `We expect to` | 预计会（有把握但留余地） | `It should be done today.` |
+| `I'm hoping to` | 希望（不太有把握） | `We're hoping to finish it today.` |
 | `It might …` / `maybe` | 不确定 | `It might slip to tomorrow.` |
 
 ```text
@@ -341,6 +353,11 @@ Will you be joining the demo?
 
 ## 9. 主将从现：once / when / if 后面用现在时 🔴
 
+先看一句：`Once the PR is merged, I'll deploy it to staging.`（PR 一合并，我就部署到预发布环境。）它由两半组成：
+
+- `Once the PR is merged`：说"条件或时间"的那半句，叫**从句**，不能单独成句。
+- `I'll deploy it to staging`：说"要做什么"的那半句，叫**主句**，可以单独成句。
+
 **规则：** 在 `if`、`when`、`once`、`after`、`before`、`until`、`as soon as` 引导的从句里，**将来的事用现在时**；主句才用 `will`。
 
 **公式：** `Once / When / If + 现在时, 主语 + will + 原形.`
@@ -364,6 +381,8 @@ Once I've finished the tests, I'll update the ticket.
 
 ❌ `When I will finish it, I will tell you.`
 ✅ `When I finish it, I'll tell you.`
+
+这条规则的完整讲解（包括 `until`、`before` 等）见 [G20 状语从句 第 3 节](20-adverbial-clauses.zh.md)；`if` 条件句见 [G21](21-conditionals.zh.md)。
 
 ## 10. 真实会议例句（改编）
 

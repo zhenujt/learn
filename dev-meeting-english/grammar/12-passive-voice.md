@@ -40,13 +40,15 @@ Meetings use the passive for three reasons:
 2. **The doer is unknown or unimportant**: `The account was created last week.`
 3. **You don't want to name anyone**, so the tone stays neutral: `The build was broken this morning.`
 
-**Pattern:** `thing acted on + be + past participle (+ by doer)`
+**Pattern:** `thing acted on + be + past participle (+ by doer)` (past participles: see section 2)
 
 > 💡 Chinese often says "the ticket created" without any passive marker. In English, always add `be`: `The ticket was created.`, not `The ticket created.`
 
 ## 2. Know Your Past Participles
 
-The core of the passive is the **past participle** (the "done" form). Regular verbs add `-ed`; irregular ones must be learned. Common irregular participles in meetings:
+The core of the passive is the **past participle** (the "done" form). It is the verb's "third form", the same form as `fixed` in the present perfect `I've fixed it` (see [G08](08-past-simple-and-present-perfect.md)).
+
+Regular verbs add `-ed`, the same as the past tense: `fix → fixed`, `create → created`, `merge → merged`, `approve → approved`. Irregular ones must be learned. Common irregular participles in meetings:
 
 | Base | Past participle | Base | Past participle |
 | --- | --- | --- | --- |
@@ -249,7 +251,7 @@ The fix has been deployed to QA.
 Anna will verify it tomorrow.
 ```
 
-**Note:** intransitive verbs have no passive: `happen`, `occur`, `fail`, `work`, `appear`.
+**Note:** intransitive verbs have no passive. An intransitive verb is one that **cannot take a "thing acted on" directly after it**: you can say `The error happened.`, but not `happen the error`, so there is no `was happened` either. Common ones: `happen`, `occur`, `fail`, `work`, `appear`.
 
 ```text
 The error happened again.

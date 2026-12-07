@@ -37,6 +37,8 @@ Think of a pronoun as a **pointer (reference)** in code: it has no content of it
 | we | us | our | ours | ourselves |
 | they | them | their | theirs | themselves |
 
+The five columns in plain words: who does it (`I`) / who receives it (`me`) / whose + noun (`my PR`) / whose, standing alone (`mine`) / self (`myself`).
+
 ### 1.1 Subject vs Object Form: Use Position 🔴
 
 - **Subject forms** go before the verb.
@@ -99,10 +101,12 @@ Rare in meetings (about 1 per 10,000 words). Recognize a few fixed uses:
 ```text
 I can do it by myself.
 
-They don't depend on each other.
+Let me introduce myself.
 
 The page itself is fine, but the API is slow.
 ```
+
+`each other` (mutually) is not a reflexive pronoun; see section 7.1.
 
 ## 4. it: The Busiest Pronoun in Meetings 🔴
 
@@ -132,7 +136,7 @@ It looks like the build is broken.
 It seems that nobody has checked it yet.
 ```
 
-Here `it` **points to nothing**; don't look for a referent.
+Here `it` **points to nothing**; don't look for a referent. The `it` in `It looks like …` and `It seems that …` is the same placeholder.
 
 ### 4.3 Time, Situation, Weather
 
@@ -193,6 +197,8 @@ I think those comments are already resolved.
 | Conjunction (can be dropped) | after `think / know / said / make sure` | `I think that it works.` (see [G18](18-noun-clauses.md)) |
 | Relative pronoun | after a noun | `the bug that we found` (see [G19](19-relative-clauses.md)) |
 
+In plain words: as a **conjunction**, `that` brings in a whole "what someone thinks / said" sentence, like a colon, and is often dropped; as a **relative pronoun**, `that` follows a noun and starts a small clause that tells you "which one".
+
 ```text
 That is the main problem.
 
@@ -219,7 +225,7 @@ Not this one, sorry. The one below.
 
 Two notes:
 
-- `one` cannot replace an uncountable noun: use `the feedback`, not "a feedback one".
+- `one` cannot replace an uncountable noun: ❌ `I need more information. Can you send me one?` ✅ `Can you send me some?`
 - In `one of the + plural`, `one` is a number: `One of the tests is failing.`
 
 ## 7. Indefinite Pronouns: someone, anything, nothing… 🔴
@@ -292,7 +298,7 @@ Okay, let's have a second vote for this one.
 
 So that's something we need to figure out with the native team.
 
-Except this one, does anyone have other topics to discuss?
+Besides this one, does anyone have other topics to discuss?
 ```
 
 ## 10. Reading Subtitles
@@ -366,7 +372,7 @@ Let's move to the next one.
 
 **C. Correct the sentences**
 
-1. Everyone have the access now.
+1. This tickets are ready for review.
 2. Is not necessary to update the doc.
 3. Ben is busy today, so she can't join.
 4. Its already merged.
@@ -384,7 +390,7 @@ Let's move to the next one.
 **B.** 1 me 2 she 3 It's 4 anyone 5 ones 6 I
 
 **C.**
-1. Everyone has access now.
+1. These tickets are ready for review.
 2. It's not necessary to update the doc.
 3. Ben is busy today, so he can't join.
 4. It's already merged.

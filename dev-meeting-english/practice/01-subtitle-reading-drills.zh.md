@@ -20,6 +20,10 @@
 
 先自己做，再打开「答案」对照。改写不必和答案一模一样，意思对、语法对就可以。
 
+**初学者先做 ①、④、⑤：** 能找出主干、看懂意思、学会一句自己说，就达到了第一个目标。② 和 ③ 可以等学完更多语法课再回来补。
+
+**难度标记：** ★ 简单（短句）· ★★ 中等 · ★★★ 难（长段落）。☆ 表示半颗星，比如 ★☆ 介于 ★ 和 ★★ 之间，★★☆ 介于 ★★ 和 ★★★ 之间。
+
 **ASR 提示：** 看到放在句子里不通的普通词（`face`、`conference`、`brands`、`relief`），先怀疑是技术词被听错了。
 
 ---
@@ -77,6 +81,7 @@ Okay, let's get started. Can everyone see my screen?
 **② 语法点：**
 
 - `do you have any update or?`：do 问句；句尾的 `or?` 是 `or not?` 的省略，意思是"有没有？" → [G05](../grammar/05-questions-and-negatives.zh.md)
+- `any update` → `any updates`：问"有没有"时，可数名词一般用复数 → [G02](../grammar/02-nouns-articles-quantifiers.zh.md)
 - `Nothing from my side.`、`Just one.`：碎片句 → [G23](../grammar/23-spoken-grammar.zh.md)
 - `ready for review`：for + 用途 → [G16](../grammar/16-prepositions.zh.md)
 - `go ahead`：短语动词，"请继续 / 你说吧" → [G14](../grammar/14-phrasal-verbs-and-collocations.zh.md)
@@ -127,14 +132,14 @@ Thanks to Leo's help, we merged this into our main branch yesterday to unblock o
 多亏 Leo 帮忙，我们昨天把它合进了主分支，这样别人就不会被卡住。
 
 The build is green now.
-现在构建是绿的。
+现在构建通过了（显示绿色）。
 ```
 
 **⑤ 学一句自己说：**
 
 ```text
 I merged the fix into the main branch yesterday, so the build is green now.
-我昨天把修复合进了主分支，所以现在构建是绿的。
+我昨天把修复合进了主分支，所以现在构建通过了。
 ```
 
 </details>
@@ -153,7 +158,7 @@ I merged the fix into the main branch yesterday, so the build is green now.
 **② 语法点：**
 
 - `gonna` = `going to`：计划好的将来 → [G09](../grammar/09-future-will-going-to.zh.md)
-- `going to be remapping`：将来进行时，表示"那段时间会在做"，口语常见 → [G10](../grammar/10-other-tenses.zh.md)
+- `going to be remapping`：将来进行时（`be going to be + -ing`，和 `will be + -ing` 一样），表示"那段时间会在做"，口语常见 → [G09](../grammar/09-future-will-going-to.zh.md)
 - 重复 `the, the`、`as a, as a`：合并成一个 → [G23](../grammar/23-spoken-grammar.zh.md)
 - `can you see…?`：情态动词提问 → [G11](../grammar/11-modal-verbs.zh.md)
 
@@ -380,7 +385,8 @@ I'm not sure if we've decided how to handle the old API. Have we reached a concl
 
 **② 语法点：**
 
-- ASR 错误：`Sigma → Figma`，`conference → Confluence`，`back from POC → back from PTO`（休假回来），`current space → current sprint`（说话人自己改正了）→ [G23](../grammar/23-spoken-grammar.zh.md)
+- ASR 错误：`Sigma → Figma`，`conference → Confluence`，`back from POC → back from PTO`（休假回来）→ [G23](../grammar/23-spoken-grammar.zh.md)
+- `a current space, current sprint`：不是 ASR 错误，是说话人自我修正，以后面的 `current sprint` 为准 → [G23](../grammar/23-spoken-grammar.zh.md)
 - `For Figma token sync, …`：for 引出话题 → [G16](../grammar/16-prepositions.zh.md)
 - `the comments we got last week`：省略 that 的定语从句 → [G19](../grammar/19-relative-clauses.zh.md)
 - `when Lily is back tomorrow`：时间状语从句用现在时表将来 → [G20](../grammar/20-adverbial-clauses.zh.md)
@@ -431,13 +437,13 @@ Based on your feedback, we added a new backlog item and put it into the current 
 **② 语法点：**
 
 - 第一句开头是**把 Story 标题直接读出来**：`provide browser-enabled Harness container for web test suite`，所以语法看起来很怪。遇到这种情况，把标题当成一个名词看。
-- ASR 错误：`subtests → subtasks`，`this brand → this sprint`，`Browder → browser`，`conference → Confluence` → [G23](../grammar/23-spoken-grammar.zh.md)
+- ASR 错误：`subtests → subtasks`，`this brand → this sprint`（发音更接近 `branch`，但在 Sprint 同步里更可能是 `sprint`；两种理解都说得通），`Browder → browser`，`conference → Confluence` → [G23](../grammar/23-spoken-grammar.zh.md)
 - `currently we already completed`：应该用现在完成时 `we have completed` → [G08](../grammar/08-past-simple-and-present-perfect.zh.md)
 - `the solution last week we checked with Leo`：语序乱，应为 `the solution (that) we checked with Leo last week` → [G19](../grammar/19-relative-clauses.zh.md)
 - `to build up … test lanes`：不定式表目的 → [G13](../grammar/13-to-do-doing-done.zh.md)
 - `are all completed`：被动 / 形容词性的完成状态 → [G12](../grammar/12-passive-voice.zh.md)
-- `I saw Ken just shared…`：转述 → [G22](../grammar/22-reported-speech.zh.md)
-- `operation system → operating system`；`instead of image → instead of an image` → [G02](../grammar/02-nouns-articles-quantifiers.zh.md)
+- `I saw Ken just shared…`：`saw` 后面省略了 `that` 的宾语从句，`Ken just shared…` 是"看到的内容" → [G18](../grammar/18-noun-clauses.zh.md)
+- `operation system → operating system`；`instead of image → instead of an image`；`our developer` → `our developers`（不止一个人）→ [G02](../grammar/02-nouns-articles-quantifiers.zh.md)
 
 **③④ 标准改写和中文意思：**
 
@@ -445,7 +451,7 @@ Based on your feedback, we added a new backlog item and put it into the current 
 The next story is about providing a browser-enabled Harness container for the web test suite.
 下一个 Story 是为 Web 测试套件提供带浏览器的 Harness 容器。
 
-We've completed two subtasks, based on the solution we agreed with Leo last week.
+We've completed two subtasks, based on the solution we agreed on with Leo last week.
 根据上周和 Leo 确认的方案，我们已经完成了两个子任务。
 
 We're using the browser-enabled solution instead of a custom image.

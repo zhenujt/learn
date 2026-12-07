@@ -22,7 +22,7 @@ Here `for` does not mean "in order to" or "because". It introduces a **topic**: 
 
 1. Recognize the seven meeting uses of `for`.
 2. Explain the core relationship of `to`, `of`, `in`, `on`, `with`, `from`, `by`, `at`, and `about`.
-3. Use about 30 high-frequency prepositional phrases such as `on track`, `in progress`, and `from my side`.
+3. Use about 20 high-frequency prepositional phrases such as `on track`, `in progress`, and `from my side`.
 4. Recognize common non-native preposition errors in subtitles without copying them.
 
 ## 1. The Right Way to Think About Prepositions
@@ -228,7 +228,7 @@ We need to talk to the design team.
 The change is visible to all users.
 ```
 
-> ⚠️ `to` is a preposition before a noun (`move to the next topic`) and an infinitive marker before a verb (`need to check`; see [G13](13-to-do-doing-done.md)). In a few fixed phrases the preposition `to` takes `-ing`: `look forward to hearing from you`, `be used to working remotely`.
+> ⚠️ `to` is a preposition before a noun (`move to the next topic`) and an infinitive marker before a verb (`need to check`; `to` + base verb is called the **infinitive**; see [G13](13-to-do-doing-done.md)). In a few fixed phrases the preposition `to` takes `-ing`: `look forward to hearing from you`, `be used to working remotely`.
 
 ## 4. of: Part, Belonging, Content
 
@@ -263,6 +263,44 @@ We will finish it in two days.
 ```
 
 `in two days` means "two days from now"; `within two days` means "no later than two days".
+
+### 5.1 Time: at a Clock Time, on a Day, in a Longer Period
+
+Start with a very common sentence:
+
+```text
+The demo is on Monday at 10 AM.
+```
+
+Split it: `on Monday` (which day) + `at 10 AM` (what time). **Use `at` for a point in time, `on` for a day, and `in` for longer periods (months, years) or parts of the day.**
+
+| Preposition | Used for | Examples |
+| --- | --- | --- |
+| `at` | clock times, moments | `at 3 PM`, `at noon`, `at the end of the sprint` |
+| `on` | weekdays, dates, a specific day | `on Monday`, `on May 5`, `on Friday morning` |
+| `in` | months, years, quarters, morning / afternoon, time from now | `in May`, `in 2025`, `in Q3`, `in the morning`, `in two days` |
+
+```text
+Let's meet at 3 PM.
+
+The release is on May 5.
+
+We will start the migration in Q3.
+
+I'm usually free in the afternoon.
+```
+
+**No preposition before `this / next / last / every`:**
+
+```text
+Let's discuss it next Monday.
+
+I fixed it last week.
+```
+
+❌ `on next Monday`, `in last week` ✅ `next Monday`, `last week`
+
+Note: `in the morning` in general, but `on Friday morning` for a specific day. For saying dates and weekdays, see [Numbers, Years, Months, and Weekdays](../../numbers-years-months-weekdays.md).
 
 ## 6. with: Together, Using, Having
 
@@ -326,6 +364,34 @@ Do you have any questions about this?
 | `across` | `across all teams` |
 | `behind / ahead of` | `We are behind schedule.` |
 
+### 10.1 as: Use A as B
+
+Start with an everyday case. You have no mouse pad, so you put a book under the mouse:
+
+```text
+I use this book as a mouse pad.
+```
+
+Split it into two chunks: `I use this book` + `as a mouse pad`. **`use A as B` means "let A do the job of B."** Meeting sentences work the same way:
+
+```text
+I'll use your code as a starting point and improve the logic.
+```
+
+`your code` is A and `a starting point` is B: I won't start from scratch; I'll build on your code.
+
+| What you say | Meaning |
+| --- | --- |
+| `use this template as a reference` | The template guides your work |
+| `use this version as a backup` | You keep this version in case you need it |
+| `use it as a temporary fix` | It solves the problem for now |
+
+Only `as` is fixed. The article belongs to the noun: `as a starting point`, but `use the logs as evidence` because `evidence` is uncountable.
+
+`as` can also give a person's role: `I joined the review as an observer.`
+
+> ⚠️ Do not mix it up with `for`. `We use this template as a checklist` says what the template serves **as**; `We use this template for code reviews` says what you use it **to do**.
+
 ## 11. High-Frequency Prepositional Phrases
 
 | Phrase | Phrase |
@@ -366,6 +432,18 @@ Thanks in advance.
 | `thanks for your share` | `thanks for sharing` |
 | `in Monday` | `on Monday` |
 
+5. **A preposition may move to the end.** In questions and relative clauses the preposition often stays at the end. Connect it with its verb: `work on`, `assign to`, `wait for`.
+
+```text
+What are you working on?
+
+Who is this ticket assigned to?
+
+What are we waiting for?
+```
+
+`the ticket I'm working on` works the same way; see [G19](19-relative-clauses.md).
+
 ## 13. Common Mistakes
 
 | ❌ Wrong | ✅ Right | Reason |
@@ -377,6 +455,7 @@ Thanks in advance.
 | `Please finish until Friday.` | `Please finish by Friday.` | deadline |
 | `I will finish it after two days.` | `I will finish it in two days.` | future time |
 | `I worked here since three years.` | `I have worked here for three years.` | duration |
+| `Let's meet on next Monday.` | `Let's meet next Monday.` | no preposition before `next / last / this` |
 
 ## 14. Sentences You Can Use Today
 
@@ -416,21 +495,23 @@ That's all for my part. Thank you.
 4. I left a comment ___ the PR.
 5. Let's talk ___ the release plan.
 6. He has been out of office ___ Monday.
+7. The demo is ___ Friday ___ 3 PM.
 
 **C. Correct the sentences**
 
 1. Thanks for share the document.
 2. We need to discuss about the timeline.
 3. Regarding to the budget, we need more data.
+4. Let's discuss it on next Monday.
 
 <details>
 <summary>Answers</summary>
 
 **A.** 1 topic 2 reason 3 purpose 4 person 5 time 6 collocation 7 scope
 
-**B.** 1 for 2 to, by 3 of 4 on 5 about 6 since
+**B.** 1 for 2 to, by 3 of 4 on 5 about 6 since 7 on, at
 
-**C.** 1 Thanks for sharing the document. 2 We need to discuss the timeline. 3 Regarding the budget, we need more data.
+**C.** 1 Thanks for sharing the document. 2 We need to discuss the timeline. 3 Regarding the budget, we need more data. 4 Let's discuss it next Monday.
 
 </details>
 

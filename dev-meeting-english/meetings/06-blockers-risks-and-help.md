@@ -38,7 +38,7 @@ First, separate four words. They mean different things in meetings, and **mixing
 | --- | --- | --- |
 | `blocker` / `blocked` | completely stuck | `I'm blocked by the access request.` |
 | `dependency` / `depend on` | you must wait for someone else first | `This story depends on the design team.` |
-| `risk` | something may go wrong; it hasn't happened yet | `There's a risk that we can't finish it this sprint.` |
+| `risk` | something may go wrong; it hasn't happened yet | `There's a risk that we won't finish it this sprint.` |
 | `delay` / `behind` | it will definitely be late | `This story will be delayed by two days.` |
 
 Your tech lead often asks `Is it a hard blocker?`. A `hard blocker` means you truly cannot continue; `not a hard blocker` means it is annoying but you can work around it.
@@ -91,7 +91,7 @@ After `once` and `until`, use the present simple for the future: `Once the repos
 ### 3.3 Flagging Risks ðŸŸ¡
 
 ```text
-There's a risk that we can't finish it in this sprint.
+There's a risk that we won't finish it in this sprint.
 
 The license will expire soon, so we may need to move to another tool.
 
@@ -197,6 +197,32 @@ Alex's answer has all four steps: **problem** (`blocked on the iOS pipeline`) â†
 | `I'll mark it as at risk.` | The story is flagged as at risk | Bring an update next time |
 | `It's unblocked now.` | The problem is solved | Update the status |
 
+### 5.1 Hear a Question, Answer in One Sentence
+
+When people ask about your blockers, they usually sound like this. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare. Change the answer to fit your own work.
+
+```text
+Ken: Is anything blocking you?
+
+Alex: Yes, I'm still waiting for the access request.
+
+Ken: Is it a hard blocker?
+
+Alex: Not really. I can work on the Android part first.
+
+Grace: What do you need to unblock it?
+
+Alex: I need someone from the platform team to approve it.
+
+Grace: Will it be done this sprint?
+
+Alex: Probably not. I need two more days.
+
+Priya: Do you need any help?
+
+Alex: Yes. Could you take a look at my PR?
+```
+
 ## 6. Reading the Subtitles
 
 | You may see | It means / Standard form |
@@ -268,7 +294,7 @@ For more real help and follow-up phrases, see [Meeting English Phrases](../../me
 2. This story depends ___ the platform team.
 3. ___ the repository is created, we can start.
 4. I'm waiting ___ the final design.
-5. There's a risk ___ we can't finish it this sprint.
+5. There's a risk ___ we won't finish it this sprint.
 
 **C. Use the four steps to say this in English**
 

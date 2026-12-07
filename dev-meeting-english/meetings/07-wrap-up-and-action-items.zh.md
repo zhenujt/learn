@@ -35,7 +35,7 @@ So, to summarize, Alex will update the ticket, and Priya will check the license 
 在你们的真实会议里，会议收尾几乎每次都是同一个顺序：
 
 1. 主持人问：`Any other topics?` / `Anyone have any other questions?`
-2. 短暂沉默后：`It seems no, so that's all for today.`
+2. 短暂沉默后：`It seems there are no other topics, so that's all for today.`
 3. 有人说：`We can end the call here.` / `We can drop the call then.`
 4. 大家道谢、道别：`Thank you, everyone. Have a good day. Bye-bye.`
 
@@ -135,6 +135,8 @@ I'll align with the design team offline and update everyone.
 我会后和设计团队对齐，再同步给大家。
 ```
 
+`offline` 在这里是"会后单独聊"，不是"断网"；主持人控制时间时的说法见 [M03 主持会议与共享屏幕](03-hosting-and-screen-sharing.zh.md) 第 3.8 节。
+
 ### 3.5 你会后要做的事（承诺）
 
 ```text
@@ -159,7 +161,7 @@ I'll share the document in the engineering channel today.
 Any other topics?
 还有其他话题吗？
 
-It seems no, so that's all for today.
+It seems there are no other topics, so that's all for today.
 看来没有了，那今天就到这里。
 
 Okay, we can end the call here.
@@ -247,7 +249,7 @@ Grace：好。还有其他话题吗？
 Priya: Nothing from my side.
 Priya：我这边没有。
 
-Grace: Okay, it seems no, so that's all for today. Thank you, everyone.
+Grace: Okay, it seems there are no other topics, so that's all for today. Thank you, everyone.
 Grace：好，看来没有了，那今天就到这里。谢谢大家。
 
 Ken: Thanks, guys. Have a good day. Bye.
@@ -271,6 +273,42 @@ Alex：谢谢，晚安，拜拜。
 | `Any other topics?` | 会议快结束了 | 有事现在说，没事保持安静 |
 | `We can end the call here.` / `We can drop the call.` | 会议结束 | 道谢、道别 |
 | `I'll get back to you.` | 对方会后回复你 | 记下来，到时没回复就追问 |
+
+### 5.1 听问题，一句话回答
+
+会议快结束时别人问你的，大多是下面这几种问法。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。
+
+```text
+Grace: Alex, can you take this?
+Grace：Alex，这个你能接吗？
+
+Alex: Sure, I'll take it.
+Alex：好的，我来做。
+
+Grace: When can you share the result?
+Grace：你什么时候能分享结果？
+
+Alex: I can share it by Thursday.
+Alex：我周四前可以分享。
+
+Grace: So Alex will update the ticket today. Is that correct?
+Grace：那 Alex 今天更新工单，对吗？
+
+Alex: Yes, that's correct.
+Alex：对，没错。
+
+Ken: Can you send me the link after the meeting?
+Ken：会后你能把链接发给我吗？
+
+Alex: Sure, I'll send it in the chat.
+Alex：好的，我发到聊天框里。
+
+Grace: Any other topics?
+Grace：还有其他话题吗？
+
+Alex: Nothing from my side. Thanks.
+Alex：我这边没有了，谢谢。
+```
 
 ## 6. 字幕里怎么认
 

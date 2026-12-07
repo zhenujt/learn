@@ -60,6 +60,12 @@ Currently Ken and Priya are working on this story.
 | `will / be going to / gonna` | 打算做 | `We will continue in Sprint 2.` |
 | `need to / have to` | 必须做 | `We need to get approval first.` |
 
+表里的三个词用大白话说：
+
+- **谓语**：句子里说"做了什么 / 是什么状态"的动词部分，就是第二步找到的那个"做了什么"。
+- **过去分词**：动词的"完成形式"。规则动词和过去式一样加 `-ed`（`merged`、`finished`、`blocked`），不规则动词要单独记（`done`、`written`）。
+- **被动（语态）**：主语不是做事的人，而是被处理的东西。`The PR is merged.` = PR 被合并了（是谁合并的不重要）。
+
 详见 [G07](grammar/07-present-simple-and-continuous.zh.md)、[G08](grammar/08-past-simple-and-present-perfect.zh.md)、[G09](grammar/09-future-will-going-to.zh.md)、[G12](grammar/12-passive-voice.zh.md)。
 
 ### 第四步：抓行动项
@@ -78,6 +84,33 @@ I will follow up with Mia after the meeting.
 ```
 
 信号词：`can you`、`could you`、`please`、`we need to`、`I will`、`let's`、`action item`、`follow up`。
+
+**如果字幕里出现你的名字或问号，多半是在问你。** 先用一句短话回答，不用说完整的长句：
+
+```text
+Ken, any updates?
+Ken，有什么进展吗？
+
+Not yet. I'm still working on it.
+还没有，我还在做。
+
+Does that make sense?
+这样讲清楚了吗？
+
+Yes, that makes sense.
+是的，明白了。
+
+Can you take a look at the PR?
+你能看一下这个 PR 吗？
+
+Sure, I'll do it today.
+好的，我今天就看。
+
+Sorry, could you say that again?
+抱歉，能再说一遍吗？
+```
+
+简短回答的规则见 [G05 疑问句、否定句与简短回答](grammar/05-questions-and-negatives.zh.md)，更多提问和确认的说法见 [M04 提问、澄清与确认理解](meetings/04-questions-and-clarifying.zh.md)。
 
 ## 3. 过滤填充词：哪些可以直接跳过
 
@@ -138,7 +171,7 @@ Okay, yeah, so I think, I mean, we can just leave it for now.
 | `thanks for your share` | `thanks for sharing` | 谢谢分享 |
 | `most of story are completed` | `most of the stories are completed` | 大多数 Story 都完成了 |
 | `he return next week` | `he returns next week` / `he'll be back next week` | 他下周回来 |
-| `we already merged it yesterday` | `we merged it yesterday` | 我们昨天合并了 |
+| `I have merged it yesterday` | `I merged it yesterday` | 我昨天合并了（有 `yesterday` 这种具体过去时间，用一般过去时，见 [G08](grammar/08-past-simple-and-present-perfect.zh.md)） |
 
 ## 6. 三个完整示例
 
@@ -183,7 +216,7 @@ Web 部分，我们现在在第三周。大部分 Story 已经完成，剩下的
 > Okay, so, um, Ken, can you, can you take a look at the comments? And once he is back, we can align with him and proceed.
 
 1. **主干：** `Ken, can you take a look at the comments?` + `once he is back, we can align with him and proceed`
-2. **语法：** `once` 引导时间状语从句，从句用一般现在时表示将来（[G20](grammar/20-adverbial-clauses.zh.md)）
+2. **语法：** `once` = "等……之后 / 一旦"，`once he is back` 这一小句说明"什么时候"（叫时间状语从句）。它说的是将来的事，但用一般现在时 `is`，不用 `will be`（[G20](grammar/20-adverbial-clauses.zh.md)）
 3. **行动项：** Ken 要看评论；等他回来后对齐
 
 ```text

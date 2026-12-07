@@ -5,7 +5,7 @@
 > 📦 **已存档（2026-11-26）**：本文内容已合并到新主线教材 [软件开发会议英语：从看懂字幕到开口汇报](../dev-meeting-english/README.zh.md)，对应 [第 1 阶段 · 发音入门](../zero-to-work-english/01-发音入门/README.md)。本文保留作参考，不再更新；学习请以新教材为准。
 
 
-[English](01-sounds-and-spelling.md) · [目录](README.zh.md) · [听力训练室](04-listening-lab.zh.md)
+[English](01-sounds-and-spelling.md) · [目录](README.zh.md) · [听力训练室](../dev-meeting-english/practice/03-listening-lab.zh.md)
 
 ## 从声音开始，不先考音标
 
@@ -89,4 +89,4 @@
 
 ## 检查
 
-对方能写对虚构标识吗？能听出短句里的否定、复数尾音、时间吗？不行就练小差别，同时继续有意义的课程，不在发音页无限停留。用[听力训练室](04-listening-lab.zh.md)从单音过渡到信息。
+对方能写对虚构标识吗？能听出短句里的否定、复数尾音、时间吗？不行就练小差别，同时继续有意义的课程，不在发音页无限停留。用[听力训练室](../dev-meeting-english/practice/03-listening-lab.zh.md)从单音过渡到信息。

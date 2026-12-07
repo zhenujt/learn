@@ -26,6 +26,15 @@ Ken，你先讲吧。然后我们过一遍看板，看看谁能接剩下的任�
 
 ## 1. 什么是短语动词
 
+先看一个最常用的例子：
+
+```text
+I'll look into it.
+我查一下。
+```
+
+拆开看：`look` = 看，`into` = 到……里面。合起来 `look into` = "往里面看" → **调查、查一下**。
+
 **短语动词 = 动词 + 小词（副词或介词）**，整体表示一个新意思。
 
 小词常常带着一种"方向感"，记住它能帮你猜意思：
@@ -187,6 +196,8 @@ Please keep in mind that the code freeze starts on Friday.
 
 这是短语动词最容易出错的地方。
 
+先认两个词：**宾语**是动作的对象，比如 `set up the pipeline` 里的 `the pipeline`；**代词**是用来代替名词的短词，比如 `it`、`them`、`this`。
+
 ### 3.1 可分的：宾语是代词时必须放中间
 
 `set up`、`pick up`、`figure out`、`bring up`、`hand over`、`roll out`、`roll back`、`break down`、`point out`、`wrap up` 的小词是副词，**可以拆开**：
@@ -240,6 +251,13 @@ I'll get back to you by tomorrow.
 
 `go ahead`、`move on`、`catch up`、`sync up` 一般不带宾语，后面要接东西时加介词：`move on to the next item`、`sync up with the QA team`。
 
+### 3.5 拿不准时怎么说
+
+不用去判断小词是副词还是介词。自己说话时按这个顺序：
+
+1. 宾语是名词：**放在最后**，永远正确：`set up the pipeline`、`work on the pipeline`。
+2. 宾语是 `it / them`：3.1 那类可分的放中间（`set it up`），3.2、3.3 那类不可分的放最后（`work on it`）。
+
 ## 4. 名词形式：一个词或加连字符
 
 很多短语动词有名词形式。**动词是两个词，名词连写或加连字符**：
@@ -254,6 +272,8 @@ I'll get back to you by tomorrow.
 | `hand over` | `handover` | `We had a handover session.` |
 | `sync up` | `sync-up` | `We have a daily sync-up.` |
 | `work around` | `workaround` | `Is there a workaround?` |
+| `log in` | `login` | `The login page is broken.` |
+| `back up` | `backup` | `Do we have a backup?` |
 
 ## 5. 动词 + 名词固定搭配
 

@@ -5,7 +5,7 @@
 > 📦 **Archived (2026-11-26):** This content has been merged into the new main course, [English for Software Meetings: From Reading Subtitles to Giving Updates](../dev-meeting-english/README.md): [第 1 阶段 · 发音入门](../zero-to-work-english/01-发音入门/README.md). This page is kept for reference and is no longer updated.
 
 
-[中文](01-sounds-and-spelling.zh.md) · [Course](README.md) · [Listening Lab](04-listening-lab.md)
+[中文](01-sounds-and-spelling.zh.md) · [Course](README.md) · [Listening Lab](../dev-meeting-english/practice/03-listening-lab.md)
 
 ## Start with sound, not a symbol exam
 
@@ -89,4 +89,4 @@ Spelling task: reader uses `B-15`, `P-50`, `M-30`, `N-13`; learner writes and re
 
 ## Check
 
-Can someone write your fictional identifier correctly? Can you recognize a negative, final plural, and time in a short sentence? If not, train that small contrast and continue meaning-focused lessons. Use [Listening Lab](04-listening-lab.md) to move from isolated sounds to messages.
+Can someone write your fictional identifier correctly? Can you recognize a negative, final plural, and time in a short sentence? If not, train that small contrast and continue meaning-focused lessons. Use [Listening Lab](../dev-meeting-english/practice/03-listening-lab.md) to move from isolated sounds to messages.

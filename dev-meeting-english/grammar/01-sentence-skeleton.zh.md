@@ -43,6 +43,8 @@ You can review it.
 
 英语不行。**一个完整的英语句子，必须有一个主语，和一个能变时态的动词（谓语动词）。**
 
+用大白话说：**主语** = 这句话说的是谁 / 什么；**谓语动词** = 主语做了什么、处于什么状态。"能变时态"指它会随时间变形，比如 `fail → failed`、`is → was`。
+
 ```text
 It's done.
 做完了。（必须补出主语 it）
@@ -58,6 +60,8 @@ The build failed again.
 
 - **听/读的时候：** 只要找到"主语 + 谓语动词"，就抓住了这句话的意思。
 - **说的时候：** 中国同学最常见的错误就是漏主语或漏动词，比如 `Is done.`、`I busy.`。
+
+> 两个常见的例外：① 请别人做事的句子（祈使句）省略了主语 `you`，如 `Please check the logs.`（见 [G06](06-imperatives-lets-please.zh.md)）；② 口语里的简短回应可以只说半句，如 `Sounds good.`、`Not yet.`（见 [G23](23-spoken-grammar.zh.md)）。自己做汇报时，还是要说出完整的"主语 + 谓语"。
 
 ## 2. 词性：每个词在句子里能干什么
 
@@ -79,7 +83,7 @@ The build failed again.
 ### 2.1 和"找骨架"关系最大的三条规则
 
 1. **只有动词能当谓语。** 找谓语，就是在句子里找动词。
-2. **主语和宾语一般是名词或代词**（也可以是 `-ing`、从句，后面会学）。
+2. **主语和宾语一般是名词或代词**（也可以是 `-ing`、从句，后面会学）。**从句**就是句子里套着的一个小句子，有自己的主语和谓语，常由 `that / which / if / when / because` 开头，如 `I think we should skip it.` 里的 `we should skip it`。
 3. **形容词不能单独当谓语。** `ready`、`busy`、`blocked` 前面必须有 `be`：`I'm ready.`
 
 ### 2.2 一个词可以有好几个词性 🔴
@@ -126,7 +130,7 @@ All the tests passed.
 
 ### 3.1 谓语可以是一组词 🔴
 
-谓语动词常常不止一个词，而是"助动词 / 情态动词 + 主要动词"：
+谓语动词常常不止一个词，而是"助动词 / 情态动词 + 主要动词"。**主要动词**表示真正的动作（`completed`、`working`）；**助动词**（`am/is/are`、`have/has`、`do/does`、`will`）本身没什么意思，只帮主要动词表示时间、否定或疑问；**情态动词**（`can`、`should`、`must`）表示"能、应该、必须"等语气，见 [G11](11-modal-verbs.zh.md)。
 
 ```text
 We have completed the comparison.
@@ -142,7 +146,7 @@ You can review it later.
 你可以晚点再看。（谓语：can review）
 ```
 
-读字幕时，可以把 `need to / want to / have to / going to + 动词` 当成一个整体来理解：`We need to update the doc.` → "我们需要更新文档"。
+读字幕时，可以把 `need to / want to / have to / going to + 动词` 当成一个整体来理解：`We need to update the doc.` → "我们需要更新文档"。严格地说，这里的谓语动词是 `need`，`to update` 是它后面的补充（第 6.1 节）；但理解意思时把它们连在一起读最快。
 
 ### 3.2 表语和系动词 🔴
 
@@ -166,7 +170,7 @@ The page gets slow with large data.
 
 ### 3.3 定语：让名词变长 🔴
 
-定语修饰名词。**放在名词前面**的通常是形容词或名词；**放在名词后面**的通常是介词短语、分词或从句。
+定语修饰名词。**放在名词前面**的通常是形容词或名词；**放在名词后面**的通常是介词短语、分词或从句。（**介词短语** = 介词 + 名词，如 `in production`；**分词** = 动词的 `-ing` 或 `-ed` 形式，这里当形容词用，如 `created yesterday`，见 [G13](13-to-do-doing-done.zh.md)。）
 
 ```text
 the new login page
@@ -282,7 +286,7 @@ Let me show you the demo.
 我给你们演示一下。
 ```
 
-也可以把"人"移到后面，加 `to` 或 `for`：`I'll send the link to you.`
+也可以把"人"移到后面，加 `to` 或 `for`：`I'll send the link to you.`、`I'll book a room for you.`（`send / give / show / tell` 用 `to`；`book / get / make` 用 `for`）
 
 > ⚠️ `explain` 不能接双宾语：❌ `explain you the issue`，✅ `explain the issue to you`。
 
@@ -319,13 +323,14 @@ We need someone to review this PR.
 | --- | --- | --- |
 | `one of the + 复数名词` | 单数（核心是 one） | `One of the tests is failing.` |
 | `the list / the status / the number of + 复数` | 单数（核心是 list / status / number） | `The status of the tickets is outdated.` |
+| `a number of + 复数`（= 一些、好几个） | 复数 | `A number of tests are still failing.` |
 | `most of / some of / all of / a lot of + 复数` | 复数（跟着 of 后面的名词走） | `Most of the stories are done.` |
 | `most of / some of / all of + 不可数` | 单数 | `Most of the work is done.` |
 | `each / every + 单数名词`、`each of them` | 单数 | `Each story has two subtasks.` |
 | `everyone / anyone / someone / nobody` | 单数 | `Everyone has access now.` |
 | `the team / the company`（集体名词） | 美式一般用单数（英式也可复数） | `The team is busy this sprint.` |
 | `A and B` | 复数 | `Mia and Ken are on it.` |
-| 动名词 / `to do` / 从句 | 单数 | `Testing on iOS takes time.` |
+| 动名词（`-ing` 当名词用）/ `to do` / 从句 | 单数 | `Testing on iOS takes time.` |
 
 ```text
 Most of the stories are completed.
@@ -368,7 +373,7 @@ Each of the components has its own package.
 | --- | --- | --- |
 | 主语后面的 `am/is/are/was/were/has/have/had/will/can/should/did…` + 动词 | ✅ 是 | `we have completed` |
 | 紧跟主语、带 `-s` 或 `-ed` 的动词 | ✅ 是 | `the build failed`、`it works` |
-| `to` + 动词原形 | ❌ 不是（不定式，见 G13） | `need to update`：谓语是 `need` |
+| `to` + 动词原形 | ❌ 不是（叫不定式，见 G13） | `need to update`：谓语是 `need`（理解时可连读，见 3.1） |
 | 前面没有 `be` 的 `-ing` | ❌ 不是（动名词或分词） | `by using a smaller VM` |
 | 名词后面、前面没有 `be/have` 的 `-ed` | ❌ 不是（多半是定语） | `the PR created yesterday` |
 | `which / that / who / if / when / because` 后面的动词 | ⚠️ 是从句自己的谓语 | `the story which we discussed` |
@@ -464,7 +469,7 @@ All of them are blocked by the approval.
 | 1 | Ken | is working on | the service account creation | ③ |
 | 2 | the research | is | about the approval process | ② |
 | 3 | Mia | has shared | the detailed information | ③ |
-| 4 | the pipeline | needs to be set up | — | ① |
+| 4 | the pipeline | needs（`to be set up` 连读理解） | — | ①（按整体理解） |
 | 5 | I | will share | it | ③ |
 | 6 | all (of them) | are | blocked | ② |
 
@@ -568,7 +573,7 @@ That's all for my part.
 2. 框架 `I think`；主语核心 `the list`，谓语 `is`
 3. 主语核心 `the pipeline`，谓语 `failed`（`we set up last week` 是修饰 pipeline 的定语从句）
 4. 小句一：主语 `Emma`，谓语 `is checking`；小句二：主语 `she`，谓语 `will update`
-5. 小句一：主语 `the main reason`，谓语 `is`；小句二：主语 `we`，谓语 `need to upgrade`
+5. 小句一：主语 `the main reason`，谓语 `is`；小句二：主语 `we`，谓语 `need`（`need to upgrade` 连在一起理解为"需要升级"）
 
 **B.** 1 ①　2 ④　3 ②　4 ③　5 ⑤
 

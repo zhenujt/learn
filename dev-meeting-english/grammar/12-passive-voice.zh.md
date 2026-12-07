@@ -43,13 +43,15 @@ PR 昨天合并了。（被动：重点是 PR）
 2. **不知道或不重要是谁做的**：`The account was created last week.`
 3. **不想点名**，语气更中性：`The build was broken this morning.`
 
-**公式：** `被处理的东西 + be + 过去分词 (+ by 执行者)`
+**公式：** `被处理的东西 + be + 过去分词 (+ by 执行者)`（过去分词见第 2 节）
 
 > 💡 中文常说"PR 合并了""工单建好了"，句子里没有"被"字。翻成英文时一定要补上 `be`：`The ticket was created.`，不能说 `The ticket created.`
 
 ## 2. 先认过去分词
 
-被动语态的核心是**过去分词**（也叫 done 形式）。规则动词加 `-ed`；不规则动词要单独记。下面是会议里常见的不规则过去分词：
+被动语态的核心是**过去分词**（也叫 done 形式）。它就是动词的"第三种形式"，和现在完成时 `I've fixed it` 里的 `fixed` 是同一个形式（见 [G08](08-past-simple-and-present-perfect.zh.md)）。
+
+规则动词加 `-ed`，和过去式一样：`fix → fixed`、`create → created`、`merge → merged`、`approve → approved`。不规则动词要单独记。下面是会议里常见的不规则过去分词：
 
 | 原形 | 过去分词 | 原形 | 过去分词 |
 | --- | --- | --- | --- |
@@ -289,7 +291,7 @@ Anna will verify it tomorrow.
 Anna 明天验证。（分工 → 主动）
 ```
 
-**注意：** 不及物动词没有被动，比如 `happen`、`occur`、`fail`、`work`、`appear`。
+**注意：** 不及物动词没有被动。不及物动词就是**后面不能直接跟"被处理的东西"**的动词：可以说 `The error happened.`，不能说 `happen the error`，所以也没有 `was happened`。常见的有 `happen`、`occur`、`fail`、`work`、`appear`。
 
 ```text
 The error happened again.

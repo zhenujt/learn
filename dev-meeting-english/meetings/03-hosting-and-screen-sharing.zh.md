@@ -37,7 +37,7 @@ Let me share my screen. Can you see my screen?
 | 共享屏幕 | 打开看板或文档 | `Let me share my screen. Is my screen visible?` |
 | 点名、交接 | 请某人讲 | `Ken, you can go ahead.` |
 | 邀请提问 | 每段结束问一次 | `Any questions or comments?` |
-| 切换 | 进入下一段 | `If no questions, let's move on.` |
+| 切换 | 进入下一段 | `If there are no questions, let's move on.` |
 | 控制时间 | 讨论太长时打断 | `Let's take this offline.` |
 | 收尾 | 结束会议（见 M07） | `That's all for today. Thank you.` |
 
@@ -47,7 +47,7 @@ Let me share my screen. Can you see my screen?
 
 **主持一段会议的六步：**
 
-> ① 开场 `Hi, everyone. Let's get started.` → ② 说安排 `Today we have …` → ③ 共享并确认 `Let me share my screen. Can you see it?` → ④ 讲或点名 `For …, …` / `Ken, you can go ahead.` → ⑤ 问问题 `Any questions or comments?` → ⑥ 切换 `If no questions, let's move on to …`
+> ① 开场 `Hi, everyone. Let's get started.` → ② 说安排 `Today we have …` → ③ 共享并确认 `Let me share my screen. Can you see it?` → ④ 讲或点名 `For …, …` / `Ken, you can go ahead.` → ⑤ 问问题 `Any questions or comments?` → ⑥ 切换 `If there are no questions, let's move on to …`
 
 **轮到你做 Demo 或讲一段：**
 
@@ -136,6 +136,8 @@ Sorry, my network is not stable today.
 不好意思，我今天网络不太稳定。
 ```
 
+这里是**网络**问题。如果声音没问题、只是没听懂**内容**，请对方重复或澄清的说法见 [M04 提问与澄清](04-questions-and-clarifying.zh.md) 第 3.5 节。
+
 ### 3.5 点名与交接
 
 ```text
@@ -173,7 +175,7 @@ You can also leave your questions in the chat.
 ### 3.7 切换话题
 
 ```text
-If no questions, let's move on to the next topic.
+If there are no questions, let's move on to the next topic.
 如果没有问题，我们进入下一个议题。
 
 Okay, let's move to the platform part.
@@ -270,7 +272,7 @@ Ken：可以。
 Alex: Thanks, Priya, for the demo. Any other topics?
 Alex：谢谢 Priya 的演示。还有其他话题吗？
 
-Alex: Okay, if no other topics, that's all for today. Thank you, everyone.
+Alex: Okay, if there are no other topics, that's all for today. Thank you, everyone.
 Alex：好，如果没有其他话题，今天就到这里。谢谢大家。
 ```
 
@@ -286,6 +288,42 @@ Alex：好，如果没有其他话题，今天就到这里。谢谢大家。
 | `Let's move on.` / `Let's move to …` | 进入下一段 | 看是不是轮到你的模块 |
 | `Let's take this offline.` | 这个话题会后再聊 | 停止讨论，会后找人 |
 | `I have a hard stop at 8.` | 他 8 点必须离开 | 如果有问题要问他，尽快问 |
+
+### 5.1 听问题，一句话回答
+
+开会时别人直接问你的流程问题，大多是下面这几种。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。
+
+```text
+Grace: Alex, can you see my screen?
+Grace：Alex，你能看到我的屏幕吗？
+
+Alex: Yes, we can see it.
+Alex：能，我们看到了。
+
+Ken: Can you hear me?
+Ken：能听到我说话吗？
+
+Alex: Yes, I can hear you.
+Alex：能，我听得到。
+
+Grace: Alex, can you share your screen?
+Grace：Alex，你能共享一下屏幕吗？
+
+Alex: Sure. Let me share my screen.
+Alex：好的，我共享一下屏幕。
+
+Ken: Could you zoom in a little?
+Ken：能放大一点吗？
+
+Alex: Sure. Is it better now?
+Alex：好的。现在好点了吗？
+
+Grace: Any questions or comments?
+Grace：大家有什么问题或意见吗？
+
+Alex: No questions from me. Thanks.
+Alex：我没有问题，谢谢。
+```
 
 ## 6. 字幕里怎么认
 
@@ -321,7 +359,7 @@ Alex：好，如果没有其他话题，今天就到这里。谢谢大家。
 | 共享 | `Let me share my screen. Can you see it?` | 共享并确认 |
 | 点名 | `________, you can go ahead.` | 请某人讲 |
 | 提问 | `Any questions or comments on ________?` | 每段结束问一次 |
-| 切换 | `If no questions, let's move on to ________.` | 进入下一段 |
+| 切换 | `If there are no questions, let's move on to ________.` | 进入下一段 |
 | 控时 | `We are running out of time, so let's take ________ offline.` | 放到会后 |
 
 做 Demo 时的版本：
@@ -339,7 +377,7 @@ Let me share my screen. Can you see it? Today I will do a quick demo of the new 
 | 一般疑问句 | `Can you see my screen?` `Is my screen visible?` | [G05](../grammar/05-questions-and-negatives.zh.md) |
 | 情态动词 can / could | `Could you zoom in a little?` | [G11](../grammar/11-modal-verbs.zh.md) |
 | 短语动词 | `go ahead`、`move on`、`take … offline` | [G14](../grammar/14-phrasal-verbs-and-collocations.zh.md) |
-| if 条件句 | `If no questions, let's move on.` | [G21](../grammar/21-conditionals.zh.md) |
+| if 条件句 | `If there are no questions, let's move on.` | [G21](../grammar/21-conditionals.zh.md) |
 | 口语省略 | `Any questions?` `Not yet.` | [G23](../grammar/23-spoken-grammar.zh.md) |
 
 更多开场和共享屏幕的真实说法，见 [会议高频英文表达](../../meeting-english-phrases.zh.md)；流程词汇见 [会议高频英文单词](../../meeting-frequent-words.zh.md)。

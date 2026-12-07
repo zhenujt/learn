@@ -35,6 +35,8 @@ Once you have the skeleton, everything else (`for the documentation site`, `to t
 
 Chinese can drop the subject ("done already") and can describe a state with no verb at all ("I very busy today"). English cannot. **A complete English sentence needs a subject and a verb that shows tense (the finite verb).**
 
+In plain words: the **subject** = who or what the sentence is about; the **finite verb** = what the subject does or what state it is in. "Shows tense" means it changes form with time, such as `fail → failed` or `is → was`.
+
 ```text
 It's done.
 
@@ -47,6 +49,8 @@ This rule helps in two ways:
 
 - **When reading:** find "subject + finite verb" and you have the main meaning.
 - **When speaking:** the most common Chinese-speaker errors are a missing subject or a missing verb, such as `Is done.` or `I busy.`
+
+> Two common exceptions: ① sentences that ask someone to do something (imperatives) drop the subject `you`, as in `Please check the logs.` (see [G06](06-imperatives-lets-please.md)); ② short spoken replies can be half sentences, such as `Sounds good.` or `Not yet.` (see [G23](23-spoken-grammar.md)). When you give your own update, still say a full "subject + verb".
 
 ## 2. Parts of Speech: What Each Word Can Do
 
@@ -68,7 +72,7 @@ The part of speech decides **where a word can go** in a sentence.
 ### 2.1 Three Rules That Matter Most for Finding the Skeleton
 
 1. **Only verbs can be the predicate.** Finding the predicate means finding the verb.
-2. **Subjects and objects are usually nouns or pronouns** (they can also be `-ing` forms or clauses).
+2. **Subjects and objects are usually nouns or pronouns** (they can also be `-ing` forms or clauses). A **clause** is a small sentence inside a sentence, with its own subject and verb, often starting with `that / which / if / when / because`: in `I think we should skip it.`, the clause is `we should skip it`.
 3. **An adjective cannot be the predicate alone.** `ready`, `busy`, `blocked` need `be`: `I'm ready.`
 
 ### 2.2 One Word, Several Parts of Speech 🔴
@@ -109,7 +113,7 @@ Parts of speech say what a word *is*. Sentence parts say what a word *does in th
 
 ### 3.1 The Verb Can Be a Group of Words 🔴
 
-The predicate is often "auxiliary or modal + main verb":
+The predicate is often "auxiliary or modal + main verb". The **main verb** carries the real action (`completed`, `working`); an **auxiliary** (`am/is/are`, `have/has`, `do/does`, `will`) adds little meaning of its own and only helps show time, negation, or a question; a **modal** (`can`, `should`, `must`) adds meanings such as "able to", "should", or "must" (see [G11](11-modal-verbs.md)).
 
 ```text
 We have completed the comparison.
@@ -121,7 +125,7 @@ I'm still working on the login page.
 You can review it later.
 ```
 
-When reading, treat `need to / want to / have to / going to + verb` as one chunk: `We need to update the doc.`
+When reading, treat `need to / want to / have to / going to + verb` as one chunk: `We need to update the doc.` Strictly speaking, the finite verb here is `need` and `to update` completes it (section 6.1), but reading them together is the fastest way to get the meaning.
 
 ### 3.2 Complements and Linking Verbs 🔴
 
@@ -141,7 +145,7 @@ Common linking verbs: `be`, `look`, `sound`, `seem`, `feel`, `get`, `become`, `s
 
 ### 3.3 Attributes Make Nouns Longer 🔴
 
-**Before the noun:** usually adjectives or nouns. **After the noun:** usually prepositional phrases, participles, or clauses.
+**Before the noun:** usually adjectives or nouns. **After the noun:** usually prepositional phrases, participles, or clauses. (A **prepositional phrase** = preposition + noun, such as `in production`; a **participle** = the `-ing` or `-ed` form of a verb used like an adjective, such as `created yesterday`; see [G13](13-to-do-doing-done.md).)
 
 ```text
 the new login page
@@ -231,7 +235,7 @@ Can you give me a minute?
 Let me show you the demo.
 ```
 
-You can also move the person to the end with `to` or `for`: `I'll send the link to you.`
+You can also move the person to the end with `to` or `for`: `I'll send the link to you.`, `I'll book a room for you.` (`send / give / show / tell` take `to`; `book / get / make` take `for`.)
 
 > ⚠️ `explain` cannot take two objects: ❌ `explain you the issue`, ✅ `explain the issue to you`.
 
@@ -263,13 +267,14 @@ A singular subject takes a singular verb (`is`, `was`, `has`, `does`, verb + `-s
 | --- | --- | --- |
 | `one of the + plural noun` | singular (head is one) | `One of the tests is failing.` |
 | `the list / the status / the number of + plural` | singular (head is list / status / number) | `The status of the tickets is outdated.` |
+| `a number of + plural` (= several, quite a few) | plural | `A number of tests are still failing.` |
 | `most of / some of / all of / a lot of + plural` | plural (follows the noun after of) | `Most of the stories are done.` |
 | `most of / some of / all of + uncountable` | singular | `Most of the work is done.` |
 | `each / every + singular noun`, `each of them` | singular | `Each story has two subtasks.` |
 | `everyone / anyone / someone / nobody` | singular | `Everyone has access now.` |
 | `the team / the company` (group nouns) | usually singular in US English (UK may use plural) | `The team is busy this sprint.` |
 | `A and B` | plural | `Mia and Ken are on it.` |
-| gerund / `to do` / clause | singular | `Testing on iOS takes time.` |
+| gerund (`-ing` used as a noun) / `to do` / clause | singular | `Testing on iOS takes time.` |
 
 ```text
 Most of the stories are completed.
@@ -306,7 +311,7 @@ A clause can contain several verb forms, but **only one is the predicate of that
 | --- | --- | --- |
 | `am/is/are/was/were/has/have/had/will/can/should/did…` + verb after a subject | ✅ yes | `we have completed` |
 | A verb with `-s` or `-ed` right after the subject | ✅ yes | `the build failed`, `it works` |
-| `to` + base verb | ❌ no (infinitive, see G13) | `need to update`: the predicate is `need` |
+| `to` + base verb | ❌ no (called the infinitive, see G13) | `need to update`: the predicate is `need` (read them together for meaning; see 3.1) |
 | `-ing` without `be` before it | ❌ no (gerund or participle) | `by using a smaller VM` |
 | `-ed` after a noun, without `be/have` | ❌ no (usually an attribute) | `the PR created yesterday` |
 | The verb after `which / that / who / if / when / because` | ⚠️ belongs to that clause | `the story which we discussed` |
@@ -390,7 +395,7 @@ All of them are blocked by the approval.
 | 1 | Ken | is working on | the service account creation | ③ |
 | 2 | the research | is | about the approval process | ② |
 | 3 | Mia | has shared | the detailed information | ③ |
-| 4 | the pipeline | needs to be set up | — | ① |
+| 4 | the pipeline | needs (read with `to be set up`) | — | ① (read as one chunk) |
 | 5 | I | will share | it | ③ |
 | 6 | all (of them) | are | blocked | ② |
 
@@ -484,7 +489,7 @@ That's all for my part.
 2. Frame `I think`; subject head `the list`, verb `is`
 3. Subject head `the pipeline`, verb `failed` (`we set up last week` describes the pipeline)
 4. Clause 1: `Emma` + `is checking`; clause 2: `she` + `will update`
-5. Clause 1: `the main reason` + `is`; clause 2: `we` + `need to upgrade`
+5. Clause 1: `the main reason` + `is`; clause 2: `we` + `need` (read `need to upgrade` as one chunk)
 
 **B.** 1 ① 2 ④ 3 ② 4 ③ 5 ⑤
 

@@ -16,7 +16,7 @@ I wonder if we can try the GitHub Actions runner, which can run the macOS image.
 Is there anyone who wants to bring up a topic?
 ```
 
-`which can run the macOS image` describes the runner; `who wants to bring up a topic` describes anyone. A clause **after a noun that describes that noun** is a relative clause.
+`which can run the macOS image` describes the runner; `who wants to bring up a topic` describes anyone. A clause **after a noun that describes that noun** is a relative clause. A clause is a small sentence inside a bigger one that cannot stand alone; a relative clause tells you which one or what kind, like "……的" in Chinese.
 
 **After this lesson, you can:**
 
@@ -35,13 +35,21 @@ the ticket that Ken is working on
 the person who approved the PR
 ```
 
+**How to build one: join two sentences.**
+
+```text
+This is the bug. The bug blocked the release.
+
+This is the bug that blocked the release.
+```
+
+Replace `The bug` in the second sentence with `that`, and attach it after the noun in the first sentence. Here `that` = the bug, the subject of the clause.
+
 **Pattern:** `noun + relative word (who / which / that / where) + clause`
 
 The relative word **links** and also **replaces the noun** inside the clause. So do not add `it / them / him` again.
 
-```text
-This is the bug that blocked the release.
-```
+> Term tip: grammar books call `who / which / that` **relative pronouns** and `where / when` **relative adverbs**. The noun being described (`the bug`) is the **antecedent**.
 
 ## 2. Choosing the Relative Word
 
@@ -85,12 +93,14 @@ Let's check the tickets that are still in progress.
 In software meetings `where` often refers to a **page, board, environment, or document**:
 
 ```text
-Page 9 is where we keep the checklist.
+This is the page where we keep the checklist.
 
 I was looking at the Jira board, where we have columns like Ready for QA.
 
 We need an environment where we can test it safely.
 ```
+
+> You will also hear `Page 9 is where we keep the checklist.` Here `where` has no noun before it, so strictly it is a noun clause ("the place where"); see [G18](18-noun-clauses.md). The meaning is just as easy to follow.
 
 ### 2.4 whose and when 🟢
 
@@ -113,6 +123,10 @@ the tool (that) we need
 
 Is this the version (that) you tested?
 ```
+
+**How to tell if it is the object:** look at who does the action in the clause. In `the PR (that) I mentioned`, `I` does the action and `that` is the thing mentioned (object), so it can be dropped. In `anyone who has concerns`, `who` itself does the action `has` (subject), so it cannot be dropped.
+
+If the verb in the clause takes a preposition, the preposition stays at the end: `the ticket (that) I'm working on`.
 
 **Reading tip:** "**noun + noun/pronoun + verb**" in a row, such as `the PR I mentioned` or `the issue Ken found`, means `that` has been dropped.
 
@@ -303,7 +317,7 @@ Let's go to the page where we keep the release notes.
 
 1. Is there anyone ___ can help with the iOS build?
 2. This is the document ___ we wrote last week.
-3. The Jira board is ___ we track all the tasks.
+3. The Jira board is the place ___ we track all the tasks.
 4. The pipeline failed, ___ means we need to rerun it.
 5. Mia, ___ is our designer, will join the review.
 

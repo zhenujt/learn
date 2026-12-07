@@ -10,6 +10,15 @@
 
 The subjunctive, inversion, and absolute constructions are big topics in school exams, but they almost never appear in 25 real meetings. This lesson does one thing: **it tells you what you can skip and what you should recognize.**
 
+> **This lesson is recognize-only.** You don't need to memorize the rules, be able to say these structures, or spend extra time on them. On your first pass, read only the table below and Section 1; come back to the other sections when you meet these structures in a document or email.
+
+The terms in one sentence each (no need to remember the names):
+
+- **Cleft sentence:** pulls out the key point of a sentence, e.g. `What we need is time.`
+- **Subjunctive:** special verb forms for things contrary to fact, or for suggestions and wishes, e.g. `I wish we had more time.` (We don't.)
+- **Inversion:** the auxiliary moves before the subject, so a statement looks like a question, e.g. `Should you have any questions, …` (= If you have any questions).
+- **Absolute construction:** an opening phrase with its own subject, e.g. `All tests having passed, …`; mostly in writing.
+
 | Grammar point | Meeting frequency | Tag | Advice |
 | --- | --- | --- | --- |
 | Cleft `It is…that…`, `What we need is…` | 1.4 + 0.6 | 🟢 | recognize; you can use `What we need is…` |
@@ -107,11 +116,9 @@ In speech, just say: `All the tests passed, so we merged the PR.` Don't write `A
 
 ## 5. Written Ellipsis, Substitution, and Parallelism ⚪
 
-Spoken ellipsis (`Sounds good.`, `Any questions?`) is covered in [G23](23-spoken-grammar.md) and is 🔴. This section is about **written** ellipsis and parallelism, which you need for documents and emails.
+Spoken ellipsis (`Sounds good.`, `Any questions?`), substitution (`I think so.`), and written ellipsis (`Ken will review the backend, and Mia the frontend.`) are all covered in [G23 Section 3](23-spoken-grammar.md), so they are not repeated here. This section adds only **parallelism**, which you need for documents and emails.
 
 ```text
-Ken will review the backend, and Mia the frontend.
-
 We need to fix the bug, update the docs, and notify the users.
 ```
 

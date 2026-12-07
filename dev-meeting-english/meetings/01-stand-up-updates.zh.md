@@ -59,7 +59,7 @@ Yesterday I finished the login API. Today I'm working on the unit tests. No bloc
 | ① 完成了什么 | `Yesterday I finished / fixed / merged + 事情.` 或 `I've completed + 事情.` | 一般过去时 / 现在完成时 |
 | ② 正在做什么 | `Today I'm working on + 事情.` / `I'm still + -ing…` | 现在进行时 |
 | ③ 下一步 | `Next, I will + 动词…` / `After that, I'm going to…` | `will` / `be going to` |
-| ④ 阻塞 | `No blockers.` 或 `I'm blocked by + 原因.` | `be blocked by`（被动） |
+| ④ 阻塞 | `No blockers.` 或 `I'm blocked by + 原因.` | `be blocked by`（被动：被……卡住） |
 | ⑤ 收尾 | `That's all from my side.` / `That's it for me.` | 固定说法 |
 
 没有内容的步骤直接跳过。真实会议里，没有人会机械地把五步全部说一遍。
@@ -267,6 +267,42 @@ Mia：好，谢谢大家，今天就到这里。
 | `Same as yesterday?` | 问你是不是没有变化 | `Yes, I'm still working on…` |
 | `X is working on…` / `X has completed…` | Scrum Master 在替别人读进度 | 抓住"谁 + 做什么 + 状态" |
 | `That's all for today.` | 会议结束 | `Thank you. Bye.` |
+
+### 5.1 听问题，一句话回答
+
+站会上别人问你的，大多是下面这几种问题。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。回答换成你自己的情况。
+
+```text
+Ken: Alex, any updates from your side?
+Ken：Alex，你这边有什么更新吗？
+
+Alex: Yes. Today I'm working on the unit tests.
+Alex：有。今天我在写单元测试。
+
+Mia: Any blockers?
+Mia：有阻塞吗？
+
+Alex: No blockers for now.
+Alex：目前没有阻塞。
+
+Ken: Is the PR merged?
+Ken：PR 合并了吗？
+
+Alex: Not yet. It's still in review.
+Alex：还没有，还在评审中。
+
+Mia: When can you finish it?
+Mia：你什么时候能做完？
+
+Alex: I think I can finish it by tomorrow.
+Alex：我想明天之前能做完。
+
+Ken: Same as yesterday?
+Ken：和昨天一样？
+
+Alex: Yes, I'm still working on the login page.
+Alex：对，我还在做登录页面。
+```
 
 ## 6. 字幕里怎么认
 

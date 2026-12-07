@@ -122,7 +122,7 @@ And the exception statuses:
 
 > `Sure. For + my module, + overall status.` → `For + story A, + status + next step.` → `For + story B, + status.` → `That's all for + module.`
 
-The difference from a stand-up: a stand-up is organized by person (I did, I'm doing); a sprint sync is organized by story (where is this story now). That is why the sprint sync uses more third person and passive voice: `It has been merged.`, `It was moved to QA.`
+The difference from a stand-up: a stand-up is organized by person (I did, I'm doing); a sprint sync is organized by story (where is this story now). That is why the sprint sync uses more third person and passive voice: `It has been merged.`, `It was moved to QA.` The passive is `be + past participle`. The subject is the task, not the person who did the work: `It was moved to QA.` means someone moved it, and who did it is not important.
 
 ## 4. Sentences by Function
 
@@ -205,7 +205,7 @@ That's all for the web part. Let's move to the native part.
 
 Ken, do you want to add anything here?
 
-If no further comments, Mia, you can go ahead.
+If there are no further comments, Mia, you can go ahead.
 
 Okay, that's all for the scrum updates. Let's move to the post-scrum discussion.
 ```
@@ -266,6 +266,32 @@ Grace: Great. That's all for the scrum updates. Let's move to the post-scrum dis
 | `Can we close this one?` | Can the ticket be closed? | `Yes, it's done.` or `Not yet, …` |
 | `This one will be carried over.` | It won't finish this sprint | Check whether it's yours |
 | `Let's move to the post-scrum discussion.` | Part ③ begins | Raise your topic now |
+
+### 6.1 Hear a Question, Answer in One Sentence
+
+Most follow-up questions in a sprint sync are about status. Cover Alex's answers, listen to (or read) only the question, answer in one sentence, then compare. Change the answer to fit your own stories.
+
+```text
+Grace: Alex, can you give an update for the native part?
+
+Alex: Sure. Most of the stories are in dev.
+
+Ken: Is the token story ready for QA?
+
+Alex: Yes, it's ready for QA.
+
+Grace: Can we close this one?
+
+Alex: Not yet. The PR is still in review.
+
+Ken: Will it be done in this sprint?
+
+Alex: I think so. It's on track.
+
+Grace: Who is working on the CI story?
+
+Alex: I'm working on it.
+```
 
 ## 7. Reading the Subtitles
 
@@ -342,7 +368,7 @@ a. paused b. in code review c. moved to the next sprint d. being developed e. no
 2. What about the browser story?
 3. The subtitle has two grammar errors. What are the standard forms?
 
-**C. Give the update in English (when called)**
+**C. Give the update with sprint status words (when called)**
 
 1. Sure. For the platform part, most stories are being developed.
 2. The documentation story is finished, and the pipeline story is in code review.

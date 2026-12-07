@@ -10,6 +10,15 @@
 
 虚拟语气、倒装、独立主格是高中考试的重点，但在 25 场真实会议里，它们几乎没有出现。这一课只做一件事：**告诉你哪些可以跳过，哪些要能认出来。**
 
+> **这一课只要求"认得"**：不用背规则，不用做到会说，也不用为它花额外时间。第一遍学习只读下面的总表和第 1 节就够了，其余各节等在文档或邮件里碰到时再回来查。
+
+先用一句话认识这些名词（不用记名字）：
+
+- **强调句**：把一句话里的重点单独拎出来说，例如 `What we need is time.`（我们需要的是时间。）
+- **虚拟语气**：说"和事实相反"或"建议、希望"时的特殊动词形式，例如 `I wish we had more time.`（实际上没有。）
+- **倒装**：把助动词提到主语前面，看起来像问句，其实是陈述句，例如 `Should you have any questions, …`（= If you have any questions）。
+- **独立主格**：句首一个带着自己主语的短语，例如 `All tests having passed, …`（所有测试都通过了，……），多见于书面语。
+
 先看总表：
 
 | 语法点 | 会议频率 | 标签 | 建议 |
@@ -123,12 +132,9 @@ With all tests passing, we can merge the PR.
 
 ## 5. 书面省略、替代与平行结构 ⚪
 
-口语省略（`Sounds good.`、`Any questions?`）在 [G23](23-spoken-grammar.zh.md) 讲过，是 🔴 必学。这里是**书面**的省略和平行结构，写文档、写邮件时才需要。
+口语省略（`Sounds good.`、`Any questions?`）、替代（`I think so.`）和书面省略（`Ken will review the backend, and Mia the frontend.`）都已在 [G23 第 3 节](23-spoken-grammar.zh.md) 讲过，这里不再重复。本节只补充**平行结构**，写文档、写邮件时才需要。
 
 ```text
-Ken will review the backend, and Mia the frontend.
-Ken 评审后端，Mia 评审前端。（省略重复的 will review）
-
 We need to fix the bug, update the docs, and notify the users.
 我们需要修复 Bug、更新文档并通知用户。（平行结构：三个动词原形）
 ```

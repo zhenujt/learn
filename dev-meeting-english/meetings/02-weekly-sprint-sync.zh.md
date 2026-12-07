@@ -126,7 +126,7 @@ We added two new items to the backlog today.
 
 > `Sure. For + 我的模块, + 整体状态.` → `For + Story A, + 状态 + 下一步.` → `For + Story B, + 状态.` → `That's all for + 模块.`
 
-和站会的区别：站会按"人"说（我昨天、我今天），周会按"Story"说（这个 Story 到哪了）。所以周会里第三人称和被动语态更多：`It has been merged.`、`It was moved to QA.`
+和站会的区别：站会按"人"说（我昨天、我今天），周会按"Story"说（这个 Story 到哪了）。所以周会里第三人称和被动语态更多：`It has been merged.`、`It was moved to QA.` 被动语态就是 `be + 过去分词`，主语是"事情"而不是做事的人，意思是"事情被做了"：`It was moved to QA.` = 它被移到了 QA（谁移的不重要）。
 
 ## 4. 按功能分组的句子
 
@@ -237,7 +237,7 @@ Web 部分就这些，我们接着看 Native 部分。
 Ken, do you want to add anything here?
 Ken，这里你要补充什么吗？
 
-If no further comments, Mia, you can go ahead.
+If there are no further comments, Mia, you can go ahead.
 如果没有其他意见，Mia，你来吧。
 
 Okay, that's all for the scrum updates. Let's move to the post-scrum discussion.
@@ -319,6 +319,42 @@ Grace：好，Scrum 更新就到这里，我们进入会后讨论环节。
 | `Can we close this one?` | 问能不能把工单关掉 | `Yes, it's done.` 或 `Not yet, …` |
 | `This one will be carried over.` | 这个 Story 本 Sprint 做不完 | 留意是不是你的 |
 | `Let's move to the post-scrum discussion.` | 第 ③ 段开始，可以提话题了 | 有问题这时候提 |
+
+### 6.1 听问题，一句话回答
+
+周会上别人追问你的，大多是"状态"问题。先遮住 Alex 的回答，只听（或只看）问题，用一句话回答，再对照。回答换成你自己的 Story。
+
+```text
+Grace: Alex, can you give an update for the native part?
+Grace：Alex，你更新一下 Native 部分？
+
+Alex: Sure. Most of the stories are in dev.
+Alex：好的。大部分 Story 都在开发中。
+
+Ken: Is the token story ready for QA?
+Ken：Token 那个 Story 可以提测了吗？
+
+Alex: Yes, it's ready for QA.
+Alex：是的，可以提测了。
+
+Grace: Can we close this one?
+Grace：这个可以关掉了吗？
+
+Alex: Not yet. The PR is still in review.
+Alex：还不行，PR 还在评审中。
+
+Ken: Will it be done in this sprint?
+Ken：这个 Sprint 能做完吗？
+
+Alex: I think so. It's on track.
+Alex：我觉得可以，在按计划推进。
+
+Grace: Who is working on the CI story?
+Grace：CI 那个 Story 谁在做？
+
+Alex: I'm working on it.
+Alex：我在做。
+```
 
 ## 7. 字幕里怎么认
 

@@ -191,6 +191,8 @@ The one highlight is about, let me see, the browser version support.
 
 **Pattern:** `Let me/us know + if clause / noun / wh-clause`
 
+> A **clause** is a small sentence inside a bigger sentence; it has its own subject and verb. For example, `if you have any questions` and `what you think`. See [G18](18-noun-clauses.md) and [G20](20-adverbial-clauses.md); for now, learn the whole sentences.
+
 ```text
 Let me know if you have any questions.
 
@@ -310,6 +312,20 @@ Chinese colleagues often soften requests with `Maybe you can …`. It sounds nat
 | `Let me check and get back to you.` | I'll confirm and reply |
 | `Sorry, I can't today. Can I do it tomorrow?` | declining politely |
 
+### 5.6 Asking Permission and Asking People to Repeat 🔴
+
+To ask whether you may do something, use `Can I …?` / `Could I …?`; see [G11](11-modal-verbs.md). When you did not catch something or the subtitles are unclear, use a polite request too:
+
+```text
+Can I ask a quick question?
+
+Sorry, could you say that again?
+
+Could you speak a bit more slowly, please?
+```
+
+For more ways to check and clarify, see [Meeting scenario: Questions and Clarifying](../meetings/04-questions-and-clarifying.md).
+
 ## 6. Exclamations: What a …! / How …! ⚪
 
 > Almost never used in meetings. Read it once, or skip it.
@@ -347,7 +363,7 @@ These sentences come from real meeting subtitles. Recognition errors are fixed a
 ```text
 Okay, hello everyone. Is my screen visible?
 
-Since everyone has joined, let's get it started.
+Since everyone has joined, let's get started.
 
 If there are no questions, let's move to the platform part.
 

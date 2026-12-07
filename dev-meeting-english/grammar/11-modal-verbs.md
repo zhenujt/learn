@@ -32,6 +32,8 @@ A modal is not the action itself. It sits before the verb and shows how the spea
 
 **Pattern:** `subject + modal + base verb + rest`
 
+> **Base verb** = the dictionary form, with no `-s`, `-ed`, or `-ing` and no `to` in front, such as `fix`, `check`, `be` (see [G06](06-imperatives-lets-please.md)).
+
 ```text
 We fix the bug today.
 
@@ -49,7 +51,7 @@ We might fix the bug today.
 | Rule | ✅ Right | ❌ Wrong |
 | --- | --- | --- |
 | Base verb after the modal | `He can join.` | `He can joins.` / `He can to join.` |
-| No third-person `-s` | `She should check it.` | `She shoulds check it.` |
+| No third-person `-s` (after he / she / it, normal verbs add `-s`; modals do not) | `She should check it.` | `She shoulds check it.` |
 | Negative: add `not`; question: move the modal forward | `We can't merge it.` / `Can we merge it?` | `We don't can merge it.` / `Do we can merge it?` |
 
 One more rule: **two modals cannot stand together.** Subtitles often show `may could` or `will can`; these are wrong. Use `be able to` for one of them (see section 11).
@@ -223,6 +225,16 @@ That would be really helpful.
 - `I would say …` and `I would recommend …` **soften an opinion**.
 - For `would` in hypothetical sentences (`If we had more time, we would …`), see [G21 Conditionals](21-conditionals.md).
 
+**Offering help:** to offer to do something for someone, use `Do you want me to …?` (casual) or `Would you like me to …?` (more polite). `Shall I …?` means the same; it is more British, so just recognize it.
+
+```text
+Do you want me to share my screen?
+
+Would you like me to create a ticket for it?
+
+Shall I start?
+```
+
 ## 8. may / might: Possible but Uncertain
 
 ```text
@@ -338,6 +350,19 @@ Who is supposed to update the ticket status?
 
 `be supposed to` often hints "**it should … but**". When you hear it, expect a problem.
 
+### 11.3 used to: Did in the Past, Not Anymore 🟢
+
+**Pattern:** `used to + base verb`, past only: "**it was like this before, but not now**". You hear it when teams discuss migrations or process changes.
+
+```text
+We used to deploy manually.
+
+We used to use Jenkins, but now we use Harness.
+```
+
+- Negatives and questions use `did`: `We didn't use to …`, `Did you use to …?` (after `did`, write `use to`).
+- Do not confuse it with `be used to + -ing` (be familiar with): `I'm used to working remotely.` See [G13](13-to-do-doing-done.md).
+
 ## 12. How Sure Is the Speaker?
 
 | Certainty | Positive | Negative |
@@ -360,7 +385,7 @@ This is not frequent in meetings (mainly in retrospectives and incident reviews)
 
 **Why we need it:** a modal has no past form of its own meaning. To guess about or regret **something that already happened**, add `have + past participle`.
 
-**Pattern:** `modal + have + past participle` (in speech `should have` sounds like `should've`; captions may wrongly show `should of`)
+**Pattern:** `modal + have + past participle` (past participle = the verb's "third form", such as `tested`, `done`, `been`; see [G08](08-past-simple-and-present-perfect.md); in speech `should have` sounds like `should've`; captions may wrongly show `should of`)
 
 | Form | Meaning | Tone |
 | --- | --- | --- |

@@ -52,6 +52,7 @@
 
 - [P01 字幕精读 12 练](practice/01-subtitle-reading-drills.zh.md)
 - [P02 阶段测验](practice/02-checkpoint-tests.zh.md)
+- [P03 听力练习：十组短信息任务](practice/03-listening-lab.zh.md)（配双声音音频，第 2–12 周使用）
 
 ### 基础词汇补充
 
@@ -79,7 +80,7 @@
 | --- | --- | --- |
 | `01-foundations`、`02-intermediate`、`03-advanced`（18 课语法） | 已合并，存档 | [语法 G01–G24](grammar/README.zh.md) |
 | `english-grammar/英语语法全解.md`（45 章） | 已合并，存档；仍可当大字典查 | [语法 G01–G24](grammar/README.zh.md) |
-| `adult-software-english-course` | 已合并，存档 | 语法部分 → [语法目录](grammar/README.zh.md)；单元 13–19 → [会议场景](meetings/README.zh.md) |
+| `adult-software-english-course` | 已合并，存档；听力训练室已移入主线 | 语法部分 → [语法目录](grammar/README.zh.md)；单元 13–19 → [会议场景](meetings/README.zh.md)；听力 → [P03](practice/03-listening-lab.zh.md) |
 | `new-concept-adult-english`、`new-concept-adult-english-348` | 存档；通用生活英语，和会议目标重叠少 | 需要补生活英语时再看 |
 | `zero-to-work-english/00-学习方法` | 已合并 | [学习计划](00-study-plan.zh.md) |
 | `zero-to-work-english/02-生存英语A1`、`03-日常沟通A2` | 存档 | 生活话题，不是本教材重点 |

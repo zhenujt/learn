@@ -20,6 +20,10 @@ Work through each snippet in the same five steps:
 
 Do it yourself first, then open "Answers". Your rewrite does not have to match exactly; it only has to be correct and keep the meaning.
 
+**Beginners: start with ①, ④, and ⑤.** Finding the skeleton, understanding the meaning, and learning one sentence to say is the first goal. Come back to ② and ③ after more grammar lessons.
+
+**Difficulty:** ★ easy (short lines) · ★★ medium · ★★★ hard (long paragraphs). ☆ is a half star: ★☆ is between ★ and ★★, and ★★☆ is between ★★ and ★★★.
+
 **ASR tip:** an everyday word that makes no sense in the sentence (`face`, `conference`, `brands`, `relief`) is probably a misheard technical word.
 
 ---
@@ -76,6 +80,7 @@ Okay, let's get started. Can everyone see my screen?
 **② Grammar:**
 
 - `do you have any update or?`: a `do` question; the final `or?` is short for `or not?` → [G05](../grammar/05-questions-and-negatives.md)
+- `any update` → `any updates`: when asking "are there any?", countable nouns are usually plural → [G02](../grammar/02-nouns-articles-quantifiers.md)
 - `Nothing from my side.`, `Just one.`: fragments → [G23](../grammar/23-spoken-grammar.md)
 - `ready for review`: `for` + purpose → [G16](../grammar/16-prepositions.md)
 - `go ahead`: phrasal verb, "please continue / your turn" → [G14](../grammar/14-phrasal-verbs-and-collocations.md)
@@ -149,7 +154,7 @@ I merged the fix into the main branch yesterday, so the build is green now.
 **② Grammar:**
 
 - `gonna` = `going to`: a planned future → [G09](../grammar/09-future-will-going-to.md)
-- `going to be remapping`: future continuous, "will be in the middle of doing" → [G10](../grammar/10-other-tenses.md)
+- `going to be remapping`: future continuous (`be going to be + -ing`, like `will be + -ing`), "will be in the middle of doing" → [G09](../grammar/09-future-will-going-to.md)
 - repeated `the, the`, `as a, as a`: merge them → [G23](../grammar/23-spoken-grammar.md)
 - `can you see…?`: a modal question → [G11](../grammar/11-modal-verbs.md)
 
@@ -368,7 +373,8 @@ I'm not sure if we've decided how to handle the old API. Have we reached a concl
 
 **② Grammar:**
 
-- ASR errors: `Sigma → Figma`, `conference → Confluence`, `back from POC → back from PTO` (back from leave), `current space → current sprint` (the speaker corrects herself) → [G23](../grammar/23-spoken-grammar.md)
+- ASR errors: `Sigma → Figma`, `conference → Confluence`, `back from POC → back from PTO` (back from leave) → [G23](../grammar/23-spoken-grammar.md)
+- `a current space, current sprint`: not an ASR error but a self-correction; the second version, `current sprint`, is the one she means → [G23](../grammar/23-spoken-grammar.md)
 - `For Figma token sync, …`: topic marker → [G16](../grammar/16-prepositions.md)
 - `the comments we got last week`: relative clause without `that` → [G19](../grammar/19-relative-clauses.md)
 - `when Lily is back tomorrow`: present tense for the future in a time clause → [G20](../grammar/20-adverbial-clauses.md)
@@ -416,20 +422,20 @@ Based on your feedback, we added a new backlog item and put it into the current 
 **② Grammar:**
 
 - The first sentence **reads the story title aloud**: `provide browser-enabled Harness container for web test suite`, so the grammar looks strange. Treat the title as one noun.
-- ASR errors: `subtests → subtasks`, `this brand → this sprint`, `Browder → browser`, `conference → Confluence` → [G23](../grammar/23-spoken-grammar.md)
+- ASR errors: `subtests → subtasks`, `this brand → this sprint` (it sounds closer to `branch`, but in a sprint sync `sprint` is more likely; both readings make sense), `Browder → browser`, `conference → Confluence` → [G23](../grammar/23-spoken-grammar.md)
 - `currently we already completed`: use the present perfect `we have completed` → [G08](../grammar/08-past-simple-and-present-perfect.md)
 - `the solution last week we checked with Leo`: word order; should be `the solution (that) we checked with Leo last week` → [G19](../grammar/19-relative-clauses.md)
 - `to build up … test lanes`: infinitive of purpose → [G13](../grammar/13-to-do-doing-done.md)
 - `are all completed`: passive / completed state → [G12](../grammar/12-passive-voice.md)
-- `I saw Ken just shared…`: reporting → [G22](../grammar/22-reported-speech.md)
-- `operation system → operating system`; `instead of image → instead of an image` → [G02](../grammar/02-nouns-articles-quantifiers.md)
+- `I saw Ken just shared…`: a noun (object) clause after `saw` with `that` left out; `Ken just shared…` is what she saw → [G18](../grammar/18-noun-clauses.md)
+- `operation system → operating system`; `instead of image → instead of an image`; `our developer` → `our developers` (more than one person) → [G02](../grammar/02-nouns-articles-quantifiers.md)
 
 **③ Rewrite:**
 
 ```text
 The next story is about providing a browser-enabled Harness container for the web test suite.
 
-We've completed two subtasks, based on the solution we agreed with Leo last week.
+We've completed two subtasks, based on the solution we agreed on with Leo last week.
 
 We're using the browser-enabled solution instead of a custom image.
 
