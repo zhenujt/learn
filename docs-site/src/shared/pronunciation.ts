@@ -4,6 +4,8 @@ export type SpeechSource = "recording" | "youdao" | "device";
 export class PronunciationPlayer {
   private request = 0;
   private cancelPlayback?: () => void;
+  private element?: HTMLAudioElement;
+  private speechUnlocked = false;
 
   /**
    * Removes bracket symbols without changing contractions or numeric punctuation.
@@ -24,6 +26,16 @@ export class PronunciationPlayer {
     return `https://dict.youdao.com/dictvoice?${params}`;
   }
 
+  /**
+   * Youdao's unsigned endpoint only has audio for dictionary words and short phrases;
+   * whole sentences return an error, so they go straight to device speech.
+   * @param text Normalized text to pronounce.
+   * @returns Whether Youdao is likely to have audio for the text.
+   */
+  public static inDictionary(text: string): boolean {
+    return text.split(" ").length <= 3 && !/[.!?](\s|$)/.test(text);
+  }
+
   /** Stops the current request, including pending fallback playback. */
   public stop(): void {
     this.request += 1;
@@ -32,7 +44,7 @@ export class PronunciationPlayer {
   }
 
   /**
-   * Plays an existing recording first, then Youdao, then device speech.
+   * Plays an existing recording first, then Youdao for words and short phrases, then device speech.
    * @param text Word or sentence to pronounce.
    * @param options Optional recording, language, and source feedback.
    * @returns Resolves when playback ends or is cancelled; rejects if all sources fail.
@@ -48,9 +60,10 @@ export class PronunciationPlayer {
     if (!normalized) throw new Error("没有可朗读的文本");
     document.querySelectorAll("audio, video").forEach((element) => (element as HTMLMediaElement).pause());
     window.speechSynthesis?.cancel();
+    this.unlockSpeech();
     const sources: { url: string; source: SpeechSource }[] = [];
     if (options.recording) sources.push({ url: options.recording, source: "recording" });
-    if (!options.language || options.language.startsWith("en")) {
+    if ((!options.language || options.language.startsWith("en")) && PronunciationPlayer.inDictionary(normalized)) {
       sources.push({ url: PronunciationPlayer.url(normalized), source: "youdao" });
     }
     for (const source of sources) {
@@ -68,9 +81,25 @@ export class PronunciationPlayer {
     await this.device(normalized, options.language ?? "en-US");
   }
 
+  /**
+   * iOS Safari only lets a page start speech during a tap. Speaking a silent utterance
+   * during the first tap keeps device speech available as a later fallback.
+   */
+  private unlockSpeech(): void {
+    if (this.speechUnlocked || !window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return;
+    const silent = new SpeechSynthesisUtterance(" ");
+    silent.volume = 0;
+    window.speechSynthesis.speak(silent);
+    this.speechUnlocked = true;
+  }
+
   private audio(url: string): Promise<void> {
     return new Promise((resolve, reject) => {
-      const audio = new Audio(url);
+      // One element is reused: iOS keeps playback permission on an element after a tap,
+      // so the Youdao fallback can still play once a recording has failed.
+      this.element ??= new Audio();
+      const audio = this.element;
+      audio.src = url;
       let settled = false;
       const finish = (error?: Error) => {
         if (settled) return;

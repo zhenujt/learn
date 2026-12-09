@@ -1332,7 +1332,11 @@ function MarkdownContent({
                   }, [])
                 : [];
               if (examples.length * 2 !== lines.length) {
-                return <code className={className} {...props}>{!className || className === "language-text" ? <SpokenText text={value} /> : children}</code>;
+                const recording = (english: string) => {
+                  const example = audioPlaylist?.examples.find((candidate) => candidate.english === english);
+                  return example && `${import.meta.env.BASE_URL}${example.englishAudio["jenny-us"]}`;
+                };
+                return <code className={className} {...props}>{!className || className === "language-text" ? <SpokenText text={value} recording={recording} /> : children}</code>;
               }
               return (
                 <span className="bilingual-example-list">
