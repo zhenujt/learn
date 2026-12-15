@@ -410,7 +410,8 @@ class DocumentAudioGenerator:
     @staticmethod
     def _concatenate(segment_paths: list[Path], output_path: Path) -> None:
         if not shutil.which("ffmpeg"):
-            raise RuntimeError("ffmpeg is required to combine document audio.")
+            DocumentAudioGenerator._join_frames(segment_paths, output_path)
+            return
         list_path = CACHE_DIRECTORY / "concat.txt"
         list_path.write_text(
             "".join(f"file '{path.as_posix()}'\n" for path in segment_paths),
@@ -438,13 +439,38 @@ class DocumentAudioGenerator:
         temporary_path.replace(output_path)
 
 
+    @staticmethod
+    def _join_frames(segment_paths: list[Path], output_path: Path) -> None:
+        """Joins raw constant-bitrate MP3 segments without ffmpeg.
+
+        Edge speech segments are bare MPEG frames in one format, so the frames can
+        be appended directly; a leading ID3 tag is removed from each segment.
+        """
+        temporary_path = output_path.with_suffix(".tmp.mp3")
+        with temporary_path.open("wb") as output:
+            for path in segment_paths:
+                data = path.read_bytes()
+                if data[:3] == b"ID3":
+                    size = (data[6] << 21) | (data[7] << 14) | (data[8] << 7) | data[9]
+                    data = data[10 + size:]
+                if len(data) < 4 or data[0] != 0xFF or data[1] & 0xE0 != 0xE0:
+                    temporary_path.unlink(missing_ok=True)
+                    raise RuntimeError(f"Not an MP3 frame stream: {path}")
+                output.write(data)
+        temporary_path.replace(output_path)
+
+
 class MarkdownDocumentFinder:
     def find_all(self) -> list[Path]:
         return sorted(
             path
             for path in REPOSITORY_DIRECTORY.rglob("*.md")
-            if not any(part in IGNORED_DIRECTORIES for part in path.parts)
+            if not any(part in IGNORED_DIRECTORIES for part in path.relative_to(REPOSITORY_DIRECTORY).parts)
+            # The site does not publish files in hidden directories such as .github.
+            and not any(part.startswith(".") for part in path.relative_to(REPOSITORY_DIRECTORY).parts)
             and (path.name.endswith(".zh.md") or not path.with_name(f"{path.stem}.zh.md").exists())
+            # Listening labs embed their own per-lab players, so the site never shows document audio there.
+            and "<!-- listening-audio:start -->" not in path.read_text(encoding="utf-8")
         )
 
     def resolve(self, value: str) -> Path:

@@ -1807,9 +1807,6 @@ button {
 .document-audio-playlist audio {
   width: 100%;
 }
-.document-audio.is-pending {
-  border-style: dashed;
-}
 .markdown-body h2 {
   margin: 54px 0 18px;
   padding-top: 8px;

@@ -1234,9 +1234,21 @@ function MarkdownContent({
 
   useEffect(() => () => pronunciation.stop(), [documentPath]);
 
+  const showDocumentAudio = !content.includes("<!-- listening-audio:start -->");
+  // The player normally sits under the title; documents without one show it first.
+  const hasTitle = /^#\s/m.test(content);
+
   return (
     <>
       <article className="markdown-body" ref={articleRef} key={`${documentPath}:${annotationKey}`}>
+        {showDocumentAudio && !hasTitle && (
+          <DocumentAudioPlayer
+            title={documentTitle}
+            documentPath={documentPath}
+            audioPath={audioPath}
+            audioPlaylistPath={audioPlaylistPath}
+          />
+        )}
         <ReactMarkdown
           rehypePlugins={[rehypeRaw, rehypePronunciation]}
           remarkPlugins={[remarkGfm]}
@@ -1250,7 +1262,7 @@ function MarkdownContent({
             h1: ({ children }) => (
               <>
                 <h1 id={slugify(String(children))}>{children}</h1>
-                {!content.includes("<!-- listening-audio:start -->") && (
+                {showDocumentAudio && (
                   <DocumentAudioPlayer
                     title={documentTitle}
                     documentPath={documentPath}
@@ -1382,6 +1394,8 @@ function DocumentAudioPlayer({
   audioPath?: string;
   audioPlaylistPath?: string;
 }) {
+  // Documents without bilingual examples never get audio, so no player is shown.
+  if (!audioPath && !audioPlaylistPath) return null;
   if (!audioPath && audioPlaylistPath) {
     return (
       <DocumentAudioPlaylistPlayer
@@ -1395,7 +1409,7 @@ function DocumentAudioPlayer({
     <LegacyDocumentAudioPlayer
       title={title}
       documentPath={documentPath}
-      audioPath={audioPath}
+      audioPath={audioPath!}
       voiceLabel={audioPlaylistPath ? "Jenny 慢速英文" : "Michelle 慢速英文"}
     />
   );
@@ -1409,7 +1423,7 @@ function LegacyDocumentAudioPlayer({
 }: {
   title: string;
   documentPath: string;
-  audioPath?: string;
+  audioPath: string;
   voiceLabel: string;
 }) {
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -1454,7 +1468,7 @@ function LegacyDocumentAudioPlayer({
   }, [audioPath, progressKey]);
 
   return (
-    <section className={`document-audio ${audioPath ? "is-ready" : "is-pending"}`} aria-label="Document audio">
+    <section className="document-audio is-ready" aria-label="Document audio">
       <div className="document-audio-heading">
         <Volume2 size={18} />
         <div>
@@ -1462,23 +1476,19 @@ function LegacyDocumentAudioPlayer({
           <span>中文 1 遍 · {voiceLabel} 3 遍</span>
         </div>
       </div>
-      {audioPath ? (
-        <audio
-          ref={audioRef}
-          controls
-          preload="metadata"
-          src={`${import.meta.env.BASE_URL}${audioPath}`}
-          aria-label={`${title} 例句音频`}
-          onPlay={() => pronunciation.stop()}
-          onTimeUpdate={() => {
-            if (Date.now() - lastSavedAtRef.current >= 1000) saveCurrentPosition();
-          }}
-          onPause={saveCurrentPosition}
-          onEnded={() => audioProgress.clearPosition(progressKey)}
-        />
-      ) : (
-        <span className="audio-pending">该文档的音频正在准备中</span>
-      )}
+      <audio
+        ref={audioRef}
+        controls
+        preload="metadata"
+        src={`${import.meta.env.BASE_URL}${audioPath}`}
+        aria-label={`${title} 例句音频`}
+        onPlay={() => pronunciation.stop()}
+        onTimeUpdate={() => {
+          if (Date.now() - lastSavedAtRef.current >= 1000) saveCurrentPosition();
+        }}
+        onPause={saveCurrentPosition}
+        onEnded={() => audioProgress.clearPosition(progressKey)}
+      />
     </section>
   );
 }
