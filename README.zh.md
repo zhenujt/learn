@@ -8,7 +8,7 @@
 
 面向在中国工作、需要参加英文站会和周会（有字幕）的软件工程师。语法从小学到高中按知识点合并成 24 课，每个知识点都按你们真实会议的使用频率标注「必学 / 常用 / 认得即可 / 用不到」，再配 7 个会议场景、字幕精读和阶段测验。
 
-1. [学习计划：16 周，每天 40 分钟](dev-meeting-english/00-study-plan.zh.md)
+1. [学习计划：16 周，每天 50 分钟](dev-meeting-english/00-study-plan.zh.md)
 2. [怎么读会议字幕](dev-meeting-english/01-how-to-read-subtitles.zh.md)
 3. [语法目录（G01–G24）](dev-meeting-english/grammar/README.zh.md)
 4. [会议场景（M01–M07）](dev-meeting-english/meetings/README.zh.md)

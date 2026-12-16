@@ -3,7 +3,7 @@
 
 > **Type: listening practice** | Use with the [16-week study plan](../00-study-plan.md) | 10–15 minutes per lab
 >
-> [中文版](03-listening-lab.zh.md) · [Previous: P02 Checkpoint Tests](02-checkpoint-tests.md) · [Pronunciation basics](../../zero-to-work-english/01-发音入门/README.md) · [Course home](../README.md)
+> [中文版](03-listening-lab.zh.md) · [Previous: P02 Checkpoint Tests](02-checkpoint-tests.md) · [Next: P04 Weekly Grammar Papers](04-weekly-grammar-papers.md) · [Pronunciation basics](../../zero-to-work-english/01-发音入门/README.md) · [Course home](../README.md)
 
 ## Audio setup and boundaries
 

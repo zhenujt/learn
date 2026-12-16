@@ -53,6 +53,7 @@ Subtitles from 25 real meetings (about 80,000 words; stand-ups, scrum sync-ups, 
 - [P01 Subtitle Reading Drills](practice/01-subtitle-reading-drills.md)
 - [P02 Checkpoint Tests](practice/02-checkpoint-tests.md)
 - [P03 Listening Lab: Ten Short Information Tasks](practice/03-listening-lab.md) (two-voice audio, weeks 2–12)
+- [P04 Weekly Grammar Papers](practice/04-weekly-grammar-papers.md) (one paper for each of weeks 1–13: correct, build, translate, and answer aloud)
 
 ### Vocabulary Review
 

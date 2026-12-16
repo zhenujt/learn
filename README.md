@@ -8,7 +8,7 @@
 
 This course is for software engineers in China who attend English stand-ups and weekly meetings with subtitles. School grammar from primary to senior high is merged into 24 lessons by topic. Each topic is tagged by how often it appears in real meetings: must learn, common, recognize only, or not needed. Seven meeting scenarios, subtitle drills, and checkpoint tests support the grammar.
 
-1. [Study plan: 16 weeks, 40 minutes a day](dev-meeting-english/00-study-plan.md)
+1. [Study plan: 16 weeks, 50 minutes a day](dev-meeting-english/00-study-plan.md)
 2. [How to read meeting subtitles](dev-meeting-english/01-how-to-read-subtitles.md)
 3. [Grammar index (G01–G24)](dev-meeting-english/grammar/README.md)
 4. [Meeting scenarios (M01–M07)](dev-meeting-english/meetings/README.md)

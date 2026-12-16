@@ -53,6 +53,7 @@
 - [P01 字幕精读 12 练](practice/01-subtitle-reading-drills.zh.md)
 - [P02 阶段测验](practice/02-checkpoint-tests.zh.md)
 - [P03 听力练习：十组短信息任务](practice/03-listening-lab.zh.md)（配双声音音频，第 2–12 周使用）
+- [P04 每周语法练习卷](practice/04-weekly-grammar-papers.zh.md)（第 1–13 周每周一卷：改错、造句、中译英、开口回答）
 
 ### 基础词汇补充
 

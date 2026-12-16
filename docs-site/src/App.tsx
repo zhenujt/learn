@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   BookOpen,
   Check,
@@ -1238,6 +1238,141 @@ function MarkdownContent({
   // The player normally sits under the title; documents without one show it first.
   const hasTitle = /^#\s/m.test(content);
 
+  const selectDocumentRef = useRef(onSelectDocument);
+  selectDocumentRef.current = onSelectDocument;
+  // Memoized so re-renders (for example while scrolling) keep the same heading and link
+  // elements; remounting them briefly shortens the page and Safari clamps the scroll position.
+  const markdown = useMemo(() => (
+          <ReactMarkdown
+            rehypePlugins={[rehypeRaw, rehypePronunciation]}
+            remarkPlugins={[remarkGfm]}
+            components={{
+              button: ({ node, children, ...props }) => {
+                const text = node?.properties["data-pronunciation"] ?? node?.properties.dataPronunciation;
+                if (typeof text !== "string") return <button {...props}>{children}</button>;
+                const recording = audioPlaylist?.examples.find((example) => example.english.trim() === text)?.englishAudio["jenny-us"];
+                return <SpeechButton text={text} recording={recording ? `${import.meta.env.BASE_URL}${recording}` : undefined} />;
+              },
+              h1: ({ children }) => (
+                <>
+                  <h1 id={slugify(String(children))}>{children}</h1>
+                  {showDocumentAudio && (
+                    <DocumentAudioPlayer
+                      title={documentTitle}
+                      documentPath={documentPath}
+                      audioPath={audioPath}
+                      audioPlaylistPath={audioPlaylistPath}
+                    />
+                  )}
+                </>
+              ),
+              h2: ({ children }) => (
+                <h2 id={slugify(String(children))}>{children}</h2>
+              ),
+              h3: ({ children }) => (
+                <h3 id={slugify(String(children))}>{children}</h3>
+              ),
+              audio: ({ node: _node, src, ...props }) => (
+                <audio
+                  {...props}
+                  src={src?.startsWith("audio/listening/") ? `${import.meta.env.BASE_URL}${src}` : src}
+                  onPlay={(event) => {
+                    pronunciation.stop();
+                    const playingAudio = event.currentTarget;
+                    articleRef.current?.querySelectorAll("audio").forEach((audio) => {
+                      if (audio !== playingAudio) audio.pause();
+                    });
+                  }}
+                />
+              ),
+              a: ({ href, children }) => {
+                const target = documentLinks.resolve(href, documentPath);
+                if (target) {
+                  const documentBase = window.location.pathname;
+                  const documentUrl = `${documentBase}?doc=${encodeURIComponent(target.path)}${target.hash ? `#${target.hash}` : ""}`;
+                  return (
+                    <a
+                      href={documentUrl}
+                      onClick={(event) => {
+                        if (!selectDocumentRef.current || event.metaKey || event.ctrlKey || event.shiftKey) return;
+                        event.preventDefault();
+                        selectDocumentRef.current(target.path, target.hash);
+                      }}
+                    >
+                      {children}
+                    </a>
+                  );
+                }
+                return (
+                  <a
+                    href={href}
+                    target={href?.startsWith("http") ? "_blank" : undefined}
+                    rel="noreferrer"
+                    onClick={(event) => {
+                      if (!href?.startsWith("#") || event.metaKey || event.ctrlKey || event.shiftKey) return;
+                      // Safari misplaces native anchor jumps inside the scrolling document pane.
+                      const heading = document.getElementById(decodeURIComponent(href.slice(1)));
+                      if (!heading) return;
+                      event.preventDefault();
+                      heading.scrollIntoView({ block: "start" });
+                      window.history.replaceState(window.history.state, "", href);
+                    }}
+                  >
+                    {children}
+                  </a>
+                );
+              },
+              code: ({ className, children, ...props }) => {
+                const value = String(children).replace(/\n$/, "");
+                const inlineExample = !className
+                  ? audioPlaylist?.examples.find((example) => example.english === value)
+                  : undefined;
+                if (inlineExample) {
+                  return (
+                    <span className="inline-audio-example">
+                      <code {...props}>{children}</code>
+                      <SpeechButton text={inlineExample.english} recording={`${import.meta.env.BASE_URL}${inlineExample.englishAudio["jenny-us"]}`} />
+                    </span>
+                  );
+                }
+                const lines = value.split("\n").map((line) => line.trim()).filter(Boolean);
+                const examples = className === "language-text" && audioPlaylist && lines.length % 2 === 0
+                  ? lines.reduce<AudioPlaylistManifest["examples"]>((matches, english, index) => {
+                      if (index % 2 !== 0) return matches;
+                      const chinese = lines[index + 1];
+                      const example = audioPlaylist.examples.find(
+                        (candidate) => candidate.english === english && candidate.chinese === chinese,
+                      );
+                      return example ? [...matches, example] : matches;
+                    }, [])
+                  : [];
+                if (examples.length * 2 !== lines.length) {
+                  const recording = (english: string) => {
+                    const example = audioPlaylist?.examples.find((candidate) => candidate.english === english);
+                    return example && `${import.meta.env.BASE_URL}${example.englishAudio["jenny-us"]}`;
+                  };
+                  return <code className={className} {...props}>{!className || className === "language-text" ? <SpokenText text={value} recording={recording} /> : children}</code>;
+                }
+                return (
+                  <span className="bilingual-example-list">
+                    {examples.map((example) => (
+                      <span className="bilingual-example" key={`${example.english}:${example.chinese}`}>
+                        <span className="bilingual-example-copy">
+                          <strong>{example.english}</strong>
+                          <span>{example.chinese}</span>
+                        </span>
+                        <SpeechButton text={example.english} recording={`${import.meta.env.BASE_URL}${example.englishAudio["jenny-us"]}`} />
+                      </span>
+                    ))}
+                  </span>
+                );
+              },
+            }}
+          >
+            {content}
+          </ReactMarkdown>
+  ), [content, documentPath, documentTitle, audioPath, audioPlaylistPath, audioPlaylist, showDocumentAudio]);
+
   return (
     <>
       <article className="markdown-body" ref={articleRef} key={`${documentPath}:${annotationKey}`}>
@@ -1249,125 +1384,7 @@ function MarkdownContent({
             audioPlaylistPath={audioPlaylistPath}
           />
         )}
-        <ReactMarkdown
-          rehypePlugins={[rehypeRaw, rehypePronunciation]}
-          remarkPlugins={[remarkGfm]}
-          components={{
-            button: ({ node, children, ...props }) => {
-              const text = node?.properties["data-pronunciation"] ?? node?.properties.dataPronunciation;
-              if (typeof text !== "string") return <button {...props}>{children}</button>;
-              const recording = audioPlaylist?.examples.find((example) => example.english.trim() === text)?.englishAudio["jenny-us"];
-              return <SpeechButton text={text} recording={recording ? `${import.meta.env.BASE_URL}${recording}` : undefined} />;
-            },
-            h1: ({ children }) => (
-              <>
-                <h1 id={slugify(String(children))}>{children}</h1>
-                {showDocumentAudio && (
-                  <DocumentAudioPlayer
-                    title={documentTitle}
-                    documentPath={documentPath}
-                    audioPath={audioPath}
-                    audioPlaylistPath={audioPlaylistPath}
-                  />
-                )}
-              </>
-            ),
-            h2: ({ children }) => (
-              <h2 id={slugify(String(children))}>{children}</h2>
-            ),
-            h3: ({ children }) => (
-              <h3 id={slugify(String(children))}>{children}</h3>
-            ),
-            audio: ({ node: _node, src, ...props }) => (
-              <audio
-                {...props}
-                src={src?.startsWith("audio/listening/") ? `${import.meta.env.BASE_URL}${src}` : src}
-                onPlay={(event) => {
-                  pronunciation.stop();
-                  const playingAudio = event.currentTarget;
-                  articleRef.current?.querySelectorAll("audio").forEach((audio) => {
-                    if (audio !== playingAudio) audio.pause();
-                  });
-                }}
-              />
-            ),
-            a: ({ href, children }) => {
-              const target = documentLinks.resolve(href, documentPath);
-              if (target) {
-                const documentBase = window.location.pathname;
-                const documentUrl = `${documentBase}?doc=${encodeURIComponent(target.path)}${target.hash ? `#${target.hash}` : ""}`;
-                return (
-                  <a
-                    href={documentUrl}
-                    onClick={(event) => {
-                      if (!onSelectDocument || event.metaKey || event.ctrlKey || event.shiftKey) return;
-                      event.preventDefault();
-                      onSelectDocument(target.path, target.hash);
-                    }}
-                  >
-                    {children}
-                  </a>
-                );
-              }
-              return (
-                <a
-                  href={href}
-                  target={href?.startsWith("http") ? "_blank" : undefined}
-                  rel="noreferrer"
-                >
-                  {children}
-                </a>
-              );
-            },
-            code: ({ className, children, ...props }) => {
-              const value = String(children).replace(/\n$/, "");
-              const inlineExample = !className
-                ? audioPlaylist?.examples.find((example) => example.english === value)
-                : undefined;
-              if (inlineExample) {
-                return (
-                  <span className="inline-audio-example">
-                    <code {...props}>{children}</code>
-                    <SpeechButton text={inlineExample.english} recording={`${import.meta.env.BASE_URL}${inlineExample.englishAudio["jenny-us"]}`} />
-                  </span>
-                );
-              }
-              const lines = value.split("\n").map((line) => line.trim()).filter(Boolean);
-              const examples = className === "language-text" && audioPlaylist && lines.length % 2 === 0
-                ? lines.reduce<AudioPlaylistManifest["examples"]>((matches, english, index) => {
-                    if (index % 2 !== 0) return matches;
-                    const chinese = lines[index + 1];
-                    const example = audioPlaylist.examples.find(
-                      (candidate) => candidate.english === english && candidate.chinese === chinese,
-                    );
-                    return example ? [...matches, example] : matches;
-                  }, [])
-                : [];
-              if (examples.length * 2 !== lines.length) {
-                const recording = (english: string) => {
-                  const example = audioPlaylist?.examples.find((candidate) => candidate.english === english);
-                  return example && `${import.meta.env.BASE_URL}${example.englishAudio["jenny-us"]}`;
-                };
-                return <code className={className} {...props}>{!className || className === "language-text" ? <SpokenText text={value} recording={recording} /> : children}</code>;
-              }
-              return (
-                <span className="bilingual-example-list">
-                  {examples.map((example) => (
-                    <span className="bilingual-example" key={`${example.english}:${example.chinese}`}>
-                      <span className="bilingual-example-copy">
-                        <strong>{example.english}</strong>
-                        <span>{example.chinese}</span>
-                      </span>
-                      <SpeechButton text={example.english} recording={`${import.meta.env.BASE_URL}${example.englishAudio["jenny-us"]}`} />
-                    </span>
-                  ))}
-                </span>
-              );
-            },
-          }}
-        >
-          {content}
-        </ReactMarkdown>
+        {markdown}
       </article>
       {annotations && onSaveAnnotation && onDeleteAnnotation && (
         <TextAnnotations

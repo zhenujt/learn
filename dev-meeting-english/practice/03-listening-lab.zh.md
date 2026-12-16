@@ -3,7 +3,7 @@
 
 > **类型：听力练习** ｜ 配合 [16 周学习计划](../00-study-plan.zh.md) 使用 ｜ 每组 10–15 分钟
 >
-> [English version](03-listening-lab.md) · [上一篇：P02 阶段测验](02-checkpoint-tests.zh.md) · [发音入门](../../zero-to-work-english/01-发音入门/README.md) · [课程首页](../README.zh.md)
+> [English version](03-listening-lab.md) · [上一篇：P02 阶段测验](02-checkpoint-tests.zh.md) · [下一篇：P04 每周语法练习卷](04-weekly-grammar-papers.zh.md) · [发音入门](../../zero-to-work-english/01-发音入门/README.md) · [课程首页](../README.zh.md)
 
 ## 声音怎样准备
 
