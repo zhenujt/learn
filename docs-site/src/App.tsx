@@ -36,7 +36,7 @@ import {
   type TextAnnotation,
 } from "./shared/annotation-store";
 import { StudySyncClient } from "./shared/study-sync";
-import { SentenceStore, type SavedSentence } from "./shared/sentence-store";
+import { SentenceStore, type SavedSentence, type SentenceSaveResult } from "./shared/sentence-store";
 import { SentenceSyncClient } from "./shared/sentence-sync";
 import { WordStore, type SavedWord } from "./shared/word-store";
 import { WordSyncClient } from "./shared/word-sync";
@@ -816,12 +816,15 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     pattern,
     meaning,
     examples,
-  }: Pick<SavedSentence, "pattern" | "meaning" | "examples">): boolean => {
+  }: Pick<SavedSentence, "pattern" | "meaning" | "examples">): SentenceSaveResult => {
     const existing = sentenceStore.readAll().find(
       (item) => !item.deletedAt && item.pattern.trim().toLocaleLowerCase() === pattern.toLocaleLowerCase(),
     );
     // Keep the learner's own edits; only fill in fields that are still empty.
-    if (existing && (existing.meaning || !meaning) && (existing.examples || !examples)) return false;
+    const fillsMeaning = !existing?.meaning && Boolean(meaning);
+    const fillsExamples = Boolean(existing) && !existing?.examples && Boolean(examples);
+    if (!existing?.meaning && !meaning) return "needsMeaning";
+    if (existing && !fillsMeaning && !fillsExamples) return "exists";
     const now = new Date().toISOString();
     const sentences = sentenceStore.save({
       id: existing?.id ?? crypto.randomUUID(),
@@ -834,7 +837,8 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     void sentenceSync.user()
       .then((user) => user ? sentenceSync.push(sentences) : undefined)
       .catch(() => undefined);
-    return !existing;
+    if (!existing) return "added";
+    return fillsMeaning ? "updated" : "exists";
   };
 
   const deleteAnnotation = (id: string) => {
@@ -1239,7 +1243,7 @@ function MarkdownContent({
   onSaveAnnotation?: (annotation: TextAnnotation) => void;
   onDeleteAnnotation?: (id: string) => void;
   onAddWord?: (word: Pick<SavedWord, "word" | "meaning" | "example">) => Promise<void>;
-  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => boolean;
+  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => SentenceSaveResult;
   onSelectDocument?: (path: string, hash?: string) => void;
 }) {
   const articleRef = useRef<HTMLElement>(null);

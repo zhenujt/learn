@@ -1,9 +1,9 @@
-import { useEffect, useRef, useState, type RefObject } from "react";
-import { BookPlus, ListPlus, MessageSquarePlus, Trash2, X } from "lucide-react";
+import { useEffect, useRef, useState, type FormEvent, type RefObject } from "react";
+import { BookPlus, Check, ListPlus, MessageSquarePlus, Trash2, X } from "lucide-react";
 import { BasicRichTextEditor } from "./BasicRichTextEditor";
 import type { TextAnnotation } from "./shared/annotation-store";
 import { richTextToPlainText } from "./shared/rich-text";
-import { SentenceSelection, type SavedSentence } from "./shared/sentence-store";
+import { SentenceSelection, type SavedSentence, type SentenceSaveResult } from "./shared/sentence-store";
 import type { SavedWord } from "./shared/word-store";
 import { WordTranslationClient } from "./shared/word-translation";
 
@@ -26,8 +26,8 @@ interface TextAnnotationsProps {
   onSave: (annotation: TextAnnotation) => void;
   onDelete: (id: string) => void;
   onAddWord?: (word: Pick<SavedWord, "word" | "meaning" | "example">) => Promise<void>;
-  /** Saves the selection to the sentence book; resolves to false when it was already there. */
-  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => boolean;
+  /** Saves the selection to the sentence book, or reports that its Chinese meaning is still needed. */
+  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => SentenceSaveResult;
 }
 
 const contextLength = 40;
@@ -124,6 +124,7 @@ export function TextAnnotations(props: TextAnnotationsProps) {
   const [error, setError] = useState("");
   const [wordFeedback, setWordFeedback] = useState("");
   const [isAddingWord, setIsAddingWord] = useState(false);
+  const [sentenceDraft, setSentenceDraft] = useState<Pick<SavedSentence, "pattern" | "meaning" | "examples">>();
   const selectionTimerRef = useRef<number | undefined>(undefined);
   const editingAnchorRef = useRef<SelectionAnchor | undefined>(undefined);
 
@@ -248,20 +249,51 @@ export function TextAnnotations(props: TextAnnotationsProps) {
     }
   };
 
+  const showFeedback = (message: string, duration = 2600) => {
+    setWordFeedback(message);
+    window.setTimeout(() => setWordFeedback(""), duration);
+  };
+
+  const sentenceMessages: Record<Exclude<SentenceSaveResult, "needsMeaning">, string> = {
+    added: "已添加到句子本",
+    updated: "已补充到句子本",
+    exists: "已在句子本中",
+  };
+
+  const saveSentence = (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => {
+    const result = props.onAddSentence?.(sentence);
+    if (!result) return;
+    if (result === "needsMeaning") {
+      setSentenceDraft(sentence);
+      return;
+    }
+    setSentenceDraft(undefined);
+    showFeedback(`“${sentence.pattern}” ${sentenceMessages[result]}`);
+  };
+
   const addSentence = () => {
     if (!selectionAnchor || !props.onAddSentence) return;
     const anchor = selectionAnchor;
+    setSelectionAnchor(undefined);
+    window.getSelection()?.removeAllRanges();
     try {
-      const { pattern, meaning } = SentenceSelection.parse(anchor.quote, anchor.englishExample, anchor.chineseExample);
-      const example = anchor.englishExample && anchor.englishExample !== pattern ? anchor.englishExample : "";
-      const added = props.onAddSentence({ pattern, meaning, examples: example });
-      setSelectionAnchor(undefined);
-      window.getSelection()?.removeAllRanges();
-      setWordFeedback(added ? `“${pattern}” 已添加到句子本` : `“${pattern}” 已在句子本中`);
-      window.setTimeout(() => setWordFeedback(""), 2600);
+      const { pattern, meaning } = SentenceSelection.parse(anchor.quote, anchor.englishExample);
+      const examples = anchor.englishExample && anchor.englishExample !== pattern ? anchor.englishExample : "";
+      saveSentence({ pattern, meaning, examples });
     } catch (saveError) {
-      setWordFeedback(saveError instanceof Error ? saveError.message : "无法添加到句子本");
-      window.setTimeout(() => setWordFeedback(""), 3200);
+      showFeedback(saveError instanceof Error ? saveError.message : "无法添加到句子本", 3200);
+    }
+  };
+
+  const submitSentenceMeaning = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!sentenceDraft) return;
+    const meaning = sentenceDraft.meaning.trim();
+    if (!meaning) return;
+    try {
+      saveSentence({ ...sentenceDraft, meaning });
+    } catch (saveError) {
+      showFeedback(saveError instanceof Error ? saveError.message : "无法添加到句子本", 3200);
     }
   };
 
@@ -301,7 +333,7 @@ export function TextAnnotations(props: TextAnnotationsProps) {
 
   return (
     <>
-      {selectionAnchor && !editing && (
+      {selectionAnchor && !editing && !sentenceDraft && (
         <div
           className="selection-action-bar"
           data-placement={selectionAnchor.placement}
@@ -324,6 +356,35 @@ export function TextAnnotations(props: TextAnnotationsProps) {
         </div>
       )}
       {wordFeedback && <div className="word-save-feedback" role="status">{wordFeedback}</div>}
+      {sentenceDraft && (
+        <div className="word-dialog-backdrop" role="presentation" onMouseDown={(event) => {
+          if (event.target === event.currentTarget) setSentenceDraft(undefined);
+        }}>
+          <section className="word-dialog" role="dialog" aria-modal="true" aria-labelledby="selection-sentence-title">
+            <div className="word-dialog-header">
+              <div><span className="words-kicker">SENTENCE RECORD</span><h2 id="selection-sentence-title">添加到句子本</h2></div>
+              <button type="button" className="icon-button" onClick={() => setSentenceDraft(undefined)} aria-label="关闭"><X size={20} /></button>
+            </div>
+            <form onSubmit={submitSentenceMeaning}>
+              <label><span className="word-field-heading">句型</span><input readOnly value={sentenceDraft.pattern} /></label>
+              <label>
+                <span className="word-field-heading">中文意思 <small>必填</small></span>
+                <input
+                  autoFocus
+                  required
+                  value={sentenceDraft.meaning}
+                  onChange={(event) => setSentenceDraft({ ...sentenceDraft, meaning: event.target.value })}
+                  placeholder="没有选中中文翻译，请手动输入"
+                />
+              </label>
+              <div className="word-dialog-actions">
+                <button type="button" className="cancel-button" onClick={() => setSentenceDraft(undefined)}>取消</button>
+                <button type="submit" className="save-button" disabled={!sentenceDraft.meaning.trim()}><Check size={16} /> 保存</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      )}
       {editing && (
         <div className="annotation-backdrop">
           <form className="annotation-dialog" role="dialog" aria-modal="true" aria-label="Text note" onSubmit={(event) => { event.preventDefault(); save(); }}>

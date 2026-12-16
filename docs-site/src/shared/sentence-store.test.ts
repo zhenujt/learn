@@ -123,13 +123,13 @@ describe("SentenceSelection", () => {
       .toEqual({ pattern: "Can you take a look at the PR?", meaning: "你能看一下这个 PR 吗？" });
   });
 
-  it("accepts English alone and falls back to the example's translation", () => {
-    expect(SentenceSelection.parse("Let me think.", "", "我想一下。"))
-      .toEqual({ pattern: "Let me think.", meaning: "我想一下。" });
+  it("leaves the meaning empty when only English is selected", () => {
+    expect(SentenceSelection.parse("Let me think.", "Let me think."))
+      .toEqual({ pattern: "Let me think.", meaning: "" });
   });
 
   it("uses the enclosing English line when only the translation is selected", () => {
-    expect(SentenceSelection.parse("我想一下。", "Let me think.", "我想一下。"))
+    expect(SentenceSelection.parse("我想一下。", "Let me think."))
       .toEqual({ pattern: "Let me think.", meaning: "我想一下。" });
   });
 

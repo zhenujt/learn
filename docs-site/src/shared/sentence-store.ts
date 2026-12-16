@@ -10,19 +10,25 @@ export interface SavedSentence {
   deletedAt?: string;
 }
 
+/**
+ * Outcome of adding a selection to the sentence book: saved as new, filled in a missing
+ * meaning, already present, or waiting for the learner to type the meaning.
+ */
+export type SentenceSaveResult = "added" | "updated" | "exists" | "needsMeaning";
+
 /** Turns text selected in a lesson into a sentence-book entry. */
 export class SentenceSelection {
   private static readonly chinese = /[\u3400-\u9fff\u3000-\u303f\uff00-\uffef]/;
 
   /**
    * Splits a selection into its English pattern and Chinese meaning.
+   * The meaning comes only from selected Chinese text, so the learner confirms any translation.
    * @param quote Selected text, which may mix an English line and its translation.
-   * @param englishExample English line of the enclosing bilingual example, if any.
-   * @param chineseExample Chinese line of the enclosing bilingual example, if any.
-   * @returns The English pattern and Chinese meaning.
-   * @throws Error when the selection contains no English.
+   * @param englishExample English line of the enclosing bilingual example, used when only Chinese is selected.
+   * @returns The English pattern and the selected Chinese meaning, which is empty when none was selected.
+   * @throws Error when neither the selection nor its example contains English.
    */
-  public static parse(quote: string, englishExample = "", chineseExample = ""): Pick<SavedSentence, "pattern" | "meaning"> {
+  public static parse(quote: string, englishExample = ""): Pick<SavedSentence, "pattern" | "meaning"> {
     const english: string[] = [];
     const chinese: string[] = [];
     // A translation runs from its first to its last Chinese character, so Latin words inside it
@@ -35,7 +41,7 @@ export class SentenceSelection {
     }
     const pattern = english.join(" ") || (this.chinese.test(englishExample) ? "" : englishExample.trim());
     if (!pattern) throw new Error("请选中英文句子再添加");
-    return { pattern, meaning: chinese.join(" ") || chineseExample.trim() };
+    return { pattern, meaning: chinese.join(" ") };
   }
 }
 
