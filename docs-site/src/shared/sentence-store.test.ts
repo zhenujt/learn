@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it } from "vitest";
 import { meetingSentenceSeeds } from "./meeting-sentence-seeds";
-import { SentenceStore, type SavedSentence } from "./sentence-store";
+import { SentenceSelection, SentenceStore, type SavedSentence } from "./sentence-store";
 
 class MemoryStorage implements Storage {
   private readonly values = new Map<string, string>();
@@ -109,5 +109,31 @@ describe("SentenceStore", () => {
     ]);
 
     expect(merged.find((item) => item.id === sentence().id)?.meaning).toBe("云端新版本");
+  });
+});
+
+describe("SentenceSelection", () => {
+  it("splits an English line and its translation selected together", () => {
+    expect(SentenceSelection.parse("I’m currently working on… 我目前正在处理……"))
+      .toEqual({ pattern: "I’m currently working on…", meaning: "我目前正在处理……" });
+  });
+
+  it("keeps Latin words inside a Chinese translation with the meaning", () => {
+    expect(SentenceSelection.parse("Can you take a look at the PR?\n你能看一下这个 PR 吗？"))
+      .toEqual({ pattern: "Can you take a look at the PR?", meaning: "你能看一下这个 PR 吗？" });
+  });
+
+  it("accepts English alone and falls back to the example's translation", () => {
+    expect(SentenceSelection.parse("Let me think.", "", "我想一下。"))
+      .toEqual({ pattern: "Let me think.", meaning: "我想一下。" });
+  });
+
+  it("uses the enclosing English line when only the translation is selected", () => {
+    expect(SentenceSelection.parse("我想一下。", "Let me think.", "我想一下。"))
+      .toEqual({ pattern: "Let me think.", meaning: "我想一下。" });
+  });
+
+  it("rejects a selection without English", () => {
+    expect(() => SentenceSelection.parse("我想一下。")).toThrow("请选中英文句子");
   });
 });

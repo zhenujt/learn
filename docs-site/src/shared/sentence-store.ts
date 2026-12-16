@@ -10,6 +10,35 @@ export interface SavedSentence {
   deletedAt?: string;
 }
 
+/** Turns text selected in a lesson into a sentence-book entry. */
+export class SentenceSelection {
+  private static readonly chinese = /[\u3400-\u9fff\u3000-\u303f\uff00-\uffef]/;
+
+  /**
+   * Splits a selection into its English pattern and Chinese meaning.
+   * @param quote Selected text, which may mix an English line and its translation.
+   * @param englishExample English line of the enclosing bilingual example, if any.
+   * @param chineseExample Chinese line of the enclosing bilingual example, if any.
+   * @returns The English pattern and Chinese meaning.
+   * @throws Error when the selection contains no English.
+   */
+  public static parse(quote: string, englishExample = "", chineseExample = ""): Pick<SavedSentence, "pattern" | "meaning"> {
+    const english: string[] = [];
+    const chinese: string[] = [];
+    // A translation runs from its first to its last Chinese character, so Latin words inside it
+    // (such as "PR") and its closing punctuation (such as "……") stay with the meaning.
+    for (const part of quote.split(/(\s*[\u3400-\u9fff\u3000-\u303f\uff00-\uffef](?:.*[\u3400-\u9fff\u3000-\u303f\uff00-\uffef])?[^A-Za-z\n]*)/u)) {
+      const value = part.replace(/\s+/g, " ").trim();
+      if (!value) continue;
+      if (this.chinese.test(value)) chinese.push(value);
+      else if (/[A-Za-z]/.test(value)) english.push(value);
+    }
+    const pattern = english.join(" ") || (this.chinese.test(englishExample) ? "" : englishExample.trim());
+    if (!pattern) throw new Error("请选中英文句子再添加");
+    return { pattern, meaning: chinese.join(" ") || chineseExample.trim() };
+  }
+}
+
 const legacySentencesKey = "docs-sentences-v1";
 const sentencesKeyPrefix = "docs-sentences-v2";
 const meetingSeedKeyPrefix = "docs-sentences-meeting-seed-v2";

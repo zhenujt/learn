@@ -1280,12 +1280,15 @@ button {
 .selection-action-bar[data-placement="bottom"] {
   inset: auto 12px calc(12px + env(safe-area-inset-bottom)) 12px !important;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
   transform: none;
 }
 .selection-action-bar[data-placement="bottom"] button {
   min-height: 46px;
   justify-content: center;
+  gap: 5px;
+  padding: 0 6px;
 }
 .selection-action-bar button {
   min-height: 36px;
@@ -2256,12 +2259,15 @@ button {
   .selection-action-bar {
     inset: auto 12px calc(12px + env(safe-area-inset-bottom)) 12px !important;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
     transform: none;
   }
   .selection-action-bar button {
     min-height: 46px;
     justify-content: center;
+    gap: 5px;
+    padding: 0 6px;
   }
   .word-save-feedback {
     right: 12px;

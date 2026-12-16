@@ -36,6 +36,8 @@ import {
   type TextAnnotation,
 } from "./shared/annotation-store";
 import { StudySyncClient } from "./shared/study-sync";
+import { SentenceStore, type SavedSentence } from "./shared/sentence-store";
+import { SentenceSyncClient } from "./shared/sentence-sync";
 import { WordStore, type SavedWord } from "./shared/word-store";
 import { WordSyncClient } from "./shared/word-sync";
 import { AuthDialog } from "../../shared/auth/AuthDialog";
@@ -247,6 +249,8 @@ const annotationStore = new AnnotationStore();
 const studySync = new StudySyncClient();
 const wordStore = new WordStore();
 const wordSync = new WordSyncClient();
+const sentenceStore = new SentenceStore();
+const sentenceSync = new SentenceSyncClient();
 
 const slugify = (value: string) =>
   value
@@ -467,6 +471,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
         setUserEmail(user?.email);
         setAnnotations(annotationStore.setScope(user?.id));
         wordStore.setScope(user?.id);
+        sentenceStore.setScope(user?.id);
       })
       .catch((error: unknown) => {
         setSyncMessage(error instanceof Error ? error.message : "Could not read the sync session");
@@ -476,6 +481,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
       setUserEmail(session?.user.email);
       setAnnotations(annotationStore.setScope(session?.user.id));
       wordStore.setScope(session?.user.id);
+      sentenceStore.setScope(session?.user.id);
     });
   }, []);
 
@@ -766,6 +772,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
       setUserEmail(undefined);
       setAnnotations(annotationStore.setScope());
       wordStore.setScope();
+      sentenceStore.setScope();
       setSyncMessage("Signed out");
     } catch (error) {
       setSyncMessage(error instanceof Error ? error.message : "Sign-out failed");
@@ -803,6 +810,31 @@ export function App({ initialDocumentPath }: AppProps = {}) {
     void wordSync.user()
       .then((user) => user ? wordSync.push(words) : undefined)
       .catch(() => undefined);
+  };
+
+  const saveSelectedSentence = ({
+    pattern,
+    meaning,
+    examples,
+  }: Pick<SavedSentence, "pattern" | "meaning" | "examples">): boolean => {
+    const existing = sentenceStore.readAll().find(
+      (item) => !item.deletedAt && item.pattern.trim().toLocaleLowerCase() === pattern.toLocaleLowerCase(),
+    );
+    // Keep the learner's own edits; only fill in fields that are still empty.
+    if (existing && (existing.meaning || !meaning) && (existing.examples || !examples)) return false;
+    const now = new Date().toISOString();
+    const sentences = sentenceStore.save({
+      id: existing?.id ?? crypto.randomUUID(),
+      pattern: existing?.pattern ?? pattern,
+      meaning: existing?.meaning || meaning,
+      examples: existing?.examples || examples,
+      createdAt: existing?.createdAt ?? now,
+      updatedAt: now,
+    });
+    void sentenceSync.user()
+      .then((user) => user ? sentenceSync.push(sentences) : undefined)
+      .catch(() => undefined);
+    return !existing;
   };
 
   const deleteAnnotation = (id: string) => {
@@ -1109,6 +1141,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
               onSaveAnnotation={saveAnnotation}
               onDeleteAnnotation={deleteAnnotation}
               onAddWord={saveSelectedWord}
+              onAddSentence={saveSelectedSentence}
               onSelectDocument={selectDocument}
             />
           </main>
@@ -1176,6 +1209,7 @@ export function App({ initialDocumentPath }: AppProps = {}) {
           setUserEmail(undefined);
           setAnnotations(annotationStore.setScope());
           wordStore.setScope();
+          sentenceStore.setScope();
           setSyncMessage("Signed out");
         }}
       />
@@ -1193,6 +1227,7 @@ function MarkdownContent({
   onSaveAnnotation,
   onDeleteAnnotation,
   onAddWord,
+  onAddSentence,
   onSelectDocument,
 }: {
   content: string;
@@ -1204,6 +1239,7 @@ function MarkdownContent({
   onSaveAnnotation?: (annotation: TextAnnotation) => void;
   onDeleteAnnotation?: (id: string) => void;
   onAddWord?: (word: Pick<SavedWord, "word" | "meaning" | "example">) => Promise<void>;
+  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => boolean;
   onSelectDocument?: (path: string, hash?: string) => void;
 }) {
   const articleRef = useRef<HTMLElement>(null);
@@ -1394,6 +1430,7 @@ function MarkdownContent({
           onSave={onSaveAnnotation}
           onDelete={onDeleteAnnotation}
           onAddWord={onAddWord}
+          onAddSentence={onAddSentence}
         />
       )}
     </>

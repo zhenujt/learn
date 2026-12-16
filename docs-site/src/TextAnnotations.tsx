@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { BookPlus, MessageSquarePlus, Trash2, X } from "lucide-react";
+import { BookPlus, ListPlus, MessageSquarePlus, Trash2, X } from "lucide-react";
 import { BasicRichTextEditor } from "./BasicRichTextEditor";
 import type { TextAnnotation } from "./shared/annotation-store";
 import { richTextToPlainText } from "./shared/rich-text";
+import { SentenceSelection, type SavedSentence } from "./shared/sentence-store";
 import type { SavedWord } from "./shared/word-store";
 import { WordTranslationClient } from "./shared/word-translation";
 
@@ -25,6 +26,8 @@ interface TextAnnotationsProps {
   onSave: (annotation: TextAnnotation) => void;
   onDelete: (id: string) => void;
   onAddWord?: (word: Pick<SavedWord, "word" | "meaning" | "example">) => Promise<void>;
+  /** Saves the selection to the sentence book; resolves to false when it was already there. */
+  onAddSentence?: (sentence: Pick<SavedSentence, "pattern" | "meaning" | "examples">) => boolean;
 }
 
 const contextLength = 40;
@@ -245,6 +248,23 @@ export function TextAnnotations(props: TextAnnotationsProps) {
     }
   };
 
+  const addSentence = () => {
+    if (!selectionAnchor || !props.onAddSentence) return;
+    const anchor = selectionAnchor;
+    try {
+      const { pattern, meaning } = SentenceSelection.parse(anchor.quote, anchor.englishExample, anchor.chineseExample);
+      const example = anchor.englishExample && anchor.englishExample !== pattern ? anchor.englishExample : "";
+      const added = props.onAddSentence({ pattern, meaning, examples: example });
+      setSelectionAnchor(undefined);
+      window.getSelection()?.removeAllRanges();
+      setWordFeedback(added ? `“${pattern}” 已添加到句子本` : `“${pattern}” 已在句子本中`);
+      window.setTimeout(() => setWordFeedback(""), 2600);
+    } catch (saveError) {
+      setWordFeedback(saveError instanceof Error ? saveError.message : "无法添加到句子本");
+      window.setTimeout(() => setWordFeedback(""), 3200);
+    }
+  };
+
   const closeDialog = () => {
     setEditing(undefined);
     setSelectionAnchor(undefined);
@@ -294,6 +314,11 @@ export function TextAnnotations(props: TextAnnotationsProps) {
           {props.onAddWord && (
             <button type="button" disabled={isAddingWord} onClick={() => void addWord()}>
               <BookPlus size={16} /> {isAddingWord ? "Adding..." : "Add word"}
+            </button>
+          )}
+          {props.onAddSentence && (
+            <button type="button" onClick={addSentence}>
+              <ListPlus size={16} /> Add sentence
             </button>
           )}
         </div>
