@@ -1,0 +1,158 @@
+{
+  "id": "future-will-going-to",
+  "title": "将来表达：will 和 be going to",
+  "subtitle": "关键不是“将来”，而是“什么时候决定的”",
+  "lesson": "G09 将来表达",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "“谁来接这个 ticket？”",
+      "lines": [
+        { "voice": "zh", "say": "站会快结束了，经理看着看板，问了一句：" },
+        { "voice": "en", "mark": "Who can take this ticket?", "zh": "谁能接这个 ticket？", "label": "经理" },
+        { "voice": "zh", "say": "你想说“我来”。英语里该用 will，还是 be going to？" },
+        { "voice": "en", "mark": "I[['ll]] {{take}} it.", "zh": "我来接。", "label": "母语者会说" },
+        { "voice": "zh", "say": "母语者几乎都用 will。看完这个视频，你会知道为什么，以及站会上该怎么说。", "show": { "type": "point", "text": "看完你会知道：为什么用 will · 会上怎么说" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：这个将来是怎么定下来的",
+      "lines": [
+        { "voice": "zh", "say": "先说一个事实：英语没有一个万能的“将来时”。", "clear": true, "show": { "type": "heading", "text": "英语没有万能的将来时", "sub": "看这个将来是怎么定下来的" } },
+        { "voice": "zh", "say": "中文一个“会”字就够了。英语还要看：这个将来，是什么时候、怎么决定的。", "clear": true, "show": { "type": "timeline", "mode": "future" } },
+        { "voice": "zh", "say": "will 是说话这一刻才做的决定、许下的承诺，或者你的判断。就像当场按下开关。", "clear": true, "show": { "type": "timeline", "mode": "willNow" } },
+        { "voice": "en", "mark": "Okay, I[['ll]] {{fix}} it.", "zh": "好，我来修。（刚刚才决定）", "label": "will：此刻决定" },
+        { "voice": "zh", "say": "be going to 不一样：说话之前，计划就已经有了，事情已经在路上。", "clear": true, "show": { "type": "timeline", "mode": "goingTo" } },
+        { "voice": "en", "mark": "I[['m going to]] {{fix}} it ((this afternoon)).", "zh": "我打算今天下午修。（早就计划好了）", "label": "going to：早有计划" },
+        { "voice": "zh", "say": "going 本来就是“正在走”。人已经在路上了，所以它说的是早就定好的事。", "show": { "type": "point", "text": "going to = 已经在路上的计划" } },
+        { "voice": "zh", "say": "记住一句话：此刻才决定，用 will；早就打算好，用 be going to。", "clear": true, "show": { "type": "heading", "text": "此刻决定 → will　早有打算 → going to", "sub": "将来表达的核心" } },
+        { "voice": "zh", "say": "会议里 will 用得最多，大约是 going to 的十倍。所以先把 will 用好。", "show": { "type": "point", "text": "会议里：will 约是 going to 的 10 倍" } }
+      ]
+    },
+    {
+      "id": "will",
+      "title": "will：认领 · 承诺 · 预测 · 流程",
+      "lines": [
+        { "voice": "zh", "say": "先看 will，会议里最常用的将来表达。", "clear": true, "show": { "type": "heading", "text": "will + 动词原形", "sub": "会议里最常用" } },
+        { "voice": "zh", "say": "结构是：主语加 will，再加动词原形。不加 to，不加 s，也不加 ed。", "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "will", "role": "aux" }, { "text": "动词原形", "role": "verb" }] } },
+        { "voice": "zh", "say": "口语里 I will 常缩写成 I'll；否定 will not 缩写成 won't。", "show": { "type": "point", "text": "I will = I'll　　will not = won't" } },
+        { "voice": "zh", "say": "第一种用法，也是最常用的：当场决定，主动认领。会上一有问题，你就说“我来”。", "clear": true, "show": { "type": "timeline", "mode": "willNow" } },
+        { "voice": "en", "mark": "I[['ll]] {{take}} a look ((after the meeting)).", "zh": "我会后看一下。", "label": "① 当场决定 ⭐" },
+        { "voice": "zh", "say": "这种当场的决定只能用 will。说 going to，听起来像你早就打算好了。", "show": { "type": "point", "text": "当场认领、主动说“我来” → 只用 will" } },
+        { "voice": "zh", "say": "第二种，承诺和保证。话说出口的这一刻，你就许下了承诺。", "clear": true, "show": { "type": "point", "text": "② 承诺：说出口的这一刻许下" } },
+        { "voice": "en", "mark": "I[['ll]] {{send}} you the document ((by end of day)).", "zh": "我今天下班前把文档发给你。", "label": "② 承诺" },
+        { "voice": "zh", "say": "第三种，预测和判断。常和 I think、probably 一起用。", "clear": true, "show": { "type": "timeline", "mode": "future" } },
+        { "voice": "en", "mark": "I think it[['ll]] {{take}} about two days.", "zh": "我觉得大概要两天。", "label": "③ 预测" },
+        { "voice": "zh", "say": "第四种，讲流程。主持人介绍团队流程时，几乎每句都用 will。", "clear": true, "show": { "type": "point", "text": "④ 讲流程：主持人介绍 Sprint 时最爱用" } },
+        { "voice": "en", "mark": "After that, QA [[will]] {{test}} the story.", "zh": "之后，QA 会测试这个 Story。", "label": "④ 流程" },
+        { "voice": "zh", "say": "won't 还有一个特别的意思：用在东西上，表示“怎么都不肯”。描述 bug 很好用。", "clear": true, "show": { "type": "point", "text": "东西 + won't = 就是不肯（描述 Bug）" } },
+        { "voice": "en", "mark": "The build [[won't]] {{start}}.", "zh": "构建就是启动不了。", "label": "won't = 就是不行" },
+        { "voice": "zh", "say": "还要注意：中文的“会”不等于 will。“我会说英语”是能力，要用 can。", "clear": true, "show": { "type": "wrong", "text": "I will speak English." } },
+        { "voice": "en", "mark": "I [[can]] {{speak}} English.", "zh": "我会说英语。（能力 → can）", "label": "✓ 正确" },
+        { "voice": "en", "mark": "I[['ll]] {{raise}} a PR ((tomorrow)).", "zh": "我明天会提 PR。（将来 → will）", "label": "✓ 将来才用 will" }
+      ]
+    },
+    {
+      "id": "going-to",
+      "title": "be going to：早就打算好的事",
+      "lines": [
+        { "voice": "zh", "say": "再看 be going to。它说的是：说话之前就已经打算好的事。", "clear": true, "show": { "type": "heading", "text": "be going to + 动词原形", "sub": "说话之前就打算好了" } },
+        { "voice": "zh", "say": "结构是：主语加 am、is 或 are，再加 going to 和动词原形。be 动词不能丢。", "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "am / is / are going to", "role": "aux" }, { "text": "动词原形", "role": "verb" }] } },
+        { "voice": "zh", "say": "第一种，已经打算好的计划。说话前就决定了，事情已经在路上。", "clear": true, "show": { "type": "timeline", "mode": "goingTo" } },
+        { "voice": "en", "mark": "We[['re going to]] {{migrate}} the pipeline ((next sprint)).", "zh": "我们下个 Sprint 要迁移流水线。", "label": "① 已有计划" },
+        { "voice": "zh", "say": "第二种，有迹象的预测。证据就摆在眼前，看样子马上要发生了。", "clear": true, "show": { "type": "point", "text": "② 眼前有证据：看样子要……了" } },
+        { "voice": "en", "mark": "Look at this graph. We[['re going to]] {{run}} out of quota ((this week)).", "zh": "看这个图，这周配额要用完了。", "label": "② 有迹象" },
+        { "voice": "zh", "say": "第三种，演示时宣布下一步。这一步你早就准备好了，现在告诉大家。", "clear": true, "show": { "type": "point", "text": "③ 演示时：宣布准备好的下一步" } },
+        { "voice": "en", "mark": "Now I[['m going to]] {{share}} my screen.", "zh": "现在我来共享一下屏幕。", "label": "③ 演示" },
+        { "voice": "zh", "say": "母语者说快了，going to 会连读成 gonna。字幕里看到 gonna，就当成 going to。", "clear": true, "show": { "type": "point", "text": "字幕里的 gonna = going to（将来）" } },
+        { "voice": "en", "mark": "Okay, I[['m gonna]] {{share}} my screen.", "zh": "好，我来共享屏幕。（gonna = going to）", "label": "字幕里" },
+        { "voice": "zh", "say": "gonna 只在开会时口头说。写 Jira、邮件和文档时，要写完整的 going to。", "show": { "type": "point", "text": "口头可以说 gonna　书面写 going to" } }
+      ]
+    },
+    {
+      "id": "choose",
+      "title": "will 还是 going to？",
+      "lines": [
+        { "voice": "zh", "say": "到底怎么选？我们把同一件事，放在两个场景里对比。", "clear": true, "show": { "type": "heading", "text": "will 还是 going to？", "sub": "同一件事，两个场景" } },
+        { "voice": "zh", "say": "场景一：会上有人说构建挂了。你之前不知道，当场决定去看。", "clear": true, "show": { "type": "timeline", "mode": "willNow" } },
+        { "voice": "en", "mark": "The build failed? Okay, I[['ll]] {{check}} it.", "zh": "构建挂了？好，我来看看。", "label": "当场决定 → will" },
+        { "voice": "zh", "say": "场景二：你昨天就发现日志有问题，早就打算会后去查。", "clear": true, "show": { "type": "timeline", "mode": "goingTo" } },
+        { "voice": "en", "mark": "I[['m going to]] {{check}} the logs ((after the meeting)).", "zh": "我打算会后查一下日志。", "label": "早有计划 → going to" },
+        { "voice": "zh", "say": "承诺用 will；有证据的预测用 going to；一般的判断，两个都可以。", "clear": true, "show": { "type": "point", "text": "承诺 → will　有证据 → going to　判断 → 都行" } },
+        { "voice": "en", "mark": "I think it[['s going to]] {{take}} two days.", "zh": "我觉得要两天。（这里用 it'll 也可以）", "label": "两个都对" },
+        { "voice": "zh", "say": "实际建议：区别很小，母语者也常混用。拿不准就用 will，不会错得离谱。", "show": { "type": "point", "text": "拿不准 → 用 will" } }
+      ]
+    },
+    {
+      "id": "arranged",
+      "title": "现在进行时：已经约好的事",
+      "lines": [
+        { "voice": "zh", "say": "还有一种说法也常听到：用现在进行时说将来。了解即可。", "clear": true, "show": { "type": "heading", "text": "现在进行时 = 已经约好", "sub": "🟢 了解即可" } },
+        { "voice": "zh", "say": "和别人已经约好、安排好的事，用 am、is、are 加动词 ing，而且要带上将来时间。", "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "am / is / are", "role": "aux" }, { "text": "动词-ing", "role": "verb" }, { "text": "将来时间", "role": "time" }] } },
+        { "voice": "en", "mark": "I[['m]] {{meeting}} the design team ((tomorrow)).", "zh": "我明天要和设计团队开会。" },
+        { "voice": "en", "mark": "We[['re]] {{releasing}} ((on Friday)).", "zh": "我们周五发布。" },
+        { "voice": "zh", "say": "为什么用进行时？日历上已经写好了，事情像是已经开始准备了。", "show": { "type": "point", "text": "日历上已写好 → 进行时 + 将来时间" } }
+      ]
+    },
+    {
+      "id": "once-if",
+      "title": "主将从现：once / when / if",
+      "lines": [
+        { "voice": "zh", "say": "接下来这条，站会上非常常用，也非常容易错：主将从现。", "clear": true, "show": { "type": "heading", "text": "主将从现", "sub": "once / when / if 后面用现在时" } },
+        { "voice": "en", "mark": "Once the PR {{is merged}}, I[['ll]] {{deploy}} it to staging.", "zh": "PR 一合并，我就部署到预发布环境。" },
+        { "voice": "zh", "say": "这句有两半。逗号前面说条件，叫从句；逗号后面说要做的事，叫主句。", "show": { "type": "point", "text": "从句 = once 那半句（条件）　主句 = 要做的事" } },
+        { "voice": "zh", "say": "规则：主句用 will；once、when、if 引导的从句，虽然说的是将来，也用现在时。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "once / when / if + 现在时", "role": "verb" }, { "text": "主句 will + 原形", "role": "aux" }] } },
+        { "voice": "zh", "say": "为什么？从句只是设定前提：等到那一刻。将来的意思交给主句的 will，说一次就够。", "show": { "type": "point", "text": "将来只说一次：交给主句的 will" } },
+        { "voice": "en", "mark": "If the tests {{pass}}, we[['ll]] {{release}} it ((tomorrow)).", "zh": "如果测试通过，我们明天发布。", "clear": true },
+        { "voice": "en", "mark": "When I {{get}} more information, I[['ll]] {{share}} it in the channel.", "zh": "等我有更多消息，就发到频道里。" },
+        { "voice": "zh", "say": "从句也可以放在后面，规则不变：从句还是用现在时。" },
+        { "voice": "en", "mark": "I[['ll]] {{ping}} you as soon as I {{finish}} the fix.", "zh": "我一修好就通知你。" }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国学生最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "最后看几个中国学生最常犯的错误。", "clear": true, "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，will 后面直接加动词原形，不加 to。", "clear": true, "show": { "type": "wrong", "text": "I will to check it." } },
+        { "voice": "en", "mark": "I [[will]] {{check}} it.", "zh": "我会看一下。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，be going to 里的 am、is、are 不能丢。", "show": { "type": "wrong", "text": "I going to fix it." } },
+        { "voice": "en", "mark": "I[['m going to]] {{fix}} it.", "zh": "我打算修它。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，will 和 going to 不能叠在一起，二选一就行。", "clear": true, "show": { "type": "wrong", "text": "I will going to fix it." } },
+        { "voice": "en", "mark": "I[['ll]] {{fix}} it.", "zh": "我来修。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第四，主将从现：if 后面用现在时，不用 will。", "show": { "type": "wrong", "text": "If the test will pass, I'll merge it." } },
+        { "voice": "en", "mark": "If the test {{passes}}, I[['ll]] {{merge}} it.", "zh": "如果测试通过，我就合并。", "label": "✓ 正确" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "站会练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考回答。", "clear": true, "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "Who can take this ticket?", "zh": "谁能接这个 ticket？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I[['ll]] {{take}} it. I[['ll]] {{start}} on it ((after lunch)).", "zh": "我来接，午饭后就开始。", "label": "参考回答" },
+        { "voice": "en", "mark": "What [[are]] you [[going to]] {{work}} on ((today))?", "zh": "你今天打算做什么？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I[['m going to]] {{finish}} the API tests ((today)).", "zh": "我今天打算把 API 测试做完。", "label": "参考回答" },
+        { "voice": "en", "mark": "When [[will]] you {{deploy}} the fix?", "zh": "你什么时候部署这个修复？", "label": "问题 3", "clear": true, "pause": 6 },
+        { "voice": "en", "mark": "Once the PR {{is approved}}, I[['ll]] {{deploy}} it.", "zh": "PR 一批准，我就部署。", "label": "参考回答" },
+        { "voice": "zh", "say": "注意：once 后面用现在时 is approved，主句才用 will。", "show": { "type": "point", "text": "once + 现在时，主句才用 will" } }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "clear": true, "show": { "type": "heading", "text": "总结", "sub": "四句话记住将来表达" } },
+        { "voice": "zh", "say": "一，此刻才决定、承诺、预测、讲流程，用 will。", "clear": true, "show": { "type": "point", "text": "① 当场决定 · 承诺 · 预测 · 流程 → will" } },
+        { "voice": "zh", "say": "二，早就打算好的计划、有证据的预测，用 be going to。", "show": { "type": "point", "text": "② 早有计划 · 有证据 → be going to" } },
+        { "voice": "zh", "say": "三，和别人已经约好的事，可以用现在进行时，加上将来时间。", "show": { "type": "point", "text": "③ 已经约好 → 现在进行时 + 将来时间" } },
+        { "voice": "zh", "say": "四，once、when、if 从句用现在时，主句才用 will。", "show": { "type": "point", "text": "④ once / when / if + 现在时，主句 will" } },
+        { "voice": "zh", "say": "今天的作业：站会上用 will、going to 和 once 各说一句，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "will · going to · once 各说一句" } },
+        { "voice": "en", "mark": "I[['ll]] {{take}} this ticket.", "zh": "这个工单我来接。" },
+        { "voice": "en", "mark": "I[['m going to]] {{finish}} the tests ((today)). Once they {{pass}}, I[['ll]] {{merge}} it.", "zh": "我今天打算把测试做完。测试一通过，我就合并。" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G09 里。我们下次见。" }
+      ]
+    }
+  ]
+}

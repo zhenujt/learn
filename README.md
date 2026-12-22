@@ -13,6 +13,10 @@ This course is for software engineers in China who attend English stand-ups and 
 3. [Grammar index (G01–G24)](dev-meeting-english/grammar/README.md)
 4. [Meeting scenarios (M01–M07)](dev-meeting-english/meetings/README.md)
 
+## Sentence practice
+
+Open `/practice/` from the learning directory. Type the English in chunks or as a full sentence, then rate your recall to schedule review. Each round prioritizes due items and adds up to ten new sentences. Progress is local until sign-in. Cross-device sync requires the shared Supabase configuration and the `docs_sentence_practice` section of [schema.sql](docs-site/supabase/schema.sql).
+
 ## References still in use
 
 | Resource | Notes |

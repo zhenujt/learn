@@ -94,6 +94,10 @@ jobs:
           cp docs-site/dist/index.html _site/words/index.html
           mkdir -p _site/sentences
           cp docs-site/dist/index.html _site/sentences/index.html
+          mkdir -p _site/practice
+          cp docs-site/dist/index.html _site/practice/index.html
+          mkdir -p _site/videos
+          cp docs-site/dist/index.html _site/videos/index.html
           mkdir -p _site/preposition
           cp docs-site/dist/index.html _site/preposition/index.html
           mkdir -p _site/workplace-speaking

@@ -13,6 +13,10 @@
 3. [语法目录（G01–G24）](dev-meeting-english/grammar/README.zh.md)
 4. [会议场景（M01–M07）](dev-meeting-english/meetings/README.zh.md)
 
+## 句子练习
+
+从学习目录进入 `/practice/`，看中文逐块拼写或输入英文整句，再按记忆情况评分，安排下次复习。每轮优先复习到期句子，最多加入 10 个新句。登录前进度保存在本机。跨设备同步需要共享的 Supabase 配置和 [schema.sql](docs-site/supabase/schema.sql) 中的 `docs_sentence_practice` 部分。
+
 ## 继续使用的参考资料
 
 | 资料 | 说明 |

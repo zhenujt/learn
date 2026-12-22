@@ -4,6 +4,8 @@ import "@toast-ui/editor/dist/toastui-editor.css";
 import { App } from "./App";
 import { HomePage } from "./HomePage";
 import { NumberPage } from "./NumberPage";
+import { PracticePage } from "./PracticePage";
+import { VideosPage } from "./VideosPage";
 import { SentencesPage } from "./SentencesPage";
 import { WordsPage } from "./WordsPage";
 import documents from "virtual:analysis-documents";
@@ -16,6 +18,8 @@ function resolvePage(pathname: string): ReactElement {
   const requestedPath = new URL(window.location.href).searchParams.get("doc");
   if ((pathname === siteBasePath && requestedPath === null) || /\/list\/?$/.test(pathname)) return <HomePage />;
   if (/\/sentences\/?$/.test(pathname)) return <SentencesPage />;
+  if (/\/practice\/?$/.test(pathname)) return <PracticePage />;
+  if (/\/videos\/?$/.test(pathname)) return <VideosPage />;
   if (/\/words\/?$/.test(pathname)) return <WordsPage />;
   if (/\/number\/?$/.test(pathname)) return <NumberPage />;
   const defaults = new Map([

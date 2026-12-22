@@ -6,6 +6,8 @@ import {
   Layers3,
   LibraryBig,
   Presentation,
+  Repeat2,
+  Video,
 } from "lucide-react";
 import { LoginButton } from "./shared/LoginButton";
 import { StudyPlanLink } from "./shared/StudyPlanLink";
@@ -83,6 +85,18 @@ const routes: SiteRoute[] = [
     name: "我的句子本",
     description: "手动记录常用句型、英文例句和中文意思，积累自己的表达方式。",
     icon: Languages,
+  },
+  {
+    path: "practice/",
+    name: "句子练习",
+    description: "看中文写英文，拆解主谓宾定状补，按遗忘曲线安排复习。",
+    icon: Repeat2,
+  },
+  {
+    path: "videos/",
+    name: "语法讲解视频",
+    description: "6 节时态讲解视频，支持章节跳转和配合对应文档复习。",
+    icon: Video,
   },
   {
     path: "anki/",

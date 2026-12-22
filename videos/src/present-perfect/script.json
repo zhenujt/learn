@@ -1,0 +1,155 @@
+{
+  "id": "present-perfect",
+  "title": "现在完成时",
+  "subtitle": "说的其实是“现在”",
+  "lesson": "G08 一般过去时与现在完成时",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "两句“我做完了”，差在哪？",
+      "lines": [
+        { "voice": "zh", "say": "你在站会上做完了一个功能，想告诉大家。英语里有两种说法。" },
+        { "voice": "en", "mark": "I {{finished}} the login page.", "zh": "我做完了登录页。", "label": "A" },
+        { "voice": "en", "mark": "I[['ve]] {{finished}} the login page.", "zh": "我做完了登录页。", "label": "B" },
+        { "voice": "zh", "say": "中文都翻译成“我做完了登录页”。可是母语者选哪一句，意思不一样。" },
+        { "voice": "zh", "say": "看完这个视频，你会知道它们到底差在哪，以及在会议里该用哪一句。", "show": { "type": "point", "text": "看完你会知道：差在哪 · 会上该用哪一句" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：站在现在，回头看",
+      "lines": [
+        { "voice": "zh", "say": "先看名字。现在完成时，重点是前两个字：现在。", "show": { "type": "heading", "text": "现在 · 完成时", "sub": "重点是“现在”" } },
+        { "voice": "zh", "say": "一般过去时，像一张过去拍的照片，只讲那时候发生了什么。", "clear": true, "show": { "type": "timeline", "mode": "past" } },
+        { "voice": "zh", "say": "现在完成时，是站在现在，回头看一件已经发生的事。它关心的是：这件事对现在有什么影响。", "show": { "type": "timeline", "mode": "perfect" } },
+        { "voice": "en", "mark": "I[['ve]] {{lost}} my key.", "zh": "我把钥匙弄丢了。", "label": "现在完成时" },
+        { "voice": "zh", "say": "这句的重点是：钥匙现在还没找到，我进不了门。", "show": { "type": "point", "text": "→ 现在：还没钥匙，进不了门" } },
+        { "voice": "en", "mark": "I {{lost}} my key ((yesterday)).", "zh": "我昨天把钥匙弄丢了。", "label": "一般过去时" },
+        { "voice": "zh", "say": "这句只讲昨天发生的事。钥匙现在找到没有，它不关心。", "show": { "type": "point", "text": "→ 只讲昨天，不管现在" } },
+        { "voice": "zh", "say": "所以记住一句话：现在完成时，说的是过去的动作，留在现在的结果。", "clear": true, "show": { "type": "heading", "text": "过去的动作 → 现在的结果", "sub": "现在完成时的核心" } }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "结构：have / has + 过去分词",
+      "lines": [
+        { "voice": "zh", "say": "它的结构很固定：have 或者 has，加上动词的过去分词。", "show": { "type": "formula" } },
+        { "voice": "zh", "say": "主语是 I、you、we、they，用 have；是 he、she、it 或者一个人名，用 has。", "show": { "type": "point", "text": "I / you / we / they → have　　he / she / it / Ken → has" } },
+        { "voice": "en", "mark": "We [[have]] {{merged}} the PR.", "zh": "我们已经合并了这个 PR。" },
+        { "voice": "en", "mark": "Ken [[has]] {{reviewed}} the code.", "zh": "Ken 已经评审了代码。" },
+        { "voice": "zh", "say": "为什么用 have？have 的本意是“拥有”。“我有了一个做完的 API”，慢慢就变成了 I have finished the API。手里握着的，就是现在的结果。", "clear": true, "show": { "type": "heading", "text": "have = 拥有", "sub": "手里握着的，是现在的结果" } },
+        { "voice": "zh", "say": "过去分词，大部分是动词加 ed，和过去式长得一样，比如 fixed、merged、finished。", "clear": true, "show": { "type": "verbs", "rows": [["fix", "fixed", "fixed"], ["merge", "merged", "merged"], ["finish", "finished", "finished"]] } },
+        { "voice": "zh", "say": "常用的不规则动词要单独记：do 变 done，write 变 written，send 变 sent，see 变 seen，be 变 been。", "show": { "type": "verbs", "rows": [["do", "did", "done"], ["write", "wrote", "written"], ["send", "sent", "sent"], ["see", "saw", "seen"], ["be", "was / were", "been"]] } },
+        { "voice": "zh", "say": "口语里 have 和 has 经常缩写成 I've、we've、he's、it's。it's 后面跟着过去分词，比如 it's been，意思就是 it has been。", "clear": true, "show": { "type": "point", "text": "I've = I have　　he's / it's = he has / it has（后面跟过去分词时）" } },
+        { "voice": "en", "mark": "It[['s]] {{been}} a long week.", "zh": "这一周真漫长。（it's = it has）" }
+      ]
+    },
+    {
+      "id": "uses",
+      "title": "三种用法：结果 · 经历 · 持续",
+      "lines": [
+        { "voice": "zh", "say": "现在完成时最常见的用法有三种，核心都一样：和现在有关。", "show": { "type": "heading", "text": "结果 · 经历 · 持续", "sub": "核心都一样：和现在有关" } },
+        { "voice": "zh", "say": "第一种，结果：过去做的事，现在看得到结果。", "clear": true, "show": { "type": "timeline", "mode": "perfect" } },
+        { "voice": "en", "mark": "I[['ve]] {{fixed}} the bug.", "zh": "我把这个 bug 修好了。", "label": "① 结果" },
+        { "voice": "zh", "say": "意思是：bug 现在已经好了，你可以测了。", "show": { "type": "point", "text": "→ 现在：bug 已经好了，可以测了" } },
+        { "voice": "zh", "say": "第二种，经历：从过去到现在，有没有做过。常和 ever、never 一起用。", "clear": true, "show": { "type": "timeline", "mode": "experience" } },
+        { "voice": "en", "mark": "[[Have]] you ever {{used}} Docker?", "zh": "你用过 Docker 吗？", "label": "② 经历" },
+        { "voice": "en", "mark": "I[['ve]] never {{worked}} with Kubernetes.", "zh": "我从来没用过 Kubernetes。", "label": "② 经历" },
+        { "voice": "zh", "say": "第三种，持续：从过去一直到现在，还没结束。常和 for、since 一起用。", "clear": true, "show": { "type": "timeline", "mode": "duration" } },
+        { "voice": "en", "mark": "I[['ve]] {{worked}} here ((for three years)).", "zh": "我在这里工作三年了。", "label": "③ 持续" },
+        { "voice": "en", "mark": "The build [[has]] {{been}} broken ((since Monday)).", "zh": "构建从周一起就一直是坏的。", "label": "③ 持续" },
+        { "voice": "zh", "say": "for 后面接一段时间，比如三年；since 后面接一个起点，比如周一。", "show": { "type": "point", "text": "for + 一段时间（three years）　　since + 起点（Monday）" } }
+      ]
+    },
+    {
+      "id": "signals",
+      "title": "信号词：already · yet · just",
+      "lines": [
+        { "voice": "zh", "say": "会议里最常听到的三个词：already、yet 和 just。", "show": { "type": "heading", "text": "already · yet · just", "sub": "会议里最常听到" } },
+        { "voice": "zh", "say": "already 是“已经”，放在 have 和过去分词中间，常常表示比预期早。", "clear": true, "show": { "type": "point", "text": "already（已经）：have + already + 过去分词" } },
+        { "voice": "en", "mark": "We[['ve]] already {{deployed}} it.", "zh": "我们已经部署好了。" },
+        { "voice": "zh", "say": "yet 放在疑问句和否定句的末尾。疑问句里是“已经……了吗”，否定句里是“还没”。", "clear": true, "show": { "type": "point", "text": "yet：放在句末。问句 = 已经……了吗　否定 = 还没" } },
+        { "voice": "en", "mark": "[[Has]] the build {{finished}} yet?", "zh": "构建已经跑完了吗？" },
+        { "voice": "en", "mark": "Not yet.", "zh": "还没有。" },
+        { "voice": "en", "mark": "I [[haven't]] {{tested}} it yet.", "zh": "我还没测。" },
+        { "voice": "zh", "say": "just 是“刚刚”，也放在 have 和过去分词中间。", "clear": true, "show": { "type": "point", "text": "just（刚刚）：have + just + 过去分词" } },
+        { "voice": "en", "mark": "I[['ve]] just {{pushed}} the fix.", "zh": "我刚刚把修复推上去了。" }
+      ]
+    },
+    {
+      "id": "versus-past",
+      "title": "和一般过去时怎么选",
+      "lines": [
+        { "voice": "zh", "say": "最容易错的地方来了：什么时候用现在完成时，什么时候用一般过去时？", "show": { "type": "heading", "text": "现在完成时，还是一般过去时？", "sub": "最容易错的地方" } },
+        { "voice": "zh", "say": "规则很简单：句子里出现明确的过去时间，比如 yesterday、last week、two days ago，就只能用一般过去时。", "clear": true, "show": { "type": "point", "text": "有明确的过去时间（yesterday · last week · ago）→ 一般过去时" } },
+        { "voice": "zh", "say": "比如“我昨天做完了”，因为有 yesterday，不能用现在完成时，要用一般过去时。", "show": { "type": "wrong", "text": "I have finished it yesterday." } },
+        { "voice": "en", "mark": "I {{finished}} it ((yesterday)).", "zh": "我昨天做完了。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "为什么？现在完成时的眼睛看着现在，yesterday 把眼睛拉回了过去，两个方向打架。", "clear": true, "show": { "type": "timeline", "mode": "conflict" } },
+        { "voice": "zh", "say": "同样，问“什么时候”，也要用一般过去时。", "show": { "type": "wrong", "text": "When have you fixed it?" } },
+        { "voice": "en", "mark": "When did you {{fix}} it?", "zh": "你什么时候修好的？", "label": "✓ 正确" },
+        { "voice": "zh", "say": "母语者有一个很自然的顺序：先用现在完成时报告结果，再用一般过去时讲细节。", "clear": true, "show": { "type": "point", "text": "先报结果（现在完成时）→ 再讲细节（一般过去时）" } },
+        { "voice": "en", "mark": "I[['ve]] {{fixed}} the login bug.", "zh": "我把登录的 bug 修好了。", "label": "① 结果" },
+        { "voice": "en", "mark": "I {{found}} the problem ((yesterday)). It {{was}} a timeout issue.", "zh": "我昨天找到了问题，是超时导致的。", "label": "② 细节" },
+        { "voice": "zh", "say": "第一句告诉大家现在的状态，第二句补充过去发生了什么。站会上直接这么说就对了。" }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "疑问句、否定句与简短回答",
+      "lines": [
+        { "voice": "zh", "say": "变成疑问句，把 have 或者 has 提到句子最前面。", "show": { "type": "point", "text": "疑问句：Have / Has + 主语 + 过去分词 ?" } },
+        { "voice": "en", "mark": "[[Have]] you {{finished}} the report?", "zh": "你把报告写完了吗？" },
+        { "voice": "en", "mark": "Yes, I [[have]].", "zh": "是的，写完了。" },
+        { "voice": "en", "mark": "No, I [[haven't]].", "zh": "还没有。" },
+        { "voice": "en", "mark": "[[Has]] Ken {{reviewed}} the PR?", "zh": "Ken 评审这个 PR 了吗？", "clear": true },
+        { "voice": "en", "mark": "Yes, he [[has]].", "zh": "评审了。" },
+        { "voice": "zh", "say": "简短回答只说 have 或者 has，后面不再加过去分词。否定句在 have 后面加 not，口语说 haven't 和 hasn't。", "show": { "type": "point", "text": "简短回答：Yes, I have. / No, he hasn't.（不加过去分词）" } },
+        { "voice": "en", "mark": "I [[haven't]] {{heard}} back from them.", "zh": "我还没收到他们的回复。" }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国学生最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "最后看几个中国学生最常犯的错误。", "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，have 后面忘了用过去分词。", "clear": true, "show": { "type": "wrong", "text": "I have finish it." } },
+        { "voice": "en", "mark": "I [[have]] {{finished}} it.", "zh": "我已经做完了。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，主语是 he、she、it 或者一个人名，要用 has。", "show": { "type": "wrong", "text": "He have finished it." } },
+        { "voice": "en", "mark": "He [[has]] {{finished}} it.", "zh": "他已经做完了。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，说持续多久要用 for，不能用 since。since 后面只能接一个起点。", "clear": true, "show": { "type": "wrong", "text": "I have worked here since three years." } },
+        { "voice": "en", "mark": "I[['ve]] {{worked}} here ((for three years)).", "zh": "我在这里工作三年了。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第四，分清 been 和 gone。has been to 是去过，已经回来了；has gone to 是去了那里，现在还没回来。", "clear": true, "show": { "type": "point", "text": "has been to = 去过（已回来）　　has gone to = 去了（还在那里）" } },
+        { "voice": "en", "mark": "Ken [[has]] {{been}} to Beijing.", "zh": "Ken 去过北京。（已经回来了）", "label": "been" },
+        { "voice": "en", "mark": "Ken [[has]] {{gone}} to Beijing.", "zh": "Ken 去北京了。（现在不在这儿）", "label": "gone" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "站会练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考答案。", "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "[[Have]] you {{finished}} the login page?", "zh": "你把登录页做完了吗？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "Not yet. I[['ve]] {{finished}} the UI, but I [[haven't]] {{tested}} it yet.", "zh": "还没有。界面做完了，但还没测。", "label": "参考回答" },
+        { "voice": "en", "mark": "[[Has]] anyone {{reviewed}} your PR?", "zh": "有人评审你的 PR 了吗？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "Yes. Ken {{reviewed}} it ((an hour ago)).", "zh": "评审了，Ken 一小时前看过了。", "label": "参考回答" },
+        { "voice": "zh", "say": "注意，因为有 an hour ago，这里用的是一般过去时。", "show": { "type": "point", "text": "有 an hour ago（明确的过去时间）→ 一般过去时" } },
+        { "voice": "en", "mark": "How long [[have]] you {{worked}} on this ticket?", "zh": "这个 ticket 你做了多久了？", "label": "问题 3", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I[['ve]] {{worked}} on it ((since Tuesday)).", "zh": "从周二开始做的，一直做到现在。", "label": "参考回答" }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "show": { "type": "heading", "text": "总结", "sub": "四句话记住现在完成时" } },
+        { "voice": "zh", "say": "一，现在完成时说的是现在：过去的动作，留下了现在的结果。", "clear": true, "show": { "type": "point", "text": "① 过去的动作 → 现在的结果" } },
+        { "voice": "zh", "say": "二，结构是 have 或者 has，加过去分词。", "show": { "type": "point", "text": "② have / has + 过去分词（done）" } },
+        { "voice": "zh", "say": "三，三种用法：结果、经历、持续。", "show": { "type": "point", "text": "③ 结果 · 经历（ever / never）· 持续（for / since）" } },
+        { "voice": "zh", "say": "四，看到明确的过去时间，就用一般过去时。", "show": { "type": "point", "text": "④ 有 yesterday / ago / last week → 一般过去时" } },
+        { "voice": "zh", "say": "今天的作业：站会上用 I've 说三句更新，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "站会上用 I've 说三句更新" } },
+        { "voice": "en", "mark": "I[['ve]] {{finished}} the API. I[['ve]] {{fixed}} two bugs. I [[haven't]] {{started}} the tests yet.", "zh": "API 做完了，修了两个 bug，测试还没开始。" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G08 里。我们下次见。" }
+      ]
+    }
+  ]
+}

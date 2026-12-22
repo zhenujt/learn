@@ -1,0 +1,157 @@
+{
+  "id": "present-simple",
+  "title": "一般现在时：说事实、流程和习惯",
+  "subtitle": "它是一份“说明书”，不是现场直播",
+  "lesson": "G07 一般现在时与现在进行时",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "“我们周四发版”，英语怎么说？",
+      "lines": [
+        { "voice": "zh", "say": "站会上，有人问你：你们团队多久发一次版？" },
+        { "voice": "en", "mark": "How often [[do]] you {{release}}?", "zh": "你们多久发一次版？", "label": "问题" },
+        { "voice": "zh", "say": "中文回答“我们周四发版”，没有“在”“了”这样的小词。英语要用哪种时态？" },
+        { "voice": "en", "mark": "We ((usually)) {{release}} on Thursday.", "zh": "我们通常周四发版。", "label": "回答" },
+        { "voice": "zh", "say": "答案是一般现在时。会议里的 I think、it means，也都是它。", "show": { "type": "point", "text": "看完你会知道：为什么用 · 怎么说对 · 不漏 -s" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：一般现在时是说明书",
+      "lines": [
+        { "voice": "zh", "say": "先记住一个比喻：一般现在时，就像一份产品说明书。", "clear": true, "show": { "type": "heading", "text": "一般现在时 = 说明书", "sub": "写的是“一直这样”的事" } },
+        { "voice": "zh", "say": "说明书不写此刻发生了什么，只写平时就这样、一直成立的规则。", "clear": true, "show": { "type": "timeline", "mode": "fact" } },
+        { "voice": "en", "mark": "This button {{opens}} the settings page.", "zh": "这个按钮打开设置页。", "label": "说明书" },
+        { "voice": "zh", "say": "这句话昨天对，今天对，明天也对。它不绑定某一个时刻。", "show": { "type": "point", "text": "不绑定某一个时刻 → 一般现在时" } },
+        { "voice": "zh", "say": "习惯也一样：每天、每周都会重复，就像团队写好的规则。", "clear": true, "show": { "type": "timeline", "mode": "habit" } },
+        { "voice": "en", "mark": "We {{have}} a stand-up ((every day)) at 9:30.", "zh": "我们每天 9:30 开站会。", "label": "习惯" },
+        { "voice": "zh", "say": "过去这样，现在这样，将来也会这样，所以用一般现在时。" },
+        { "voice": "zh", "say": "所以记住：一般现在时说的是“总是这样、本来就这样”，不是“此刻正在”。", "clear": true, "show": { "type": "heading", "text": "总是这样 · 本来就这样", "sub": "不是“此刻正在”" } }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "结构：原形、加 -s、do / does",
+      "lines": [
+        { "voice": "zh", "say": "中文的“用”从来不变；英语却把信息放进动词本身，动词会跟着主语变。", "clear": true, "show": { "type": "heading", "text": "主语 + 动词", "sub": "信息放进动词本身" } },
+        { "voice": "zh", "say": "先看肯定句：主语加动词。I、you、we、they 后面用动词原形。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "动词原形 / 动词-s", "role": "verb" }] } },
+        { "voice": "en", "mark": "We {{use}} Jira.", "zh": "我们用 Jira。" },
+        { "voice": "zh", "say": "第三人称单数，就是只有一个的他、她、它，比如 Ken、the build。动词要加 s。", "show": { "type": "point", "text": "he / she / it / Ken / the build → 动词-s" } },
+        { "voice": "en", "mark": "The pipeline {{runs}} ((every night)).", "zh": "流水线每晚运行一次。" },
+        { "voice": "zh", "say": "否定句用 don't 或 doesn't，后面的动词一律回到原形。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "don't / doesn't", "role": "aux" }, { "text": "动词原形", "role": "verb" }] } },
+        { "voice": "en", "mark": "We [[don't]] {{use}} Jenkins.", "zh": "我们不用 Jenkins。" },
+        { "voice": "en", "mark": "It [[doesn't]] {{work}} on iOS.", "zh": "它在 iOS 上不能用。" },
+        { "voice": "zh", "say": "疑问句把 do 或 does 放到句子最前面，动词还是原形。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "Do / Does", "role": "aux" }, { "text": "主语" }, { "text": "动词原形 ?", "role": "verb" }] } },
+        { "voice": "en", "mark": "[[Does]] it {{work}} on iOS?", "zh": "在 iOS 上能用吗？" },
+        { "voice": "en", "mark": "Yes, it [[does]]. / No, it [[doesn't]].", "zh": "能。/ 不能。" },
+        { "voice": "zh", "say": "为什么 doesn't 后面不加 s？因为 s 已经被 does 拿走了，一句话只标一次。", "clear": true, "show": { "type": "point", "text": "-s 只出现一次：does / doesn't 已经带了 s" } }
+      ]
+    },
+    {
+      "id": "uses-facts",
+      "title": "五种用法（上）：事实 · 流程",
+      "lines": [
+        { "voice": "zh", "say": "一般现在时在会议里有五种用法，核心都一样：说的不是某一个时刻。", "clear": true, "show": { "type": "heading", "text": "会议里的五种用法", "sub": "核心都一样：不绑定此刻" } },
+        { "voice": "zh", "say": "第一种，事实和状态，也是最常用的：系统怎么样，功能能不能用。", "clear": true, "show": { "type": "timeline", "mode": "fact" } },
+        { "voice": "en", "mark": "The build {{fails}} on macOS.", "zh": "构建在 macOS 上失败。", "label": "① 事实和状态" },
+        { "voice": "en", "mark": "The new version [[doesn't]] {{support}} Node 16.", "zh": "新版本不支持 Node 16。", "label": "① 事实和状态" },
+        { "voice": "en", "mark": "It {{takes}} about ten minutes to run the full test suite.", "zh": "跑完整套测试大概要十分钟。", "label": "① 事实和状态" },
+        { "voice": "zh", "say": "第二种，流程、规则和习惯。主持人讲团队流程时，几乎全用一般现在时。", "clear": true, "show": { "type": "timeline", "mode": "habit" } },
+        { "voice": "en", "mark": "After the developer {{finishes}} the story, QA {{tests}} it.", "zh": "开发完成 Story 以后，由 QA 测试。", "label": "② 流程和规则" },
+        { "voice": "en", "mark": "If the PR check {{fails}}, the bot {{adds}} a label.", "zh": "如果 PR 检查失败，机器人会加一个标签。", "label": "② 流程和规则" },
+        { "voice": "zh", "say": "这些句子说的是规则：只要条件满足，每一次都会这样发生。", "show": { "type": "point", "text": "规则：只要条件满足，每一次都这样" } }
+      ]
+    },
+    {
+      "id": "uses-opinions",
+      "title": "五种用法（下）：观点 · 演示 · 时间表",
+      "lines": [
+        { "voice": "zh", "say": "接下来三种用法，在会议里同样常见。", "clear": true, "show": { "type": "heading", "text": "观点 · 演示 · 时间表", "sub": "五种用法的后三种" } },
+        { "voice": "zh", "say": "第三种，观点和状态动词。I think、it means、we need，都是一般现在时。", "clear": true, "show": { "type": "point", "text": "③ 观点：I think · it means · we need" } },
+        { "voice": "en", "mark": "I {{think}} it {{looks}} good.", "zh": "我觉得看起来没问题。", "label": "③ 观点" },
+        { "voice": "en", "mark": "It {{depends}} on the design team.", "zh": "这取决于设计团队。", "label": "③ 观点" },
+        { "voice": "zh", "say": "为什么？“认为”“取决于”是一种状态，不是正在进行的动作。", "clear": true, "show": { "type": "point", "text": "想法、需要是状态，不是正在做的动作" } },
+        { "voice": "zh", "say": "第四种，演示时边做边讲。点一下就弹出来，这正是界面的规则。", "show": { "type": "point", "text": "④ 演示：我点这里 → 它就打开……" } },
+        { "voice": "en", "mark": "I {{click}} this button, and it {{opens}} the dialog.", "zh": "我点这个按钮，它就打开对话框。", "label": "④ 演示" },
+        { "voice": "zh", "say": "第五种，时间表。日程和发布时间是定好的安排，也可以用它说将来。", "clear": true, "show": { "type": "point", "text": "⑤ 时间表：定好的安排，可以说将来" } },
+        { "voice": "en", "mark": "The sprint {{starts}} ((on Monday)).", "zh": "Sprint 周一开始。", "label": "⑤ 时间表" }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": "三单 -s 的拼写与频率词的位置",
+      "lines": [
+        { "voice": "zh", "say": "再看两个细节：三单的 s 怎么拼，频率词放在哪儿。", "clear": true, "show": { "type": "heading", "text": "-s 怎么拼 · 频率词放哪", "sub": "两个细节" } },
+        { "voice": "zh", "say": "大部分动词直接加 s，比如 run 变 runs，merge 变 merges。", "clear": true, "show": { "type": "verbs", "headers": ["原形", "三单 -s"], "highlight": 1, "rows": [["run", "runs"], ["work", "works"], ["merge", "merges"]] } },
+        { "voice": "zh", "say": "以 s、sh、ch、x、o 结尾的，加 es，比如 fix 变 fixes，go 变 goes。", "show": { "type": "verbs", "headers": ["原形", "三单 -s"], "highlight": 1, "rows": [["pass", "passes"], ["push", "pushes"], ["fix", "fixes"], ["go", "goes"], ["do", "does"]] } },
+        { "voice": "zh", "say": "辅音加 y 结尾，把 y 变成 i 再加 es。deploy 是元音加 y，直接加 s。", "show": { "type": "verbs", "headers": ["原形", "三单 -s"], "highlight": 1, "rows": [["try", "tries"], ["apply", "applies"], ["deploy", "deploys"]] } },
+        { "voice": "zh", "say": "还有两个不规则的：have 变 has，be 变 is。", "show": { "type": "verbs", "headers": ["原形", "三单 -s"], "highlight": 1, "rows": [["have", "has"], ["be", "is"]] } },
+        { "voice": "en", "mark": "Ken {{fixes}} the CI issues, and Mia {{does}} the code reviews.", "zh": "CI 的问题由 Ken 修，代码评审由 Mia 做。" },
+        { "voice": "zh", "say": "频率词 always、usually、often、never，放在普通动词前面，be 动词后面。", "clear": true, "show": { "type": "point", "text": "频率词：普通动词前 · be 动词后" } },
+        { "voice": "en", "mark": "We ((usually)) {{release}} on Thursday.", "zh": "我们通常周四发版。", "label": "普通动词前" },
+        { "voice": "en", "mark": "The test [[is]] ((sometimes)) flaky.", "zh": "这个测试有时候不稳定。", "label": "be 动词后" }
+      ]
+    },
+    {
+      "id": "versus-continuous",
+      "title": "和现在进行时怎么选",
+      "lines": [
+        { "voice": "zh", "say": "最容易混的是现在进行时。这里只讲怎么选，它会有单独的视频。", "clear": true, "show": { "type": "heading", "text": "一般现在时，还是现在进行时？", "sub": "先学会怎么选" } },
+        { "voice": "zh", "say": "一般现在时是说明书：平时就这样，每次都这样。", "clear": true, "show": { "type": "timeline", "mode": "habit" } },
+        { "voice": "en", "mark": "The pipeline {{runs}} ((every night)).", "zh": "流水线每晚运行一次。", "label": "平时" },
+        { "voice": "zh", "say": "现在进行时像现场直播：此刻正在发生，已经开始，还没结束。", "clear": true, "show": { "type": "timeline", "mode": "progressive" } },
+        { "voice": "en", "mark": "The pipeline [[is]] {{running}} ((now)).", "zh": "流水线现在正在运行。", "label": "此刻" },
+        { "voice": "zh", "say": "站会里最常见的对比是：平时这样，但今天不一样。", "clear": true, "show": { "type": "point", "text": "平时（一般现在时）↔ 今天（现在进行时）" } },
+        { "voice": "en", "mark": "The test ((usually)) {{passes}}, but it[['s]] {{failing}} ((today)).", "zh": "这个测试平时都能通过，但今天一直失败。", "label": "对比" },
+        { "voice": "zh", "say": "看到 usually、every day，用一般现在时；看到 now、this week，用进行时。", "show": { "type": "point", "text": "usually / every day → 一般现在时；now → 进行时" } }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国同事最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "下面看几个中国同事最常犯的错误。", "clear": true, "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，三单忘了加 s。主语是 he，动词要加 s。", "clear": true, "show": { "type": "wrong", "text": "He work on the native part." } },
+        { "voice": "en", "mark": "He {{works}} on the native part.", "zh": "他负责 Native 部分。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，三单的否定要用 doesn't，不能用 don't。", "show": { "type": "wrong", "text": "It don't work on iOS." } },
+        { "voice": "en", "mark": "It [[doesn't]] {{work}} on iOS.", "zh": "它在 iOS 上不能用。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，用了 does，后面的动词就回到原形，不能再加 s。", "clear": true, "show": { "type": "wrong", "text": "Does it works?" } },
+        { "voice": "en", "mark": "[[Does]] it {{work}}?", "zh": "能用吗？", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第四，agree 本身就是动词，前面不需要 am。", "show": { "type": "wrong", "text": "I'm agree." } },
+        { "voice": "en", "mark": "I {{agree}}.", "zh": "我同意。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第五，每天都做的习惯，用一般现在时，不用进行时。", "clear": true, "show": { "type": "wrong", "text": "Every day we are having a stand-up." } },
+        { "voice": "en", "mark": "We {{have}} a stand-up ((every day)).", "zh": "我们每天开站会。", "label": "✓ 正确" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "站会练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考答案。", "clear": true, "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "How often [[do]] you {{release}}?", "zh": "你们多久发一次版？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "We ((usually)) {{release}} ((every two weeks)), on Thursday.", "zh": "我们通常每两周发一次版，在周四。", "label": "参考回答" },
+        { "voice": "en", "mark": "[[Does]] the new page {{work}} on iOS?", "zh": "新页面在 iOS 上能用吗？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "It {{works}} on Android, but it [[doesn't]] {{work}} on iOS yet.", "zh": "在 Android 上没问题，但在 iOS 上还不行。", "label": "参考回答" },
+        { "voice": "zh", "say": "注意：it 是三单，肯定句用 works；否定句 doesn't 后面用原形 work。", "show": { "type": "point", "text": "it works　·　it doesn't work" } },
+        { "voice": "en", "mark": "How long [[does]] the pipeline {{take}}?", "zh": "流水线要跑多久？", "label": "问题 3", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "It ((usually)) {{takes}} about 15 minutes.", "zh": "一般要 15 分钟左右。", "label": "参考回答" },
+        { "voice": "en", "mark": "What [[do]] you {{think}} about this PR?", "zh": "你觉得这个 PR 怎么样？", "label": "问题 4", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I {{think}} it {{looks}} good. It just {{needs}} one more test.", "zh": "我觉得没问题，只是还需要再加一个测试。", "label": "参考回答" }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "clear": true, "show": { "type": "heading", "text": "总结", "sub": "四句话记住一般现在时" } },
+        { "voice": "zh", "say": "一，一般现在时是说明书：说总是这样、本来就这样的事。", "clear": true, "show": { "type": "point", "text": "① 说明书：总是这样、本来就这样" } },
+        { "voice": "zh", "say": "二，主语是三单，动词加 s；否定和疑问用 does，动词回到原形。", "show": { "type": "point", "text": "② 三单加 -s；does / doesn't 后用原形" } },
+        { "voice": "zh", "say": "三，会议里的五种用法：事实、流程、观点、演示和时间表。", "show": { "type": "point", "text": "③ 事实 · 流程 · 观点 · 演示 · 时间表" } },
+        { "voice": "zh", "say": "四，频率词放在普通动词前面，be 动词后面。", "show": { "type": "point", "text": "④ usually：普通动词前，be 动词后" } },
+        { "voice": "zh", "say": "今天的作业：站会上用一般现在时，说三句团队的事实或流程，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "说三句团队的事实或流程" } },
+        { "voice": "en", "mark": "We {{use}} Jira. The pipeline {{runs}} ((every night)). It [[doesn't]] {{support}} Node 16.", "zh": "我们用 Jira。流水线每晚运行。它不支持 Node 16。" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G07 里。下一个视频，我们讲现在进行时。" }
+      ]
+    }
+  ]
+}

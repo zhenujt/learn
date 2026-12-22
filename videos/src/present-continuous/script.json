@@ -1,0 +1,156 @@
+{
+  "id": "present-continuous",
+  "title": "现在进行时：说正在做和这段时间在做",
+  "subtitle": "开着会，为什么还说 I'm working on it？",
+  "lesson": "G07 一般现在时与现在进行时",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "站会第一问：你在做什么？",
+      "lines": [
+        { "voice": "zh", "say": "每天的站会，主持人最常问你的，就是下面这句话。", "show": { "type": "heading", "text": "What are you working on?", "sub": "站会里最常听到的问题" } },
+        { "voice": "en", "mark": "What [[are]] you {{working}} on ((today))?", "zh": "你今天在做什么？", "label": "主持人", "clear": true },
+        { "voice": "en", "mark": "I[['m]] {{working}} on the login page.", "zh": "我在做登录页面。", "label": "你" },
+        { "voice": "zh", "say": "奇怪的是，你说这句话的时候正在开会，手里并没有在写代码。" },
+        { "voice": "zh", "say": "那为什么还说 working？看完这个视频，你会明白原因，也能张口说对。", "show": { "type": "point", "text": "看完你会知道：为什么用 -ing · 站会怎么说" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：已经开始，还没结束",
+      "lines": [
+        { "voice": "zh", "say": "先看名字：现在进行时。重点是“进行”两个字：事情还在进行中。", "clear": true, "show": { "type": "heading", "text": "现在 · 进行时", "sub": "事情还在进行中" } },
+        { "voice": "zh", "say": "想象一个进度条：它已经开始走了，但还没到百分之百。", "clear": true, "show": { "type": "timeline", "mode": "progressive" } },
+        { "voice": "zh", "say": "也像看直播：你打开的时候，事情正在发生，还没有结束。", "show": { "type": "point", "text": "像进度条、像直播：已经开始，还没结束" } },
+        { "voice": "en", "mark": "The pipeline [[is]] {{running}} ((now)).", "zh": "流水线现在正在跑。" },
+        { "voice": "zh", "say": "这句话分成两半。is 说的是“现在”，running 说的是“进行中”。", "show": { "type": "point", "text": "is → 现在的状态　running → 进行中" } },
+        { "voice": "zh", "say": "合起来就是：现在，处在进行中。这就是现在进行时的全部意思。", "clear": true, "show": { "type": "heading", "text": "be（现在）+ -ing（进行中）", "sub": "现在，处在进行中" } },
+        { "voice": "zh", "say": "再回到开头那句。今天的工作早上就开始了，下班前还没做完。", "clear": true, "show": { "type": "timeline", "mode": "temporary" } },
+        { "voice": "zh", "say": "所以哪怕此刻在开会，这件事也还在进行中，就用进行时。", "show": { "type": "point", "text": "开始了、没做完 → 进行时，哪怕此刻在开会" } }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "结构：am / is / are + 动词-ing",
+      "lines": [
+        { "voice": "zh", "say": "结构很固定：am、is 或者 are，加上动词的 -ing 形式。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "am / is / are", "role": "aux" }, { "text": "动词-ing", "role": "verb" }] } },
+        { "voice": "zh", "say": "主语是 I 用 am；he、she、it 或者一个人名用 is；you、we、they 用 are。", "show": { "type": "point", "text": "I → am　he/she/it → is　you/we/they → are" } },
+        { "voice": "en", "mark": "She[['s]] {{reviewing}} the PR.", "zh": "她在评审这个 PR。" },
+        { "voice": "en", "mark": "We[['re]] {{testing}} it ((right now)).", "zh": "我们现在正在测。" },
+        { "voice": "zh", "say": "口语里几乎都用缩写：I'm、she's、it's、we're、they're。", "clear": true, "show": { "type": "point", "text": "I'm = I am　it's = it is　we're = we are" } },
+        { "voice": "zh", "say": "否定句，在 am、is、are 后面加 not。is not 常缩写成 isn't。", "show": { "type": "point", "text": "否定：am / is / are + not + 动词-ing" } },
+        { "voice": "en", "mark": "The page [[isn't]] {{loading}}.", "zh": "页面加载不出来。" },
+        { "voice": "zh", "say": "疑问句，把 am、is、are 提到主语前面。", "clear": true, "show": { "type": "point", "text": "疑问：Am / Is / Are + 主语 + 动词-ing ?" } },
+        { "voice": "en", "mark": "[[Are]] you still {{working}} on the bug?", "zh": "你还在修那个 bug 吗？" },
+        { "voice": "en", "mark": "Yes, I [[am]].", "zh": "是的，还在修。", "label": "简短回答：不加 -ing" }
+      ]
+    },
+    {
+      "id": "uses",
+      "title": "会议里的四种用法",
+      "lines": [
+        { "voice": "zh", "say": "在会议里，现在进行时有四种用法。核心都一样：开始了，还没结束。", "clear": true, "show": { "type": "heading", "text": "会议里的四种用法", "sub": "核心都一样：开始了，还没结束" } },
+        { "voice": "zh", "say": "第一种，此刻正在发生：就在说话的这一刻，动作正在进行。", "clear": true, "show": { "type": "timeline", "mode": "progressive" } },
+        { "voice": "en", "mark": "I[['m]] {{sharing}} my screen ((now)).", "zh": "我现在在共享屏幕。", "label": "① 此刻正在发生" },
+        { "voice": "zh", "say": "第二种，这段时间在做：不一定是这一秒，而是今天、这周、这个 Sprint。", "clear": true, "show": { "type": "timeline", "mode": "temporary" } },
+        { "voice": "en", "mark": "I[['m]] {{working}} on the date picker ((this sprint)).", "zh": "这个 Sprint 我在做日期选择器。", "label": "② 这段时间在做" },
+        { "voice": "zh", "say": "这是站会里最常用的一种。虚线框包住现在：开会前在做，开完会接着做。", "show": { "type": "point", "text": "⭐ 站会最常用：today · this week · this sprint" } },
+        { "voice": "zh", "say": "第三种，临时情况：平时不是这样，只是这阵子这样。", "clear": true, "show": { "type": "point", "text": "③ 临时：平时 usually 这样，这阵子那样" } },
+        { "voice": "en", "mark": "I usually work on the web, but ((this sprint)) I[['m]] {{helping}} the native team.", "zh": "我平时做 Web，但这个 Sprint 我在帮 Native 团队。", "label": "③ 临时情况" },
+        { "voice": "zh", "say": "第四种，正在变化的趋势：越来越怎么样，变化还没停下来。", "clear": true, "show": { "type": "point", "text": "④ 正在变化：越来越……（getting slower）" } },
+        { "voice": "en", "mark": "The build [[is]] {{getting}} slower.", "zh": "构建越来越慢了。", "label": "④ 正在变化" },
+        { "voice": "zh", "say": "补充一点：已经约好的将来安排也能用进行时，但要带将来时间。G09 会细讲。", "clear": true, "show": { "type": "point", "text": "补充：约好的安排 + 将来时间 → 也用进行时" } },
+        { "voice": "en", "mark": "I[['m]] {{meeting}} the design team ((tomorrow)).", "zh": "我明天要和设计团队开会。", "label": "补充：约好的将来" }
+      ]
+    },
+    {
+      "id": "spelling",
+      "title": "-ing 怎么拼",
+      "lines": [
+        { "voice": "zh", "say": "接下来看 -ing 怎么拼。只有四条规则。", "clear": true, "show": { "type": "heading", "text": "-ing 的拼写", "sub": "四条规则就够了" } },
+        { "voice": "zh", "say": "第一条，大部分动词直接加 -ing，比如 test、review、fix、deploy。", "clear": true, "show": { "type": "verbs", "headers": ["原形", "-ing"], "highlight": 1, "rows": [["test", "testing"], ["review", "reviewing"], ["fix", "fixing"], ["deploy", "deploying"]] } },
+        { "voice": "zh", "say": "第二条，结尾是不发音的 e，去掉 e 再加 -ing：make 变 making。", "show": { "type": "verbs", "headers": ["原形", "-ing"], "highlight": 1, "rows": [["make", "making"], ["write", "writing"], ["merge", "merging"]] } },
+        { "voice": "zh", "say": "第三条，短词以一个元音加一个辅音结尾，重音在这里，就双写辅音：run 变 running。", "show": { "type": "verbs", "headers": ["原形", "-ing"], "highlight": 1, "rows": [["run", "running"], ["set", "setting"], ["plan", "planning"], ["debug", "debugging"]] } },
+        { "voice": "zh", "say": "注意 fix 不双写，x 结尾直接加 -ing，所以是 fixing。", "show": { "type": "point", "text": "x 结尾不双写：fix → fixing" } },
+        { "voice": "zh", "say": "第四条，ie 结尾，把 ie 变成 y，再加 -ing：die 变 dying。", "clear": true, "show": { "type": "verbs", "headers": ["原形", "-ing"], "highlight": 1, "rows": [["die", "dying"], ["lie", "lying"]] } },
+        { "voice": "en", "mark": "My laptop battery [[is]] {{dying}}.", "zh": "我的笔记本快没电了。" }
+      ]
+    },
+    {
+      "id": "phrases",
+      "title": "站会高频短语",
+      "lines": [
+        { "voice": "zh", "say": "站会里，这几个进行时短语最常用，建议整块记下来。", "clear": true, "show": { "type": "heading", "text": "站会高频短语", "sub": "be + 动词-ing + 介词，整块记" } },
+        { "voice": "en", "mark": "I[['m]] {{looking}} into the login issue.", "zh": "我在查登录的问题。", "label": "be looking into", "clear": true },
+        { "voice": "en", "mark": "We[['re]] {{waiting}} for access to the AWS account.", "zh": "我们在等 AWS 账号的权限。", "label": "be waiting for" },
+        { "voice": "en", "mark": "I[['m]] {{checking}} with the backend team.", "zh": "我在和后端团队确认。", "label": "be checking with" },
+        { "voice": "en", "mark": "I[['m]] {{trying}} to reproduce the bug.", "zh": "我在尝试复现这个 bug。", "label": "be trying to", "clear": true },
+        { "voice": "en", "mark": "We[['re]] {{focusing}} on the release ((this week)).", "zh": "这周我们重点做发布。", "label": "be focusing on" },
+        { "voice": "zh", "say": "注意，blocked、merged 前面也有 be，但它们不是 -ing，所以不是进行时。", "clear": true, "show": { "type": "point", "text": "be + blocked / merged（过去分词）≠ 进行时" } }
+      ]
+    },
+    {
+      "id": "versus-simple",
+      "title": "和一般现在时怎么选",
+      "lines": [
+        { "voice": "zh", "say": "现在进行时最容易和一般现在时混。到底怎么选？", "clear": true, "show": { "type": "heading", "text": "进行时，还是一般现在时？", "sub": "最容易混的地方" } },
+        { "voice": "zh", "say": "一般现在时说的是习惯：总是这样，过去、现在、将来都在重复。", "clear": true, "show": { "type": "timeline", "mode": "habit" } },
+        { "voice": "en", "mark": "The pipeline runs ((every night)).", "zh": "流水线每晚运行一次。", "label": "一般现在时：习惯" },
+        { "voice": "zh", "say": "现在进行时说的是：现在这一段，正在这样。", "show": { "type": "timeline", "mode": "progressive" } },
+        { "voice": "en", "mark": "The pipeline [[is]] {{running}} ((now)).", "zh": "流水线现在正在跑。", "label": "现在进行时：正在" },
+        { "voice": "zh", "say": "一般现在时还能说事实，像一条横贯整条轴的长条，本来就这样。", "clear": true, "show": { "type": "timeline", "mode": "fact" } },
+        { "voice": "en", "mark": "It doesn't work on Safari.", "zh": "它不支持 Safari。（一直如此）", "label": "事实" },
+        { "voice": "en", "mark": "It [[isn't]] {{working}} ((right now)).", "zh": "它现在用不了。（暂时坏了）", "label": "暂时" },
+        { "voice": "zh", "say": "还有一类动词，一般不用进行时，叫状态动词。", "clear": true, "show": { "type": "heading", "text": "状态动词", "sub": "说的是状态，不是动作" } },
+        { "voice": "zh", "say": "know、need、want、depend 说的是状态，没有开始和结束，所以不用 -ing。", "clear": true, "show": { "type": "point", "text": "know · need · want · depend · think（认为）" } },
+        { "voice": "en", "mark": "I know the root cause.", "zh": "我知道根本原因。" },
+        { "voice": "zh", "say": "think 要看意思：表示“认为”，不用进行时；表示“在考虑”，就可以用。", "show": { "type": "point", "text": "认为 → I think　考虑 → I'm thinking about" } },
+        { "voice": "en", "mark": "I[['m]] {{thinking}} about the naming.", "zh": "我在考虑命名的问题。", "label": "think about = 考虑" }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国学生最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "最后看几个中国学生最常犯的错误。", "clear": true, "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，漏掉 am。中文说“我在做”，没有“是”，所以很容易忘。", "clear": true, "show": { "type": "wrong", "text": "I working on it." } },
+        { "voice": "en", "mark": "I[['m]] {{working}} on it.", "zh": "我在做。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，有了 am，却忘了加 -ing。am 和 -ing 缺一不可。", "show": { "type": "wrong", "text": "I am work on the login page." } },
+        { "voice": "en", "mark": "I[['m]] {{working}} on the login page.", "zh": "我在做登录页面。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，状态动词用了进行时。know 是状态，直接用一般现在时。", "clear": true, "show": { "type": "wrong", "text": "I am knowing the issue." } },
+        { "voice": "en", "mark": "I know the issue.", "zh": "我知道这个问题。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "depend 也一样，不要加 -ing。", "show": { "type": "wrong", "text": "It's depending on the budget." } },
+        { "voice": "en", "mark": "It depends on the budget.", "zh": "这取决于预算。", "label": "✓ 正确" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "站会练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考答案。", "clear": true, "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "What [[are]] you {{working}} on ((today))?", "zh": "你今天在做什么？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I[['m]] {{working}} on the payment API ((today)).", "zh": "今天我在做支付 API。", "label": "参考回答" },
+        { "voice": "en", "mark": "[[Are]] you still {{working}} on the login bug?", "zh": "你还在修登录的 bug 吗？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "Yes, I [[am]]. I[['m]] still {{looking}} into the root cause.", "zh": "是的，我还在查根本原因。", "label": "参考回答" },
+        { "voice": "en", "mark": "Any blockers?", "zh": "有什么阻碍吗？", "label": "问题 3", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "Yes. I[['m]] {{waiting}} for access to the AWS account.", "zh": "有，我在等 AWS 账号的权限。", "label": "参考回答" },
+        { "voice": "en", "mark": "Does the test pass on CI?", "zh": "这个测试在 CI 上能通过吗？", "label": "问题 4", "clear": true, "pause": 6 },
+        { "voice": "en", "mark": "It usually passes, but it[['s]] {{failing}} ((today)).", "zh": "平时能过，但今天一直失败。", "label": "参考回答" }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "clear": true, "show": { "type": "heading", "text": "总结", "sub": "四句话记住现在进行时" } },
+        { "voice": "zh", "say": "一，现在进行时说的是：已经开始，还没结束，就像进度条。", "clear": true, "show": { "type": "point", "text": "① 已经开始，还没结束（进度条 · 直播）" } },
+        { "voice": "zh", "say": "二，结构是 am、is、are 加动词 -ing，两部分缺一不可。", "show": { "type": "point", "text": "② am / is / are + 动词-ing，缺一不可" } },
+        { "voice": "zh", "say": "三，四种用法：此刻正在、这段时间在做、临时情况、正在变化。", "show": { "type": "point", "text": "③ 此刻 · 这段时间 · 临时 · 变化" } },
+        { "voice": "zh", "say": "四，习惯和事实用一般现在时；know、need 这类状态动词不加 -ing。", "show": { "type": "point", "text": "④ 习惯、事实、状态动词 → 一般现在时" } },
+        { "voice": "zh", "say": "今天的作业：站会上用进行时说三句更新，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "站会上用进行时说三句更新" } },
+        { "voice": "en", "mark": "I[['m]] {{working}} on the API. I[['m]] {{waiting}} for QA. I[['m]] {{looking}} into a bug.", "zh": "我在做 API，在等 QA，还在查一个 bug。" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G07 里。我们下次见。" }
+      ]
+    }
+  ]
+}

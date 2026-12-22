@@ -1,0 +1,147 @@
+{
+  "id": "past-continuous",
+  "title": "过去进行时：那时正在做",
+  "subtitle": "复盘会上，说清“那一刻你在干嘛”",
+  "lesson": "G10 其他时态",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "告警响的时候，你在干嘛？",
+      "lines": [
+        { "voice": "zh", "say": "昨晚线上告警响了。第二天复盘会上，经理问你当时的情况。" },
+        { "voice": "en", "mark": "What {{happened}} when the alert {{fired}}?", "zh": "告警响的时候发生了什么？", "label": "经理" },
+        { "voice": "en", "mark": "I [[was]] {{debugging}} the login API when the server {{went}} down.", "zh": "服务器挂掉的时候，我正在调试登录接口。", "label": "你" },
+        { "voice": "zh", "say": "这句话里有两个过去的动作：was debugging 和 went。为什么一个加 ing，一个不加？" },
+        { "voice": "zh", "say": "看完这个视频，你会知道过去进行时为什么这样用，并能在站会和复盘里说对。", "show": { "type": "point", "text": "看完你会知道：为什么用 · 会上怎么说" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：按下暂停的录像",
+      "lines": [
+        { "voice": "zh", "say": "先看名字。过去进行时：在过去的某一刻，动作正在进行。", "clear": true, "show": { "type": "heading", "text": "过去 · 进行时", "sub": "那一刻，动作正在进行中" } },
+        { "voice": "zh", "say": "想象你把昨晚的录像倒回去，在某一秒按下暂停。", "clear": true, "show": { "type": "point", "text": "▶ 倒回昨晚的录像 → ⏸ 停在某一秒" } },
+        { "voice": "zh", "say": "画面里，你正敲着键盘调试。动作做到一半，还没结束。这就是过去进行时。", "show": { "type": "timeline", "mode": "pastProgressive" } },
+        { "voice": "en", "mark": "((At 10 p.m. last night)), I [[was]] {{debugging}} the API.", "zh": "昨晚十点，我正在调试接口。", "label": "过去进行时" },
+        { "voice": "zh", "say": "一般过去时不一样。它讲的是一件完整的事，从开始到结束，已经做完了。", "show": { "type": "timeline", "mode": "past" } },
+        { "voice": "en", "mark": "I {{debugged}} the API ((last night)).", "zh": "我昨晚调试了接口。", "label": "一般过去时" },
+        { "voice": "zh", "say": "打个比方：一般过去时是一个点，代表整件事；过去进行时是一段长条，我们停在它的中间。", "show": { "type": "point", "text": "一般过去时 = 一个点　过去进行时 = 一段长条" } },
+        { "voice": "zh", "say": "所以记住一句话：过去进行时，是过去某一刻的暂停画面，动作还在进行中。", "clear": true, "show": { "type": "heading", "text": "过去那一刻 · 正在进行", "sub": "过去进行时的核心" } }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "结构：was / were + 动词-ing",
+      "lines": [
+        { "voice": "zh", "say": "结构很简单：was 或者 were，加上动词的 ing 形式。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "was / were", "role": "aux" }, { "text": "动词-ing", "role": "verb" }] } },
+        { "voice": "zh", "say": "它和现在进行时是一家人。把 am、is、are 换成过去式 was、were，画面就搬到了过去。", "show": { "type": "point", "text": "am / is → was　　are → were" } },
+        { "voice": "en", "mark": "I[['m]] {{reviewing}} the PR.", "zh": "我正在看 PR。（现在）", "label": "现在进行时" },
+        { "voice": "en", "mark": "I [[was]] {{reviewing}} the PR.", "zh": "我当时正在看 PR。（过去）", "label": "过去进行时" },
+        { "voice": "zh", "say": "主语是 I、he、she、it 或者一个人名，用 was；是 you、we、they，用 were。", "clear": true, "show": { "type": "point", "text": "I/he/she/it → was　you/we/they → were" } },
+        { "voice": "en", "mark": "Ken [[was]] {{fixing}} the pipeline.", "zh": "Ken 当时正在修流水线。" },
+        { "voice": "en", "mark": "We [[were]] {{testing}} the release.", "zh": "我们当时正在测试这个版本。" },
+        { "voice": "zh", "say": "否定句在 was、were 后面加 not，口语里说 wasn't 和 weren't。", "clear": true, "show": { "type": "point", "text": "否定：wasn't / weren't + 动词-ing" } },
+        { "voice": "en", "mark": "I [[wasn't]] {{watching}} the dashboard.", "zh": "我当时没在看监控面板。" },
+        { "voice": "zh", "say": "疑问句把 was 或 were 提到最前面。简短回答只说 was 或 were，不再加 ing。", "clear": true, "show": { "type": "point", "text": "疑问：Was / Were + 主语 + 动词-ing ?" } },
+        { "voice": "en", "mark": "[[Were]] you {{working}} on the hotfix?", "zh": "你当时在做那个紧急修复吗？" },
+        { "voice": "en", "mark": "Yes, I [[was]].", "zh": "是的，当时在做。" }
+      ]
+    },
+    {
+      "id": "moment",
+      "title": "用法一：过去某个时刻正在做",
+      "lines": [
+        { "voice": "zh", "say": "用法一：说过去某个时刻，你正在做什么。", "clear": true, "show": { "type": "heading", "text": "用法一", "sub": "过去某个时刻正在做" } },
+        { "voice": "zh", "say": "红线就是那个时刻。动作在它之前就开始了，在它之后还在继续。", "clear": true, "show": { "type": "timeline", "mode": "pastProgressive" } },
+        { "voice": "en", "mark": "((At 3 p.m. yesterday)), I [[was]] {{reviewing}} PRs.", "zh": "昨天下午三点，我正在评审 PR。", "label": "① 某个时刻" },
+        { "voice": "zh", "say": "三点之前我就开始看了，三点之后可能还在看。我们只关心三点那一刻。", "show": { "type": "point", "text": "→ 三点那一刻：正在看，还没看完" } },
+        { "voice": "en", "mark": "((This time last week)), we [[were]] {{migrating}} the database.", "zh": "上周这个时候，我们正在迁移数据库。", "label": "① 某个时刻" },
+        { "voice": "zh", "say": "复盘会上常有人问：那个时间点你在做什么？这时就用过去进行时回答。", "clear": true, "show": { "type": "point", "text": "问“那时在做什么” → 用过去进行时答" } },
+        { "voice": "en", "mark": "What [[were]] you {{doing}} ((at midnight))?", "zh": "半夜十二点你在做什么？", "label": "问" },
+        { "voice": "en", "mark": "I [[was]] {{checking}} the logs.", "zh": "我正在查日志。", "label": "答" }
+      ]
+    },
+    {
+      "id": "interrupted",
+      "title": "用法二：背景 + 突发事件",
+      "lines": [
+        { "voice": "zh", "say": "用法二最常见：一个长动作做背景，一个短动作突然打断它。", "clear": true, "show": { "type": "heading", "text": "用法二", "sub": "背景 + 突发事件" } },
+        { "voice": "zh", "say": "长条是正在进行的背景，红色闪电是突然发生的事。", "clear": true, "show": { "type": "timeline", "mode": "interrupted" } },
+        { "voice": "en", "mark": "I [[was]] {{deploying}} when the build {{failed}}.", "zh": "我正在部署，构建突然失败了。", "label": "② 背景 + 突发" },
+        { "voice": "zh", "say": "部署要花一段时间，是长动作，用 was deploying；失败是一下子的事，用一般过去时 failed。", "show": { "type": "point", "text": "长动作（背景）→ was + -ing　短动作 → 过去式" } },
+        { "voice": "zh", "say": "为什么？构建失败的那一刻，部署正做到一半。我们看到的，就是暂停画面里的部署。" },
+        { "voice": "zh", "say": "while 后面通常接一段时间的长动作；when 后面通常接一下子发生的短动作。", "clear": true, "show": { "type": "point", "text": "while + 长动作（-ing）　when + 短动作（过去式）" } },
+        { "voice": "en", "mark": "While I [[was]] {{testing}}, Tom {{pushed}} a fix.", "zh": "我在测试的时候，Tom 推了一个修复。", "label": "while + 长动作" },
+        { "voice": "en", "mark": "The pipeline [[was]] {{running}} when the runner {{went}} down.", "zh": "流水线正在跑，执行机就挂了。", "label": "when + 短动作" },
+        { "voice": "zh", "say": "两个部分可以换顺序。when 或 while 放在句首时，中间加一个逗号。", "clear": true },
+        { "voice": "en", "mark": "When the alert {{fired}}, I [[was]] {{having}} lunch.", "zh": "告警响的时候，我正在吃午饭。" },
+        { "voice": "zh", "say": "注意：如果两个都是一下子的动作，就都用一般过去时，表示一个接一个发生。", "show": { "type": "point", "text": "两个都是短动作 → 都用过去式（先后发生）" } },
+        { "voice": "en", "mark": "When the alert {{fired}}, I {{restarted}} the service.", "zh": "告警一响，我就重启了服务。", "label": "先后发生" }
+      ]
+    },
+    {
+      "id": "polite",
+      "title": "用法三：委婉、礼貌 ⭐",
+      "lines": [
+        { "voice": "zh", "say": "用法三最值得学：用过去进行时说现在的想法，语气更软，更礼貌。", "clear": true, "show": { "type": "heading", "text": "用法三 ⭐", "sub": "委婉、礼貌，最值得学" } },
+        { "voice": "zh", "say": "比如你想请同事帮你看 PR。直接问也可以，但听起来有点硬。", "clear": true },
+        { "voice": "en", "mark": "Can you review my PR today?", "zh": "你今天能看一下我的 PR 吗？", "label": "直接" },
+        { "voice": "en", "mark": "I [[was]] {{wondering}} if you could review my PR today.", "zh": "不知道你今天能不能帮我看一下 PR。", "label": "委婉 ⭐" },
+        { "voice": "zh", "say": "为什么用过去时反而更礼貌？它拉开了一点距离，像在说：这只是我刚才的想法，你可以拒绝。", "clear": true, "show": { "type": "point", "text": "过去时 = 拉开距离 → 语气更软" } },
+        { "voice": "en", "mark": "I [[was]] {{thinking}} we could split this story into two.", "zh": "我在想，也许可以把这个 Story 拆成两个。", "label": "提建议" },
+        { "voice": "zh", "say": "注意，这里说的其实是现在的想法，不是在讲过去发生的事。", "show": { "type": "point", "text": "I was wondering / thinking = 现在的想法，更客气" } },
+        { "voice": "zh", "say": "I was saying 常用来重复或者澄清自己刚才说的话。", "clear": true },
+        { "voice": "en", "mark": "Sorry, I [[was]] {{saying}} that the API isn't ready yet.", "zh": "不好意思，我刚才说的是 API 还没准备好。", "label": "澄清" },
+        { "voice": "zh", "say": "再学一个会议常用说法：was going to，意思是原本打算，但后来没做。", "clear": true, "show": { "type": "heading", "text": "was / were going to", "sub": "原本打算（但没做）" } },
+        { "voice": "en", "mark": "I [[was going to]] ask the same question.", "zh": "我正想问同一个问题。" },
+        { "voice": "en", "mark": "We [[were going to]] release it on Friday, but QA {{found}} a blocker.", "zh": "我们本来打算周五发布，但 QA 发现了一个阻塞问题。" },
+        { "voice": "zh", "say": "它后面常跟 but，说明计划为什么变了。注意 going to 后面用动词原形，不加 ing。", "show": { "type": "point", "text": "was / were going to + 原形 = 本来打算，常接 but" } }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国学生最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "最后看几个中国学生最常犯的错误。", "clear": true, "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，was 和 ing 缺一不可。was 后面忘了加 ing，是最常见的错误。", "clear": true, "show": { "type": "wrong", "text": "I was deploy the app." } },
+        { "voice": "en", "mark": "I [[was]] {{deploying}} the app.", "zh": "我当时正在部署应用。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，主语是 you、we、they，要用 were，不能用 was。", "show": { "type": "wrong", "text": "They was working on it." } },
+        { "voice": "en", "mark": "They [[were]] {{working}} on it.", "zh": "他们当时正在做这个。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，收到告警是一下子的事，是突发事件，要用一般过去时，不用进行时。", "clear": true, "show": { "type": "wrong", "text": "When I was getting the alert, I was sleeping." } },
+        { "voice": "en", "mark": "When I {{got}} the alert, I [[was]] {{sleeping}}.", "zh": "收到告警的时候，我正在睡觉。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第四，委婉说法也是过去进行时，同样要加 ing。", "show": { "type": "wrong", "text": "I was wonder if you could help." } },
+        { "voice": "en", "mark": "I [[was]] {{wondering}} if you could help.", "zh": "不知道你能不能帮个忙。", "label": "✓ 正确" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "复盘练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考答案。", "clear": true, "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "What [[were]] you {{doing}} when the alert {{fired}}?", "zh": "告警响的时候你在做什么？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "I [[was]] {{reviewing}} a PR when the alert {{fired}}.", "zh": "告警响的时候，我正在看一个 PR。", "label": "参考回答" },
+        { "voice": "en", "mark": "What [[were]] you {{working}} on ((at 3 p.m. yesterday))?", "zh": "昨天下午三点你在做什么？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "((At 3 p.m. yesterday)), I [[was]] {{testing}} the payment API.", "zh": "昨天下午三点，我在测试支付接口。", "label": "参考回答" },
+        { "voice": "en", "mark": "Why didn't the release go out on Friday?", "zh": "为什么周五没有发布？", "label": "问题 3", "clear": true, "pause": 6 },
+        { "voice": "en", "mark": "We [[were going to]] release it, but QA {{found}} a blocker.", "zh": "我们本来打算发布，但 QA 发现了一个阻塞问题。", "label": "参考回答" },
+        { "voice": "zh", "say": "问题四：你想请 Ken 帮你看一下日志。用委婉的说法开口。", "clear": true, "show": { "type": "point", "text": "问题 4：礼貌地请 Ken 帮你看日志" }, "pause": 5 },
+        { "voice": "en", "mark": "Ken, I [[was]] {{wondering}} if you could take a look at the logs.", "zh": "Ken，不知道你能不能帮我看一下日志。", "label": "参考回答" }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "clear": true, "show": { "type": "heading", "text": "总结", "sub": "四句话记住过去进行时" } },
+        { "voice": "zh", "say": "一，过去进行时是过去某一刻的暂停画面：动作正在进行，还没结束。", "clear": true, "show": { "type": "point", "text": "① 过去那一刻：动作做到一半（长条）" } },
+        { "voice": "zh", "say": "二，结构是 was 或者 were，加动词 ing。", "show": { "type": "point", "text": "② was / were + 动词-ing" } },
+        { "voice": "zh", "say": "三，长动作做背景用过去进行时，突然发生的短动作用一般过去时。", "show": { "type": "point", "text": "③ 背景：was + -ing　突发事件：过去式" } },
+        { "voice": "zh", "say": "四，I was wondering 和 I was thinking 是委婉说法，说的是现在的想法。", "show": { "type": "point", "text": "④ I was wondering if … = 礼貌提问 ⭐" } },
+        { "voice": "zh", "say": "今天的作业：下次站会或复盘时，用过去进行时说一句背景，再说一句礼貌请求，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "一句背景 + 一句礼貌请求" } },
+        { "voice": "en", "mark": "I [[was]] {{testing}} the fix when the build {{failed}}.", "zh": "我正在测试修复的时候，构建失败了。", "label": "背景" },
+        { "voice": "en", "mark": "I [[was]] {{wondering}} if you could help me check it.", "zh": "不知道你能不能帮我看一下。", "label": "礼貌请求" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G10 里。我们下次见。" }
+      ]
+    }
+  ]
+}

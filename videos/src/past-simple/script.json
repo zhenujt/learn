@@ -1,0 +1,157 @@
+{
+  "id": "past-simple",
+  "title": "一般过去时：说过去发生的事",
+  "subtitle": "站会第一句：昨天你做了什么？",
+  "lesson": "G08 一般过去时与现在完成时",
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "站会第一问：昨天做了什么？",
+      "lines": [
+        { "voice": "zh", "say": "每天早上的站会，主持人的第一个问题，常常是这一句。", "clear": true, "show": { "type": "heading", "text": "站会第一问", "sub": "昨天你做了什么？" } },
+        { "voice": "en", "mark": "What [[did]] you {{do}} ((yesterday))?", "zh": "你昨天做了什么？", "label": "主持人" },
+        { "voice": "zh", "say": "用中文回答很简单：我昨天修了一个 bug。一个“了”字就够了。" },
+        { "voice": "en", "mark": "((Yesterday)) I {{fixed}} the login bug.", "zh": "我昨天修了登录的 bug。", "label": "回答" },
+        { "voice": "zh", "say": "英语没有“了”。它要把动词本身变成过去式：fix 变成 fixed。", "show": { "type": "point", "text": "中文加“了”　英语改动词：fix → fixed" } },
+        { "voice": "zh", "say": "看完这个视频，你会知道为什么要变、怎么变，还能在站会上说清楚昨天的工作。", "show": { "type": "point", "text": "看完你会知道：为什么变 · 怎么变 · 会上怎么说" } }
+      ]
+    },
+    {
+      "id": "core",
+      "title": "核心：一张过去的照片",
+      "lines": [
+        { "voice": "zh", "say": "一般过去时的核心，可以想成一张照片。", "clear": true, "show": { "type": "heading", "text": "一般过去时 = 一张过去的照片", "sub": "拍下那一刻，画面就定格了" } },
+        { "voice": "zh", "say": "照片是在过去某个时间拍的。拍完以后，画面就定格了，不会再变。", "clear": true, "show": { "type": "timeline", "mode": "past" } },
+        { "voice": "zh", "say": "一般过去时也一样：事情发生在过去，已经结束，被锁在那个时间点。", "show": { "type": "point", "text": "事情已经结束，锁在过去那个时间点" } },
+        { "voice": "en", "mark": "I {{merged}} the PR ((yesterday)).", "zh": "我昨天合并了这个 PR。" },
+        { "voice": "zh", "say": "这句只讲昨天那一刻发生了什么。它和现在是断开的，现在怎么样，它不管。", "show": { "type": "point", "text": "只讲“那时候”，和现在断开" } },
+        { "voice": "en", "mark": "The tests [[were]] green ((yesterday)).", "zh": "昨天测试都是通过的。" },
+        { "voice": "zh", "say": "昨天是绿的，不代表今天还是绿的。照片只记录拍下的那一刻。" },
+        { "voice": "zh", "say": "中文说过去，靠“了”和“昨天”这些词，动词本身不变。", "clear": true, "show": { "type": "point", "text": "中文：加“了”、加“昨天”，动词不变" } },
+        { "voice": "zh", "say": "英语不一样：动词本身就要变成过去式。时间词可以省，动词不能不变。", "show": { "type": "point", "text": "英语：动词本身变成过去式（fix → fixed）" } }
+      ]
+    },
+    {
+      "id": "form",
+      "title": "结构：肯定 · 否定 · 疑问",
+      "lines": [
+        { "voice": "zh", "say": "一般过去时的句子分三种：肯定句、否定句、疑问句。", "clear": true, "show": { "type": "heading", "text": "三种句子", "sub": "肯定 · 否定 · 疑问" } },
+        { "voice": "zh", "say": "肯定句：主语加动词的过去式，后面常常跟一个过去时间。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "动词过去式", "role": "verb" }, { "text": "过去时间", "role": "time" }] } },
+        { "voice": "en", "mark": "We {{released}} version 2.3 ((last Friday)).", "zh": "我们上周五发布了 2.3 版本。" },
+        { "voice": "zh", "say": "否定句：主语加 didn't，再加动词原形。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "主语" }, { "text": "didn't", "role": "aux" }, { "text": "动词原形", "role": "verb" }] } },
+        { "voice": "en", "mark": "I [[didn't]] {{finish}} the tests ((yesterday)).", "zh": "我昨天没把测试做完。" },
+        { "voice": "zh", "say": "疑问句：把 did 放到句子最前面，动词也用原形。", "clear": true, "show": { "type": "formula", "parts": [{ "text": "Did", "role": "aux" }, { "text": "主语" }, { "text": "动词原形", "role": "verb" }] } },
+        { "voice": "en", "mark": "[[Did]] you {{test}} it on iOS?", "zh": "你在 iOS 上测了吗？" },
+        { "voice": "zh", "say": "为什么用原形？因为 did 已经表示过去了。过去只标一次，动词就不用再变。", "show": { "type": "point", "text": "过去只标一次：did 标了，动词就用原形" } },
+        { "voice": "zh", "say": "be 动词的过去式是 was 和 were。I、he、she、it 用 was；you、we、they 用 were。", "clear": true, "show": { "type": "point", "text": "I/he/she/it → was　you/we/they → were" } },
+        { "voice": "en", "mark": "I [[was]] out sick ((on Monday)).", "zh": "我周一请了病假。" },
+        { "voice": "en", "mark": "The builds [[were]] all green ((last night)).", "zh": "昨晚的构建全部通过了。" }
+      ]
+    },
+    {
+      "id": "uses",
+      "title": "会议里的三种用法",
+      "lines": [
+        { "voice": "zh", "say": "在会议里，一般过去时主要有三种用法。", "clear": true, "show": { "type": "heading", "text": "会议里的三种用法", "sub": "过去时间 · 经过 · 过去的状态" } },
+        { "voice": "zh", "say": "第一种，有明确过去时间的事。这是最常用的一种。", "clear": true, "show": { "type": "timeline", "mode": "past" } },
+        { "voice": "en", "mark": "We {{passed}} the security review ((last week)).", "zh": "我们上周通过了安全评审。", "label": "① 过去时间" },
+        { "voice": "zh", "say": "常见的过去时间有：yesterday、last week、two days ago、just now。", "show": { "type": "point", "text": "yesterday · last week · … ago · just now" } },
+        { "voice": "zh", "say": "第二种，讲一件事的经过，比如故障复盘：先发生了什么，后发生了什么。", "clear": true, "show": { "type": "timeline", "mode": "sequence" } },
+        { "voice": "en", "mark": "We {{deployed}} the new version, and then the login page {{broke}}.", "zh": "我们部署了新版本，然后登录页就坏了。", "label": "② 经过" },
+        { "voice": "zh", "say": "第三种，过去的状态，用 was 或 were。", "clear": true, "show": { "type": "point", "text": "③ 过去的状态：was / were" } },
+        { "voice": "en", "mark": "It [[was]] a network issue, not a code issue.", "zh": "那是网络问题，不是代码问题。", "label": "③ 状态" },
+        { "voice": "en", "mark": "I {{thought}} it [[was]] merged.", "zh": "我以为已经合并了。", "label": "③ 状态" }
+      ]
+    },
+    {
+      "id": "verb-forms",
+      "title": "过去式怎么变：规则与不规则",
+      "lines": [
+        { "voice": "zh", "say": "接下来看过去式怎么变。大部分动词是规则的，加 ed 就行。", "clear": true, "show": { "type": "heading", "text": "过去式怎么变", "sub": "规则动词 · 不规则动词" } },
+        { "voice": "zh", "say": "一般直接加 ed；e 结尾只加 d；辅音加 y 结尾，把 y 变成 i；有的要双写尾字母。", "clear": true, "show": { "type": "verbs", "headers": ["原形", "过去式"], "highlight": 1, "rows": [["fix", "fixed"], ["deploy", "deployed"], ["merge", "merged"], ["try", "tried"], ["plan", "planned"], ["commit", "committed"]] } },
+        { "voice": "zh", "say": "ed 有三种读法。清辅音结尾，比如 k、s、sh，ed 读成 t。", "clear": true, "show": { "type": "point", "text": "清辅音结尾（k · s · sh · p）→ /t/" } },
+        { "voice": "en", "mark": "worked, fixed, pushed", "zh": "/t/：做了、修了、推了", "label": "/t/" },
+        { "voice": "zh", "say": "元音或者其他浊辅音结尾，ed 读成 d。", "show": { "type": "point", "text": "元音、浊辅音结尾 → /d/" } },
+        { "voice": "en", "mark": "deployed, reviewed, merged", "zh": "/d/：部署了、评审了、合并了", "label": "/d/" },
+        { "voice": "zh", "say": "t 或 d 结尾的动词，ed 要多读出一个音节。", "clear": true, "show": { "type": "point", "text": "t · d 结尾 → /ɪd/，多一个音节" } },
+        { "voice": "en", "mark": "tested, updated, added", "zh": "/ɪd/：测了、更新了、加了", "label": "/ɪd/" },
+        { "voice": "zh", "say": "所以 fixed 听起来很像 fix。听的时候，要靠 yesterday 这类时间词判断是过去。", "show": { "type": "point", "text": "fixed ≈ fix：听时间词判断过去" } },
+        { "voice": "zh", "say": "还有一些常用动词不加 ed，要单独记。先看前五个：go、find、write、run、break。", "clear": true, "show": { "type": "verbs", "headers": ["原形", "过去式"], "highlight": 1, "rows": [["go", "went"], ["find", "found"], ["write", "wrote"], ["run", "ran"], ["break", "broke"]] } },
+        { "voice": "zh", "say": "再看后五个：take、send、build、make、see。", "show": { "type": "verbs", "headers": ["原形", "过去式"], "highlight": 1, "rows": [["take", "took"], ["send", "sent"], ["build", "built"], ["make", "made"], ["see", "saw"]] } },
+        { "voice": "en", "mark": "I {{sent}} you the link ((just now)).", "zh": "我刚才把链接发给你了。" }
+      ]
+    },
+    {
+      "id": "sequence",
+      "title": "讲经过：first · then · after that",
+      "lines": [
+        { "voice": "zh", "say": "复盘故障、回顾讨论的时候，要按顺序把经过讲清楚。", "clear": true, "show": { "type": "heading", "text": "first · then · after that", "sub": "一步接一步，都用过去式" } },
+        { "voice": "zh", "say": "用 first、then、after that 把几个过去的动作串起来。", "clear": true, "show": { "type": "timeline", "mode": "sequence" } },
+        { "voice": "en", "mark": "First, we {{rolled}} back the release.", "zh": "首先，我们回滚了这次发布。", "label": "① 先" },
+        { "voice": "en", "mark": "Then I {{checked}} the logs and {{found}} the bug.", "zh": "然后我查了日志，找到了 bug。", "label": "② 然后" },
+        { "voice": "en", "mark": "After that, I {{wrote}} a fix and {{ran}} the tests.", "zh": "之后，我写了修复，跑了测试。", "label": "③ 最后" },
+        { "voice": "zh", "say": "每一步都已经结束了，所以每个动词都用过去式，一个都不能漏。", "show": { "type": "point", "text": "每一步都已结束 → 每个动词都用过去式" } },
+        { "voice": "zh", "say": "讲完经过，可以再用 was 补充当时的原因。", "clear": true, "show": { "type": "point", "text": "补充原因：It was …" } },
+        { "voice": "en", "mark": "It [[was]] a timeout in the payment service.", "zh": "原因是支付服务超时。" }
+      ]
+    },
+    {
+      "id": "versus-perfect",
+      "title": "和现在完成时怎么选",
+      "lines": [
+        { "voice": "zh", "say": "现在完成时有专门的视频，这里只讲一件事：两者怎么选。", "clear": true, "show": { "type": "heading", "text": "过去时，还是完成时？", "sub": "说的是“那时候”，还是“现在”" } },
+        { "voice": "zh", "say": "有明确的过去时间，就用一般过去时。镜头对准的是那个时间点。", "clear": true, "show": { "type": "timeline", "mode": "past" } },
+        { "voice": "en", "mark": "I {{merged}} it ((yesterday)).", "zh": "我昨天合并的。", "label": "一般过去时" },
+        { "voice": "zh", "say": "不说时间，只想说现在的结果，就用 have 加过去分词。", "clear": true, "show": { "type": "timeline", "mode": "perfect" } },
+        { "voice": "en", "mark": "I[['ve]] {{merged}} it.", "zh": "我已经合并了。（现在已经合进去了）", "label": "现在完成时" },
+        { "voice": "zh", "say": "所以有 yesterday，就不能用 have：have 看着现在，yesterday 拉回过去，方向打架。", "clear": true, "show": { "type": "timeline", "mode": "conflict" } },
+        { "voice": "zh", "say": "站会上常这样说：先用现在完成时报结果，再用一般过去时讲细节。", "show": { "type": "point", "text": "先报结果（have done）→ 再讲细节（过去式）" } },
+        { "voice": "en", "mark": "I[['ve]] {{fixed}} the crash. I {{pushed}} the fix ((last night)).", "zh": "崩溃已经修好了，修复是我昨晚推的。" }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "中国学生最常见的错误",
+      "lines": [
+        { "voice": "zh", "say": "再看几个中国学生最常犯的错误。", "clear": true, "show": { "type": "heading", "text": "常见错误", "sub": "说之前检查这几点" } },
+        { "voice": "zh", "say": "第一，didn't 后面要用原形。didn't 已经表示过去了。", "clear": true, "show": { "type": "wrong", "text": "I didn't fixed it." } },
+        { "voice": "en", "mark": "I [[didn't]] {{fix}} it.", "zh": "我没修它。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第二，疑问句里 did 后面也用原形。", "show": { "type": "wrong", "text": "Did you deployed it?" } },
+        { "voice": "en", "mark": "[[Did]] you {{deploy}} it?", "zh": "你部署了吗？", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第三，光说 yesterday 还不够，动词也要变成过去式。", "clear": true, "show": { "type": "wrong", "text": "Yesterday I fix the bug." } },
+        { "voice": "en", "mark": "((Yesterday)) I {{fixed}} the bug.", "zh": "我昨天修了这个 bug。", "label": "✓ 正确" },
+        { "voice": "zh", "say": "第四，不规则动词不要加 ed。build 的过去式是 built。", "show": { "type": "wrong", "text": "We builded a new image." } },
+        { "voice": "en", "mark": "We {{built}} a new image.", "zh": "我们构建了一个新镜像。", "label": "✓ 正确" }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "站会练习：听问题，开口答",
+      "lines": [
+        { "voice": "zh", "say": "现在来练一练。听到问题后，先自己用英语回答，再听参考答案。", "clear": true, "show": { "type": "heading", "text": "听问题，开口答", "sub": "先自己说，再听参考回答" } },
+        { "voice": "en", "mark": "What [[did]] you {{do}} ((yesterday))?", "zh": "你昨天做了什么？", "label": "问题 1", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "((Yesterday)) I {{fixed}} the login bug and {{raised}} a PR.", "zh": "昨天我修了登录的 bug，并提了 PR。", "label": "参考回答" },
+        { "voice": "en", "mark": "[[Did]] you {{test}} it on Android?", "zh": "你在 Android 上测了吗？", "label": "问题 2", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "No, I [[didn't]]. I only {{tested}} it on iOS.", "zh": "没有，我只在 iOS 上测了。", "label": "参考回答" },
+        { "voice": "en", "mark": "Why [[did]] the build {{fail}} ((last night))?", "zh": "昨晚构建为什么失败了？", "label": "问题 3", "clear": true, "pause": 5 },
+        { "voice": "en", "mark": "It [[was]] a config issue. I {{fixed}} it ((this morning)).", "zh": "是配置问题，我今天上午修好了。", "label": "参考回答" },
+        { "voice": "en", "mark": "How [[did]] you {{find}} the bug?", "zh": "你是怎么找到这个 bug 的？", "label": "问题 4", "clear": true, "pause": 6 },
+        { "voice": "en", "mark": "First, I {{checked}} the logs. Then I {{saw}} a null pointer error.", "zh": "我先查了日志，然后看到了一个空指针错误。", "label": "参考回答" }
+      ]
+    },
+    {
+      "id": "summary",
+      "title": "总结",
+      "lines": [
+        { "voice": "zh", "say": "总结一下。", "clear": true, "show": { "type": "heading", "text": "总结", "sub": "四句话记住一般过去时" } },
+        { "voice": "zh", "say": "一，一般过去时像一张照片：事情已经结束，锁在过去的时间点。", "clear": true, "show": { "type": "point", "text": "① 过去的照片：已经结束，和现在断开" } },
+        { "voice": "zh", "say": "二，动词本身要变：规则动词加 ed，不规则动词单独记。", "show": { "type": "point", "text": "② 动词变过去式：-ed 或不规则（went · built）" } },
+        { "voice": "zh", "say": "三，否定和疑问用 didn't 和 did，后面的动词回到原形。", "show": { "type": "point", "text": "③ didn't / Did + 动词原形" } },
+        { "voice": "zh", "say": "四，有明确的过去时间，就用一般过去时；说现在的结果，用现在完成时。", "show": { "type": "point", "text": "④ 有 yesterday / ago / last week → 一般过去时" } },
+        { "voice": "zh", "say": "今天的作业：站会上用过去式，说三件昨天做的事，比如：", "clear": true, "show": { "type": "heading", "text": "今天的作业", "sub": "用过去式说三件昨天做的事" } },
+        { "voice": "en", "mark": "((Yesterday)) I {{reviewed}} two PRs, {{fixed}} a bug, and {{wrote}} some tests.", "zh": "昨天我评审了两个 PR，修了一个 bug，还写了一些测试。" },
+        { "voice": "zh", "say": "更多例句和练习，在课程 G08 里。我们下次见。" }
+      ]
+    }
+  ]
+}

@@ -198,4 +198,54 @@ create policy "Users can update their own docs sentences"
   using (auth.uid() = user_id)
   with check (auth.uid() = user_id);
 
+-- Spaced-repetition progress of the /practice/ sentence trainer.
+create table if not exists public.docs_sentence_practice (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  sentence_id text not null check (char_length(sentence_id) between 1 and 120),
+  level smallint not null default 0 check (level between 0 and 7),
+  due_at timestamptz not null,
+  reps integer not null default 0 check (reps >= 0),
+  lapses integer not null default 0 check (lapses >= 0),
+  last_reviewed_at timestamptz not null,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, sentence_id)
+);
+
+create or replace function public.docs_sentence_practice_keep_newest()
+returns trigger
+language plpgsql
+set search_path = public
+as $$
+begin
+  if old.updated_at > new.updated_at then
+    return old;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists docs_sentence_practice_keep_newest on public.docs_sentence_practice;
+create trigger docs_sentence_practice_keep_newest
+  before update on public.docs_sentence_practice
+  for each row execute function public.docs_sentence_practice_keep_newest();
+
+alter table public.docs_sentence_practice enable row level security;
+
+drop policy if exists "Users can read their own sentence practice" on public.docs_sentence_practice;
+drop policy if exists "Users can insert their own sentence practice" on public.docs_sentence_practice;
+drop policy if exists "Users can update their own sentence practice" on public.docs_sentence_practice;
+
+create policy "Users can read their own sentence practice"
+  on public.docs_sentence_practice for select
+  using (auth.uid() = user_id);
+
+create policy "Users can insert their own sentence practice"
+  on public.docs_sentence_practice for insert
+  with check (auth.uid() = user_id);
+
+create policy "Users can update their own sentence practice"
+  on public.docs_sentence_practice for update
+  using (auth.uid() = user_id)
+  with check (auth.uid() = user_id);
+
 commit;

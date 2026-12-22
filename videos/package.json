@@ -1,0 +1,25 @@
+{
+  "name": "learn-english-videos",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Animated grammar explainer videos rendered with Remotion.",
+  "scripts": {
+    "studio": "remotion studio",
+    "narration": "../.venv/bin/python scripts/generate_narration.py",
+    "render:part": "scripts/render-part.sh",
+    "render:all": "scripts/render-all.sh",
+    "finish": "node scripts/finish-video.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
